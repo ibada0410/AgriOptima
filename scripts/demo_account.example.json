@@ -1,0 +1,6 @@
+{
+  "_note": "Throw-away account for a LOCAL development database only. It is not a secret and nothing creates it automatically. Never create it on a shared or public server.",
+  "username": "demo_farmer",
+  "password": "local-demo-only-123",
+  "display_name": "Demo Farmer"
+}

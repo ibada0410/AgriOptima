@@ -1,0 +1,1401 @@
+district,year,crop,yield_t_ha,is_synthetic
+Lahore,2003,cotton,0.683,True
+Lahore,2004,cotton,0.675,True
+Lahore,2005,cotton,0.652,True
+Lahore,2006,cotton,0.733,True
+Lahore,2007,cotton,0.729,True
+Lahore,2008,cotton,0.728,True
+Lahore,2009,cotton,0.801,True
+Lahore,2010,cotton,0.728,True
+Lahore,2011,cotton,0.728,True
+Lahore,2012,cotton,0.75,True
+Lahore,2013,cotton,0.683,True
+Lahore,2014,cotton,0.784,True
+Lahore,2015,cotton,0.786,True
+Lahore,2016,cotton,0.799,True
+Lahore,2017,cotton,0.818,True
+Lahore,2018,cotton,0.743,True
+Lahore,2019,cotton,0.85,True
+Lahore,2020,cotton,0.81,True
+Lahore,2021,cotton,0.81,True
+Lahore,2022,cotton,0.945,True
+Faisalabad,2003,cotton,0.672,True
+Faisalabad,2004,cotton,0.685,True
+Faisalabad,2005,cotton,0.688,True
+Faisalabad,2006,cotton,0.742,True
+Faisalabad,2007,cotton,0.776,True
+Faisalabad,2008,cotton,0.757,True
+Faisalabad,2009,cotton,0.712,True
+Faisalabad,2010,cotton,0.715,True
+Faisalabad,2011,cotton,0.811,True
+Faisalabad,2012,cotton,0.739,True
+Faisalabad,2013,cotton,0.726,True
+Faisalabad,2014,cotton,0.822,True
+Faisalabad,2015,cotton,0.82,True
+Faisalabad,2016,cotton,0.835,True
+Faisalabad,2017,cotton,0.865,True
+Faisalabad,2018,cotton,0.719,True
+Faisalabad,2019,cotton,0.739,True
+Faisalabad,2020,cotton,0.839,True
+Faisalabad,2021,cotton,0.833,True
+Faisalabad,2022,cotton,0.889,True
+Multan,2003,cotton,0.678,True
+Multan,2004,cotton,0.615,True
+Multan,2005,cotton,0.689,True
+Multan,2006,cotton,0.584,True
+Multan,2007,cotton,0.592,True
+Multan,2008,cotton,0.677,True
+Multan,2009,cotton,0.739,True
+Multan,2010,cotton,0.693,True
+Multan,2011,cotton,0.616,True
+Multan,2012,cotton,0.712,True
+Multan,2013,cotton,0.711,True
+Multan,2014,cotton,0.782,True
+Multan,2015,cotton,0.761,True
+Multan,2016,cotton,0.733,True
+Multan,2017,cotton,0.76,True
+Multan,2018,cotton,0.836,True
+Multan,2019,cotton,0.756,True
+Multan,2020,cotton,0.789,True
+Multan,2021,cotton,0.797,True
+Multan,2022,cotton,0.802,True
+Rawalpindi,2003,cotton,0.706,True
+Rawalpindi,2004,cotton,0.634,True
+Rawalpindi,2005,cotton,0.637,True
+Rawalpindi,2006,cotton,0.694,True
+Rawalpindi,2007,cotton,0.598,True
+Rawalpindi,2008,cotton,0.669,True
+Rawalpindi,2009,cotton,0.764,True
+Rawalpindi,2010,cotton,0.715,True
+Rawalpindi,2011,cotton,0.735,True
+Rawalpindi,2012,cotton,0.7,True
+Rawalpindi,2013,cotton,0.741,True
+Rawalpindi,2014,cotton,0.713,True
+Rawalpindi,2015,cotton,0.794,True
+Rawalpindi,2016,cotton,0.727,True
+Rawalpindi,2017,cotton,0.583,True
+Rawalpindi,2018,cotton,0.773,True
+Rawalpindi,2019,cotton,0.839,True
+Rawalpindi,2020,cotton,0.746,True
+Rawalpindi,2021,cotton,0.724,True
+Rawalpindi,2022,cotton,0.772,True
+Sargodha,2003,cotton,0.604,True
+Sargodha,2004,cotton,0.581,True
+Sargodha,2005,cotton,0.602,True
+Sargodha,2006,cotton,0.55,True
+Sargodha,2007,cotton,0.594,True
+Sargodha,2008,cotton,0.645,True
+Sargodha,2009,cotton,0.578,True
+Sargodha,2010,cotton,0.57,True
+Sargodha,2011,cotton,0.65,True
+Sargodha,2012,cotton,0.676,True
+Sargodha,2013,cotton,0.643,True
+Sargodha,2014,cotton,0.654,True
+Sargodha,2015,cotton,0.724,True
+Sargodha,2016,cotton,0.653,True
+Sargodha,2017,cotton,0.672,True
+Sargodha,2018,cotton,0.749,True
+Sargodha,2019,cotton,0.703,True
+Sargodha,2020,cotton,0.655,True
+Sargodha,2021,cotton,0.645,True
+Sargodha,2022,cotton,0.725,True
+Gujranwala,2003,cotton,0.746,True
+Gujranwala,2004,cotton,0.726,True
+Gujranwala,2005,cotton,0.794,True
+Gujranwala,2006,cotton,0.727,True
+Gujranwala,2007,cotton,0.728,True
+Gujranwala,2008,cotton,0.754,True
+Gujranwala,2009,cotton,0.733,True
+Gujranwala,2010,cotton,0.685,True
+Gujranwala,2011,cotton,0.776,True
+Gujranwala,2012,cotton,0.771,True
+Gujranwala,2013,cotton,0.798,True
+Gujranwala,2014,cotton,0.835,True
+Gujranwala,2015,cotton,0.883,True
+Gujranwala,2016,cotton,0.767,True
+Gujranwala,2017,cotton,0.848,True
+Gujranwala,2018,cotton,0.865,True
+Gujranwala,2019,cotton,0.746,True
+Gujranwala,2020,cotton,0.952,True
+Gujranwala,2021,cotton,0.879,True
+Gujranwala,2022,cotton,0.918,True
+Bahawalpur,2003,cotton,0.601,True
+Bahawalpur,2004,cotton,0.61,True
+Bahawalpur,2005,cotton,0.646,True
+Bahawalpur,2006,cotton,0.751,True
+Bahawalpur,2007,cotton,0.697,True
+Bahawalpur,2008,cotton,0.725,True
+Bahawalpur,2009,cotton,0.771,True
+Bahawalpur,2010,cotton,0.653,True
+Bahawalpur,2011,cotton,0.705,True
+Bahawalpur,2012,cotton,0.767,True
+Bahawalpur,2013,cotton,0.762,True
+Bahawalpur,2014,cotton,0.749,True
+Bahawalpur,2015,cotton,0.741,True
+Bahawalpur,2016,cotton,0.77,True
+Bahawalpur,2017,cotton,0.787,True
+Bahawalpur,2018,cotton,0.708,True
+Bahawalpur,2019,cotton,0.757,True
+Bahawalpur,2020,cotton,0.766,True
+Bahawalpur,2021,cotton,0.605,True
+Bahawalpur,2022,cotton,0.871,True
+Sahiwal,2003,cotton,0.687,True
+Sahiwal,2004,cotton,0.736,True
+Sahiwal,2005,cotton,0.728,True
+Sahiwal,2006,cotton,0.639,True
+Sahiwal,2007,cotton,0.695,True
+Sahiwal,2008,cotton,0.814,True
+Sahiwal,2009,cotton,0.736,True
+Sahiwal,2010,cotton,0.666,True
+Sahiwal,2011,cotton,0.74,True
+Sahiwal,2012,cotton,0.676,True
+Sahiwal,2013,cotton,0.805,True
+Sahiwal,2014,cotton,0.764,True
+Sahiwal,2015,cotton,0.706,True
+Sahiwal,2016,cotton,0.755,True
+Sahiwal,2017,cotton,0.799,True
+Sahiwal,2018,cotton,0.739,True
+Sahiwal,2019,cotton,0.768,True
+Sahiwal,2020,cotton,0.832,True
+Sahiwal,2021,cotton,0.775,True
+Sahiwal,2022,cotton,0.801,True
+Rahim Yar Khan,2003,cotton,0.688,True
+Rahim Yar Khan,2004,cotton,0.622,True
+Rahim Yar Khan,2005,cotton,0.622,True
+Rahim Yar Khan,2006,cotton,0.633,True
+Rahim Yar Khan,2007,cotton,0.583,True
+Rahim Yar Khan,2008,cotton,0.689,True
+Rahim Yar Khan,2009,cotton,0.583,True
+Rahim Yar Khan,2010,cotton,0.639,True
+Rahim Yar Khan,2011,cotton,0.598,True
+Rahim Yar Khan,2012,cotton,0.681,True
+Rahim Yar Khan,2013,cotton,0.579,True
+Rahim Yar Khan,2014,cotton,0.753,True
+Rahim Yar Khan,2015,cotton,0.64,True
+Rahim Yar Khan,2016,cotton,0.686,True
+Rahim Yar Khan,2017,cotton,0.604,True
+Rahim Yar Khan,2018,cotton,0.644,True
+Rahim Yar Khan,2019,cotton,0.684,True
+Rahim Yar Khan,2020,cotton,0.665,True
+Rahim Yar Khan,2021,cotton,0.671,True
+Rahim Yar Khan,2022,cotton,0.653,True
+Dera Ghazi Khan,2003,cotton,0.781,True
+Dera Ghazi Khan,2004,cotton,0.748,True
+Dera Ghazi Khan,2005,cotton,0.729,True
+Dera Ghazi Khan,2006,cotton,0.691,True
+Dera Ghazi Khan,2007,cotton,0.682,True
+Dera Ghazi Khan,2008,cotton,0.775,True
+Dera Ghazi Khan,2009,cotton,0.787,True
+Dera Ghazi Khan,2010,cotton,0.777,True
+Dera Ghazi Khan,2011,cotton,0.764,True
+Dera Ghazi Khan,2012,cotton,0.819,True
+Dera Ghazi Khan,2013,cotton,0.825,True
+Dera Ghazi Khan,2014,cotton,0.853,True
+Dera Ghazi Khan,2015,cotton,0.804,True
+Dera Ghazi Khan,2016,cotton,0.781,True
+Dera Ghazi Khan,2017,cotton,0.89,True
+Dera Ghazi Khan,2018,cotton,0.834,True
+Dera Ghazi Khan,2019,cotton,0.915,True
+Dera Ghazi Khan,2020,cotton,0.866,True
+Dera Ghazi Khan,2021,cotton,0.894,True
+Dera Ghazi Khan,2022,cotton,0.916,True
+Jhang,2003,cotton,0.722,True
+Jhang,2004,cotton,0.699,True
+Jhang,2005,cotton,0.712,True
+Jhang,2006,cotton,0.74,True
+Jhang,2007,cotton,0.612,True
+Jhang,2008,cotton,0.796,True
+Jhang,2009,cotton,0.778,True
+Jhang,2010,cotton,0.841,True
+Jhang,2011,cotton,0.722,True
+Jhang,2012,cotton,0.851,True
+Jhang,2013,cotton,0.791,True
+Jhang,2014,cotton,0.827,True
+Jhang,2015,cotton,0.893,True
+Jhang,2016,cotton,0.697,True
+Jhang,2017,cotton,0.886,True
+Jhang,2018,cotton,0.902,True
+Jhang,2019,cotton,0.781,True
+Jhang,2020,cotton,0.865,True
+Jhang,2021,cotton,0.942,True
+Jhang,2022,cotton,0.804,True
+Okara,2003,cotton,0.674,True
+Okara,2004,cotton,0.692,True
+Okara,2005,cotton,0.712,True
+Okara,2006,cotton,0.727,True
+Okara,2007,cotton,0.696,True
+Okara,2008,cotton,0.709,True
+Okara,2009,cotton,0.67,True
+Okara,2010,cotton,0.684,True
+Okara,2011,cotton,0.703,True
+Okara,2012,cotton,0.729,True
+Okara,2013,cotton,0.712,True
+Okara,2014,cotton,0.74,True
+Okara,2015,cotton,0.628,True
+Okara,2016,cotton,0.606,True
+Okara,2017,cotton,0.79,True
+Okara,2018,cotton,0.805,True
+Okara,2019,cotton,0.823,True
+Okara,2020,cotton,0.871,True
+Okara,2021,cotton,0.863,True
+Okara,2022,cotton,0.783,True
+Sialkot,2003,cotton,0.694,True
+Sialkot,2004,cotton,0.709,True
+Sialkot,2005,cotton,0.734,True
+Sialkot,2006,cotton,0.647,True
+Sialkot,2007,cotton,0.667,True
+Sialkot,2008,cotton,0.669,True
+Sialkot,2009,cotton,0.74,True
+Sialkot,2010,cotton,0.735,True
+Sialkot,2011,cotton,0.715,True
+Sialkot,2012,cotton,0.702,True
+Sialkot,2013,cotton,0.619,True
+Sialkot,2014,cotton,0.722,True
+Sialkot,2015,cotton,0.735,True
+Sialkot,2016,cotton,0.756,True
+Sialkot,2017,cotton,0.761,True
+Sialkot,2018,cotton,0.799,True
+Sialkot,2019,cotton,0.768,True
+Sialkot,2020,cotton,0.751,True
+Sialkot,2021,cotton,0.847,True
+Sialkot,2022,cotton,0.799,True
+Bahawalnagar,2003,cotton,0.615,True
+Bahawalnagar,2004,cotton,0.677,True
+Bahawalnagar,2005,cotton,0.59,True
+Bahawalnagar,2006,cotton,0.608,True
+Bahawalnagar,2007,cotton,0.683,True
+Bahawalnagar,2008,cotton,0.701,True
+Bahawalnagar,2009,cotton,0.67,True
+Bahawalnagar,2010,cotton,0.699,True
+Bahawalnagar,2011,cotton,0.653,True
+Bahawalnagar,2012,cotton,0.692,True
+Bahawalnagar,2013,cotton,0.667,True
+Bahawalnagar,2014,cotton,0.709,True
+Bahawalnagar,2015,cotton,0.517,True
+Bahawalnagar,2016,cotton,0.792,True
+Bahawalnagar,2017,cotton,0.798,True
+Bahawalnagar,2018,cotton,0.802,True
+Bahawalnagar,2019,cotton,0.804,True
+Bahawalnagar,2020,cotton,0.802,True
+Bahawalnagar,2021,cotton,0.84,True
+Bahawalnagar,2022,cotton,0.81,True
+Lahore,2003,maize,4.803,True
+Lahore,2004,maize,4.604,True
+Lahore,2005,maize,4.473,True
+Lahore,2006,maize,4.962,True
+Lahore,2007,maize,5.349,True
+Lahore,2008,maize,4.929,True
+Lahore,2009,maize,4.924,True
+Lahore,2010,maize,5.326,True
+Lahore,2011,maize,5.042,True
+Lahore,2012,maize,4.754,True
+Lahore,2013,maize,5.213,True
+Lahore,2014,maize,5.025,True
+Lahore,2015,maize,4.955,True
+Lahore,2016,maize,5.4,True
+Lahore,2017,maize,5.78,True
+Lahore,2018,maize,5.15,True
+Lahore,2019,maize,5.775,True
+Lahore,2020,maize,5.33,True
+Lahore,2021,maize,5.833,True
+Lahore,2022,maize,5.968,True
+Faisalabad,2003,maize,4.992,True
+Faisalabad,2004,maize,5.46,True
+Faisalabad,2005,maize,5.135,True
+Faisalabad,2006,maize,4.717,True
+Faisalabad,2007,maize,5.006,True
+Faisalabad,2008,maize,5.003,True
+Faisalabad,2009,maize,4.823,True
+Faisalabad,2010,maize,4.892,True
+Faisalabad,2011,maize,5.509,True
+Faisalabad,2012,maize,4.987,True
+Faisalabad,2013,maize,5.517,True
+Faisalabad,2014,maize,5.722,True
+Faisalabad,2015,maize,5.548,True
+Faisalabad,2016,maize,5.536,True
+Faisalabad,2017,maize,6.084,True
+Faisalabad,2018,maize,4.922,True
+Faisalabad,2019,maize,5.138,True
+Faisalabad,2020,maize,5.581,True
+Faisalabad,2021,maize,6.407,True
+Faisalabad,2022,maize,6.057,True
+Multan,2003,maize,4.578,True
+Multan,2004,maize,4.846,True
+Multan,2005,maize,4.616,True
+Multan,2006,maize,4.269,True
+Multan,2007,maize,4.079,True
+Multan,2008,maize,4.758,True
+Multan,2009,maize,4.606,True
+Multan,2010,maize,5.056,True
+Multan,2011,maize,4.053,True
+Multan,2012,maize,5.125,True
+Multan,2013,maize,5.024,True
+Multan,2014,maize,5.097,True
+Multan,2015,maize,5.536,True
+Multan,2016,maize,5.034,True
+Multan,2017,maize,4.934,True
+Multan,2018,maize,5.346,True
+Multan,2019,maize,5.452,True
+Multan,2020,maize,5.482,True
+Multan,2021,maize,5.319,True
+Multan,2022,maize,5.378,True
+Rawalpindi,2003,maize,4.362,True
+Rawalpindi,2004,maize,4.584,True
+Rawalpindi,2005,maize,4.716,True
+Rawalpindi,2006,maize,4.428,True
+Rawalpindi,2007,maize,4.871,True
+Rawalpindi,2008,maize,4.491,True
+Rawalpindi,2009,maize,4.862,True
+Rawalpindi,2010,maize,5.109,True
+Rawalpindi,2011,maize,4.802,True
+Rawalpindi,2012,maize,5.262,True
+Rawalpindi,2013,maize,4.964,True
+Rawalpindi,2014,maize,4.84,True
+Rawalpindi,2015,maize,5.115,True
+Rawalpindi,2016,maize,5.386,True
+Rawalpindi,2017,maize,4.442,True
+Rawalpindi,2018,maize,4.95,True
+Rawalpindi,2019,maize,5.48,True
+Rawalpindi,2020,maize,5.166,True
+Rawalpindi,2021,maize,5.848,True
+Rawalpindi,2022,maize,5.764,True
+Sargodha,2003,maize,3.863,True
+Sargodha,2004,maize,3.872,True
+Sargodha,2005,maize,3.853,True
+Sargodha,2006,maize,4.193,True
+Sargodha,2007,maize,4.257,True
+Sargodha,2008,maize,4.214,True
+Sargodha,2009,maize,3.916,True
+Sargodha,2010,maize,4.168,True
+Sargodha,2011,maize,4.106,True
+Sargodha,2012,maize,4.389,True
+Sargodha,2013,maize,4.19,True
+Sargodha,2014,maize,4.584,True
+Sargodha,2015,maize,4.835,True
+Sargodha,2016,maize,4.575,True
+Sargodha,2017,maize,4.997,True
+Sargodha,2018,maize,4.743,True
+Sargodha,2019,maize,4.78,True
+Sargodha,2020,maize,4.346,True
+Sargodha,2021,maize,4.809,True
+Sargodha,2022,maize,4.897,True
+Gujranwala,2003,maize,5.407,True
+Gujranwala,2004,maize,4.756,True
+Gujranwala,2005,maize,5.475,True
+Gujranwala,2006,maize,5.297,True
+Gujranwala,2007,maize,5.011,True
+Gujranwala,2008,maize,5.116,True
+Gujranwala,2009,maize,4.574,True
+Gujranwala,2010,maize,5.107,True
+Gujranwala,2011,maize,5.284,True
+Gujranwala,2012,maize,4.928,True
+Gujranwala,2013,maize,6.207,True
+Gujranwala,2014,maize,6.246,True
+Gujranwala,2015,maize,6.107,True
+Gujranwala,2016,maize,5.71,True
+Gujranwala,2017,maize,5.269,True
+Gujranwala,2018,maize,5.995,True
+Gujranwala,2019,maize,5.222,True
+Gujranwala,2020,maize,6.102,True
+Gujranwala,2021,maize,6.028,True
+Gujranwala,2022,maize,6.47,True
+Bahawalpur,2003,maize,3.89,True
+Bahawalpur,2004,maize,4.582,True
+Bahawalpur,2005,maize,4.573,True
+Bahawalpur,2006,maize,4.959,True
+Bahawalpur,2007,maize,4.765,True
+Bahawalpur,2008,maize,5.583,True
+Bahawalpur,2009,maize,5.363,True
+Bahawalpur,2010,maize,4.062,True
+Bahawalpur,2011,maize,4.937,True
+Bahawalpur,2012,maize,4.868,True
+Bahawalpur,2013,maize,4.798,True
+Bahawalpur,2014,maize,5.251,True
+Bahawalpur,2015,maize,5.139,True
+Bahawalpur,2016,maize,5.411,True
+Bahawalpur,2017,maize,5.248,True
+Bahawalpur,2018,maize,4.616,True
+Bahawalpur,2019,maize,4.917,True
+Bahawalpur,2020,maize,5.317,True
+Bahawalpur,2021,maize,4.091,True
+Bahawalpur,2022,maize,6.0,True
+Sahiwal,2003,maize,4.87,True
+Sahiwal,2004,maize,4.802,True
+Sahiwal,2005,maize,4.835,True
+Sahiwal,2006,maize,4.409,True
+Sahiwal,2007,maize,4.757,True
+Sahiwal,2008,maize,4.835,True
+Sahiwal,2009,maize,5.066,True
+Sahiwal,2010,maize,4.806,True
+Sahiwal,2011,maize,5.572,True
+Sahiwal,2012,maize,4.544,True
+Sahiwal,2013,maize,5.035,True
+Sahiwal,2014,maize,5.191,True
+Sahiwal,2015,maize,4.769,True
+Sahiwal,2016,maize,5.142,True
+Sahiwal,2017,maize,5.246,True
+Sahiwal,2018,maize,5.4,True
+Sahiwal,2019,maize,4.943,True
+Sahiwal,2020,maize,5.872,True
+Sahiwal,2021,maize,5.739,True
+Sahiwal,2022,maize,5.404,True
+Rahim Yar Khan,2003,maize,4.643,True
+Rahim Yar Khan,2004,maize,4.484,True
+Rahim Yar Khan,2005,maize,4.264,True
+Rahim Yar Khan,2006,maize,4.185,True
+Rahim Yar Khan,2007,maize,3.937,True
+Rahim Yar Khan,2008,maize,5.168,True
+Rahim Yar Khan,2009,maize,3.738,True
+Rahim Yar Khan,2010,maize,4.496,True
+Rahim Yar Khan,2011,maize,4.347,True
+Rahim Yar Khan,2012,maize,4.276,True
+Rahim Yar Khan,2013,maize,4.221,True
+Rahim Yar Khan,2014,maize,5.256,True
+Rahim Yar Khan,2015,maize,4.495,True
+Rahim Yar Khan,2016,maize,4.442,True
+Rahim Yar Khan,2017,maize,4.575,True
+Rahim Yar Khan,2018,maize,4.365,True
+Rahim Yar Khan,2019,maize,4.263,True
+Rahim Yar Khan,2020,maize,4.574,True
+Rahim Yar Khan,2021,maize,4.372,True
+Rahim Yar Khan,2022,maize,4.283,True
+Dera Ghazi Khan,2003,maize,4.92,True
+Dera Ghazi Khan,2004,maize,5.256,True
+Dera Ghazi Khan,2005,maize,5.485,True
+Dera Ghazi Khan,2006,maize,4.76,True
+Dera Ghazi Khan,2007,maize,4.795,True
+Dera Ghazi Khan,2008,maize,5.637,True
+Dera Ghazi Khan,2009,maize,5.403,True
+Dera Ghazi Khan,2010,maize,5.097,True
+Dera Ghazi Khan,2011,maize,5.881,True
+Dera Ghazi Khan,2012,maize,5.466,True
+Dera Ghazi Khan,2013,maize,5.357,True
+Dera Ghazi Khan,2014,maize,5.822,True
+Dera Ghazi Khan,2015,maize,5.48,True
+Dera Ghazi Khan,2016,maize,5.863,True
+Dera Ghazi Khan,2017,maize,6.055,True
+Dera Ghazi Khan,2018,maize,5.217,True
+Dera Ghazi Khan,2019,maize,6.34,True
+Dera Ghazi Khan,2020,maize,6.307,True
+Dera Ghazi Khan,2021,maize,6.187,True
+Dera Ghazi Khan,2022,maize,6.386,True
+Jhang,2003,maize,4.985,True
+Jhang,2004,maize,4.737,True
+Jhang,2005,maize,4.968,True
+Jhang,2006,maize,4.853,True
+Jhang,2007,maize,4.264,True
+Jhang,2008,maize,5.37,True
+Jhang,2009,maize,5.435,True
+Jhang,2010,maize,5.584,True
+Jhang,2011,maize,5.898,True
+Jhang,2012,maize,5.476,True
+Jhang,2013,maize,5.471,True
+Jhang,2014,maize,5.629,True
+Jhang,2015,maize,5.383,True
+Jhang,2016,maize,4.893,True
+Jhang,2017,maize,6.107,True
+Jhang,2018,maize,5.866,True
+Jhang,2019,maize,5.41,True
+Jhang,2020,maize,5.798,True
+Jhang,2021,maize,6.412,True
+Jhang,2022,maize,5.729,True
+Okara,2003,maize,4.662,True
+Okara,2004,maize,4.933,True
+Okara,2005,maize,4.487,True
+Okara,2006,maize,5.244,True
+Okara,2007,maize,4.196,True
+Okara,2008,maize,4.562,True
+Okara,2009,maize,5.01,True
+Okara,2010,maize,4.621,True
+Okara,2011,maize,5.217,True
+Okara,2012,maize,5.32,True
+Okara,2013,maize,4.841,True
+Okara,2014,maize,5.194,True
+Okara,2015,maize,4.44,True
+Okara,2016,maize,3.925,True
+Okara,2017,maize,5.609,True
+Okara,2018,maize,5.55,True
+Okara,2019,maize,5.534,True
+Okara,2020,maize,6.012,True
+Okara,2021,maize,5.614,True
+Okara,2022,maize,5.203,True
+Sialkot,2003,maize,4.837,True
+Sialkot,2004,maize,4.343,True
+Sialkot,2005,maize,4.781,True
+Sialkot,2006,maize,4.33,True
+Sialkot,2007,maize,4.597,True
+Sialkot,2008,maize,4.701,True
+Sialkot,2009,maize,4.568,True
+Sialkot,2010,maize,5.379,True
+Sialkot,2011,maize,4.389,True
+Sialkot,2012,maize,5.177,True
+Sialkot,2013,maize,4.211,True
+Sialkot,2014,maize,5.023,True
+Sialkot,2015,maize,4.897,True
+Sialkot,2016,maize,5.514,True
+Sialkot,2017,maize,5.244,True
+Sialkot,2018,maize,5.466,True
+Sialkot,2019,maize,5.377,True
+Sialkot,2020,maize,5.139,True
+Sialkot,2021,maize,5.726,True
+Sialkot,2022,maize,5.074,True
+Bahawalnagar,2003,maize,3.609,True
+Bahawalnagar,2004,maize,4.818,True
+Bahawalnagar,2005,maize,3.986,True
+Bahawalnagar,2006,maize,4.128,True
+Bahawalnagar,2007,maize,4.733,True
+Bahawalnagar,2008,maize,4.944,True
+Bahawalnagar,2009,maize,4.784,True
+Bahawalnagar,2010,maize,4.398,True
+Bahawalnagar,2011,maize,4.444,True
+Bahawalnagar,2012,maize,4.571,True
+Bahawalnagar,2013,maize,4.07,True
+Bahawalnagar,2014,maize,4.724,True
+Bahawalnagar,2015,maize,3.792,True
+Bahawalnagar,2016,maize,5.383,True
+Bahawalnagar,2017,maize,5.582,True
+Bahawalnagar,2018,maize,5.367,True
+Bahawalnagar,2019,maize,5.346,True
+Bahawalnagar,2020,maize,5.107,True
+Bahawalnagar,2021,maize,5.285,True
+Bahawalnagar,2022,maize,5.51,True
+Lahore,2003,rice,2.497,True
+Lahore,2004,rice,2.301,True
+Lahore,2005,rice,2.353,True
+Lahore,2006,rice,2.427,True
+Lahore,2007,rice,2.466,True
+Lahore,2008,rice,2.479,True
+Lahore,2009,rice,2.335,True
+Lahore,2010,rice,2.557,True
+Lahore,2011,rice,2.718,True
+Lahore,2012,rice,2.567,True
+Lahore,2013,rice,2.474,True
+Lahore,2014,rice,2.768,True
+Lahore,2015,rice,2.623,True
+Lahore,2016,rice,3.033,True
+Lahore,2017,rice,2.758,True
+Lahore,2018,rice,2.628,True
+Lahore,2019,rice,2.742,True
+Lahore,2020,rice,2.863,True
+Lahore,2021,rice,3.046,True
+Lahore,2022,rice,3.277,True
+Faisalabad,2003,rice,2.437,True
+Faisalabad,2004,rice,2.579,True
+Faisalabad,2005,rice,2.676,True
+Faisalabad,2006,rice,2.548,True
+Faisalabad,2007,rice,2.892,True
+Faisalabad,2008,rice,2.458,True
+Faisalabad,2009,rice,2.405,True
+Faisalabad,2010,rice,2.428,True
+Faisalabad,2011,rice,2.672,True
+Faisalabad,2012,rice,2.377,True
+Faisalabad,2013,rice,2.827,True
+Faisalabad,2014,rice,2.628,True
+Faisalabad,2015,rice,2.858,True
+Faisalabad,2016,rice,2.784,True
+Faisalabad,2017,rice,2.805,True
+Faisalabad,2018,rice,2.867,True
+Faisalabad,2019,rice,2.683,True
+Faisalabad,2020,rice,2.742,True
+Faisalabad,2021,rice,2.82,True
+Faisalabad,2022,rice,3.016,True
+Multan,2003,rice,2.272,True
+Multan,2004,rice,2.242,True
+Multan,2005,rice,2.21,True
+Multan,2006,rice,2.24,True
+Multan,2007,rice,1.978,True
+Multan,2008,rice,2.349,True
+Multan,2009,rice,2.413,True
+Multan,2010,rice,2.322,True
+Multan,2011,rice,2.306,True
+Multan,2012,rice,2.297,True
+Multan,2013,rice,2.431,True
+Multan,2014,rice,2.467,True
+Multan,2015,rice,2.504,True
+Multan,2016,rice,2.443,True
+Multan,2017,rice,2.4,True
+Multan,2018,rice,2.537,True
+Multan,2019,rice,2.681,True
+Multan,2020,rice,2.718,True
+Multan,2021,rice,2.759,True
+Multan,2022,rice,2.741,True
+Rawalpindi,2003,rice,2.467,True
+Rawalpindi,2004,rice,2.157,True
+Rawalpindi,2005,rice,2.327,True
+Rawalpindi,2006,rice,2.213,True
+Rawalpindi,2007,rice,2.253,True
+Rawalpindi,2008,rice,2.514,True
+Rawalpindi,2009,rice,2.333,True
+Rawalpindi,2010,rice,2.742,True
+Rawalpindi,2011,rice,2.757,True
+Rawalpindi,2012,rice,2.296,True
+Rawalpindi,2013,rice,2.643,True
+Rawalpindi,2014,rice,2.398,True
+Rawalpindi,2015,rice,2.617,True
+Rawalpindi,2016,rice,2.65,True
+Rawalpindi,2017,rice,2.188,True
+Rawalpindi,2018,rice,2.613,True
+Rawalpindi,2019,rice,2.916,True
+Rawalpindi,2020,rice,2.586,True
+Rawalpindi,2021,rice,2.861,True
+Rawalpindi,2022,rice,2.752,True
+Sargodha,2003,rice,2.213,True
+Sargodha,2004,rice,2.033,True
+Sargodha,2005,rice,1.936,True
+Sargodha,2006,rice,2.085,True
+Sargodha,2007,rice,2.183,True
+Sargodha,2008,rice,2.111,True
+Sargodha,2009,rice,2.059,True
+Sargodha,2010,rice,2.149,True
+Sargodha,2011,rice,1.945,True
+Sargodha,2012,rice,2.421,True
+Sargodha,2013,rice,2.446,True
+Sargodha,2014,rice,2.398,True
+Sargodha,2015,rice,2.433,True
+Sargodha,2016,rice,2.396,True
+Sargodha,2017,rice,2.293,True
+Sargodha,2018,rice,2.518,True
+Sargodha,2019,rice,2.48,True
+Sargodha,2020,rice,2.192,True
+Sargodha,2021,rice,2.355,True
+Sargodha,2022,rice,2.572,True
+Gujranwala,2003,rice,2.547,True
+Gujranwala,2004,rice,2.667,True
+Gujranwala,2005,rice,2.902,True
+Gujranwala,2006,rice,2.833,True
+Gujranwala,2007,rice,2.758,True
+Gujranwala,2008,rice,2.632,True
+Gujranwala,2009,rice,2.761,True
+Gujranwala,2010,rice,2.408,True
+Gujranwala,2011,rice,2.825,True
+Gujranwala,2012,rice,2.769,True
+Gujranwala,2013,rice,2.691,True
+Gujranwala,2014,rice,3.05,True
+Gujranwala,2015,rice,3.027,True
+Gujranwala,2016,rice,2.919,True
+Gujranwala,2017,rice,2.672,True
+Gujranwala,2018,rice,3.135,True
+Gujranwala,2019,rice,2.792,True
+Gujranwala,2020,rice,3.229,True
+Gujranwala,2021,rice,3.071,True
+Gujranwala,2022,rice,3.191,True
+Bahawalpur,2003,rice,2.145,True
+Bahawalpur,2004,rice,2.304,True
+Bahawalpur,2005,rice,2.014,True
+Bahawalpur,2006,rice,2.508,True
+Bahawalpur,2007,rice,2.578,True
+Bahawalpur,2008,rice,2.345,True
+Bahawalpur,2009,rice,2.806,True
+Bahawalpur,2010,rice,2.437,True
+Bahawalpur,2011,rice,2.392,True
+Bahawalpur,2012,rice,2.46,True
+Bahawalpur,2013,rice,2.755,True
+Bahawalpur,2014,rice,2.414,True
+Bahawalpur,2015,rice,2.453,True
+Bahawalpur,2016,rice,2.809,True
+Bahawalpur,2017,rice,2.761,True
+Bahawalpur,2018,rice,2.821,True
+Bahawalpur,2019,rice,2.584,True
+Bahawalpur,2020,rice,2.694,True
+Bahawalpur,2021,rice,2.332,True
+Bahawalpur,2022,rice,2.878,True
+Sahiwal,2003,rice,2.369,True
+Sahiwal,2004,rice,2.285,True
+Sahiwal,2005,rice,2.406,True
+Sahiwal,2006,rice,2.195,True
+Sahiwal,2007,rice,2.638,True
+Sahiwal,2008,rice,2.383,True
+Sahiwal,2009,rice,2.558,True
+Sahiwal,2010,rice,2.226,True
+Sahiwal,2011,rice,2.489,True
+Sahiwal,2012,rice,2.448,True
+Sahiwal,2013,rice,2.669,True
+Sahiwal,2014,rice,2.679,True
+Sahiwal,2015,rice,2.309,True
+Sahiwal,2016,rice,2.615,True
+Sahiwal,2017,rice,2.956,True
+Sahiwal,2018,rice,2.862,True
+Sahiwal,2019,rice,2.932,True
+Sahiwal,2020,rice,2.917,True
+Sahiwal,2021,rice,3.027,True
+Sahiwal,2022,rice,2.572,True
+Rahim Yar Khan,2003,rice,1.992,True
+Rahim Yar Khan,2004,rice,2.078,True
+Rahim Yar Khan,2005,rice,2.166,True
+Rahim Yar Khan,2006,rice,2.144,True
+Rahim Yar Khan,2007,rice,2.092,True
+Rahim Yar Khan,2008,rice,2.432,True
+Rahim Yar Khan,2009,rice,2.053,True
+Rahim Yar Khan,2010,rice,2.175,True
+Rahim Yar Khan,2011,rice,2.204,True
+Rahim Yar Khan,2012,rice,2.307,True
+Rahim Yar Khan,2013,rice,2.128,True
+Rahim Yar Khan,2014,rice,2.401,True
+Rahim Yar Khan,2015,rice,2.095,True
+Rahim Yar Khan,2016,rice,2.28,True
+Rahim Yar Khan,2017,rice,2.455,True
+Rahim Yar Khan,2018,rice,2.401,True
+Rahim Yar Khan,2019,rice,2.342,True
+Rahim Yar Khan,2020,rice,2.246,True
+Rahim Yar Khan,2021,rice,2.365,True
+Rahim Yar Khan,2022,rice,2.416,True
+Dera Ghazi Khan,2003,rice,2.763,True
+Dera Ghazi Khan,2004,rice,2.666,True
+Dera Ghazi Khan,2005,rice,2.63,True
+Dera Ghazi Khan,2006,rice,2.676,True
+Dera Ghazi Khan,2007,rice,2.339,True
+Dera Ghazi Khan,2008,rice,2.674,True
+Dera Ghazi Khan,2009,rice,2.571,True
+Dera Ghazi Khan,2010,rice,2.592,True
+Dera Ghazi Khan,2011,rice,2.731,True
+Dera Ghazi Khan,2012,rice,2.685,True
+Dera Ghazi Khan,2013,rice,2.735,True
+Dera Ghazi Khan,2014,rice,2.64,True
+Dera Ghazi Khan,2015,rice,3.155,True
+Dera Ghazi Khan,2016,rice,2.934,True
+Dera Ghazi Khan,2017,rice,3.246,True
+Dera Ghazi Khan,2018,rice,3.077,True
+Dera Ghazi Khan,2019,rice,2.999,True
+Dera Ghazi Khan,2020,rice,2.974,True
+Dera Ghazi Khan,2021,rice,3.08,True
+Dera Ghazi Khan,2022,rice,3.067,True
+Jhang,2003,rice,2.529,True
+Jhang,2004,rice,2.356,True
+Jhang,2005,rice,2.692,True
+Jhang,2006,rice,2.628,True
+Jhang,2007,rice,2.417,True
+Jhang,2008,rice,2.677,True
+Jhang,2009,rice,2.893,True
+Jhang,2010,rice,2.65,True
+Jhang,2011,rice,2.831,True
+Jhang,2012,rice,2.732,True
+Jhang,2013,rice,2.776,True
+Jhang,2014,rice,2.754,True
+Jhang,2015,rice,2.873,True
+Jhang,2016,rice,2.395,True
+Jhang,2017,rice,3.035,True
+Jhang,2018,rice,3.12,True
+Jhang,2019,rice,2.729,True
+Jhang,2020,rice,3.134,True
+Jhang,2021,rice,3.15,True
+Jhang,2022,rice,2.83,True
+Okara,2003,rice,2.211,True
+Okara,2004,rice,2.486,True
+Okara,2005,rice,2.376,True
+Okara,2006,rice,2.503,True
+Okara,2007,rice,2.246,True
+Okara,2008,rice,2.291,True
+Okara,2009,rice,2.342,True
+Okara,2010,rice,2.389,True
+Okara,2011,rice,2.556,True
+Okara,2012,rice,2.46,True
+Okara,2013,rice,2.497,True
+Okara,2014,rice,2.733,True
+Okara,2015,rice,2.414,True
+Okara,2016,rice,2.244,True
+Okara,2017,rice,2.412,True
+Okara,2018,rice,2.876,True
+Okara,2019,rice,2.761,True
+Okara,2020,rice,2.787,True
+Okara,2021,rice,2.808,True
+Okara,2022,rice,2.755,True
+Sialkot,2003,rice,2.307,True
+Sialkot,2004,rice,2.189,True
+Sialkot,2005,rice,2.518,True
+Sialkot,2006,rice,2.216,True
+Sialkot,2007,rice,2.234,True
+Sialkot,2008,rice,2.193,True
+Sialkot,2009,rice,2.511,True
+Sialkot,2010,rice,2.475,True
+Sialkot,2011,rice,2.528,True
+Sialkot,2012,rice,2.349,True
+Sialkot,2013,rice,2.333,True
+Sialkot,2014,rice,2.691,True
+Sialkot,2015,rice,2.37,True
+Sialkot,2016,rice,2.745,True
+Sialkot,2017,rice,2.845,True
+Sialkot,2018,rice,2.787,True
+Sialkot,2019,rice,2.566,True
+Sialkot,2020,rice,2.605,True
+Sialkot,2021,rice,2.885,True
+Sialkot,2022,rice,2.993,True
+Bahawalnagar,2003,rice,2.096,True
+Bahawalnagar,2004,rice,2.261,True
+Bahawalnagar,2005,rice,2.162,True
+Bahawalnagar,2006,rice,2.185,True
+Bahawalnagar,2007,rice,2.456,True
+Bahawalnagar,2008,rice,2.226,True
+Bahawalnagar,2009,rice,2.515,True
+Bahawalnagar,2010,rice,2.37,True
+Bahawalnagar,2011,rice,2.26,True
+Bahawalnagar,2012,rice,2.293,True
+Bahawalnagar,2013,rice,2.448,True
+Bahawalnagar,2014,rice,2.388,True
+Bahawalnagar,2015,rice,2.03,True
+Bahawalnagar,2016,rice,2.775,True
+Bahawalnagar,2017,rice,2.432,True
+Bahawalnagar,2018,rice,2.825,True
+Bahawalnagar,2019,rice,2.634,True
+Bahawalnagar,2020,rice,2.725,True
+Bahawalnagar,2021,rice,2.585,True
+Bahawalnagar,2022,rice,3.088,True
+Lahore,2003,sugarcane,58.1,True
+Lahore,2004,sugarcane,55.085,True
+Lahore,2005,sugarcane,57.672,True
+Lahore,2006,sugarcane,60.012,True
+Lahore,2007,sugarcane,61.03,True
+Lahore,2008,sugarcane,65.595,True
+Lahore,2009,sugarcane,62.425,True
+Lahore,2010,sugarcane,66.82,True
+Lahore,2011,sugarcane,64.647,True
+Lahore,2012,sugarcane,62.339,True
+Lahore,2013,sugarcane,58.554,True
+Lahore,2014,sugarcane,62.134,True
+Lahore,2015,sugarcane,65.621,True
+Lahore,2016,sugarcane,64.806,True
+Lahore,2017,sugarcane,71.518,True
+Lahore,2018,sugarcane,66.938,True
+Lahore,2019,sugarcane,67.739,True
+Lahore,2020,sugarcane,69.186,True
+Lahore,2021,sugarcane,76.849,True
+Lahore,2022,sugarcane,75.106,True
+Faisalabad,2003,sugarcane,54.242,True
+Faisalabad,2004,sugarcane,60.114,True
+Faisalabad,2005,sugarcane,63.738,True
+Faisalabad,2006,sugarcane,58.667,True
+Faisalabad,2007,sugarcane,65.296,True
+Faisalabad,2008,sugarcane,55.612,True
+Faisalabad,2009,sugarcane,59.592,True
+Faisalabad,2010,sugarcane,62.709,True
+Faisalabad,2011,sugarcane,67.858,True
+Faisalabad,2012,sugarcane,62.19,True
+Faisalabad,2013,sugarcane,69.25,True
+Faisalabad,2014,sugarcane,62.483,True
+Faisalabad,2015,sugarcane,66.851,True
+Faisalabad,2016,sugarcane,67.823,True
+Faisalabad,2017,sugarcane,66.903,True
+Faisalabad,2018,sugarcane,69.078,True
+Faisalabad,2019,sugarcane,68.742,True
+Faisalabad,2020,sugarcane,66.012,True
+Faisalabad,2021,sugarcane,72.391,True
+Faisalabad,2022,sugarcane,69.272,True
+Multan,2003,sugarcane,55.709,True
+Multan,2004,sugarcane,50.434,True
+Multan,2005,sugarcane,53.21,True
+Multan,2006,sugarcane,50.474,True
+Multan,2007,sugarcane,52.548,True
+Multan,2008,sugarcane,61.613,True
+Multan,2009,sugarcane,57.685,True
+Multan,2010,sugarcane,55.619,True
+Multan,2011,sugarcane,54.621,True
+Multan,2012,sugarcane,58.93,True
+Multan,2013,sugarcane,60.143,True
+Multan,2014,sugarcane,61.973,True
+Multan,2015,sugarcane,65.751,True
+Multan,2016,sugarcane,60.62,True
+Multan,2017,sugarcane,59.915,True
+Multan,2018,sugarcane,63.698,True
+Multan,2019,sugarcane,67.178,True
+Multan,2020,sugarcane,64.238,True
+Multan,2021,sugarcane,65.264,True
+Multan,2022,sugarcane,63.787,True
+Rawalpindi,2003,sugarcane,57.187,True
+Rawalpindi,2004,sugarcane,50.547,True
+Rawalpindi,2005,sugarcane,55.615,True
+Rawalpindi,2006,sugarcane,56.445,True
+Rawalpindi,2007,sugarcane,56.328,True
+Rawalpindi,2008,sugarcane,53.273,True
+Rawalpindi,2009,sugarcane,57.934,True
+Rawalpindi,2010,sugarcane,61.981,True
+Rawalpindi,2011,sugarcane,61.325,True
+Rawalpindi,2012,sugarcane,57.948,True
+Rawalpindi,2013,sugarcane,66.362,True
+Rawalpindi,2014,sugarcane,61.46,True
+Rawalpindi,2015,sugarcane,61.622,True
+Rawalpindi,2016,sugarcane,70.562,True
+Rawalpindi,2017,sugarcane,59.825,True
+Rawalpindi,2018,sugarcane,58.254,True
+Rawalpindi,2019,sugarcane,65.37,True
+Rawalpindi,2020,sugarcane,62.734,True
+Rawalpindi,2021,sugarcane,60.593,True
+Rawalpindi,2022,sugarcane,69.644,True
+Sargodha,2003,sugarcane,51.566,True
+Sargodha,2004,sugarcane,46.231,True
+Sargodha,2005,sugarcane,48.34,True
+Sargodha,2006,sugarcane,46.886,True
+Sargodha,2007,sugarcane,47.996,True
+Sargodha,2008,sugarcane,52.555,True
+Sargodha,2009,sugarcane,51.233,True
+Sargodha,2010,sugarcane,51.006,True
+Sargodha,2011,sugarcane,52.498,True
+Sargodha,2012,sugarcane,53.746,True
+Sargodha,2013,sugarcane,53.484,True
+Sargodha,2014,sugarcane,53.862,True
+Sargodha,2015,sugarcane,56.616,True
+Sargodha,2016,sugarcane,57.426,True
+Sargodha,2017,sugarcane,57.181,True
+Sargodha,2018,sugarcane,55.457,True
+Sargodha,2019,sugarcane,56.942,True
+Sargodha,2020,sugarcane,55.879,True
+Sargodha,2021,sugarcane,56.523,True
+Sargodha,2022,sugarcane,62.288,True
+Gujranwala,2003,sugarcane,61.736,True
+Gujranwala,2004,sugarcane,62.107,True
+Gujranwala,2005,sugarcane,61.216,True
+Gujranwala,2006,sugarcane,65.22,True
+Gujranwala,2007,sugarcane,66.979,True
+Gujranwala,2008,sugarcane,65.99,True
+Gujranwala,2009,sugarcane,68.624,True
+Gujranwala,2010,sugarcane,57.145,True
+Gujranwala,2011,sugarcane,66.449,True
+Gujranwala,2012,sugarcane,69.161,True
+Gujranwala,2013,sugarcane,63.452,True
+Gujranwala,2014,sugarcane,71.223,True
+Gujranwala,2015,sugarcane,70.323,True
+Gujranwala,2016,sugarcane,69.643,True
+Gujranwala,2017,sugarcane,68.951,True
+Gujranwala,2018,sugarcane,76.029,True
+Gujranwala,2019,sugarcane,71.174,True
+Gujranwala,2020,sugarcane,70.603,True
+Gujranwala,2021,sugarcane,71.252,True
+Gujranwala,2022,sugarcane,78.578,True
+Bahawalpur,2003,sugarcane,51.649,True
+Bahawalpur,2004,sugarcane,59.244,True
+Bahawalpur,2005,sugarcane,53.713,True
+Bahawalpur,2006,sugarcane,61.892,True
+Bahawalpur,2007,sugarcane,58.855,True
+Bahawalpur,2008,sugarcane,58.007,True
+Bahawalpur,2009,sugarcane,61.679,True
+Bahawalpur,2010,sugarcane,62.213,True
+Bahawalpur,2011,sugarcane,62.821,True
+Bahawalpur,2012,sugarcane,56.881,True
+Bahawalpur,2013,sugarcane,60.68,True
+Bahawalpur,2014,sugarcane,64.258,True
+Bahawalpur,2015,sugarcane,63.183,True
+Bahawalpur,2016,sugarcane,70.577,True
+Bahawalpur,2017,sugarcane,66.659,True
+Bahawalpur,2018,sugarcane,64.463,True
+Bahawalpur,2019,sugarcane,64.716,True
+Bahawalpur,2020,sugarcane,67.196,True
+Bahawalpur,2021,sugarcane,60.244,True
+Bahawalpur,2022,sugarcane,68.082,True
+Sahiwal,2003,sugarcane,58.474,True
+Sahiwal,2004,sugarcane,57.947,True
+Sahiwal,2005,sugarcane,60.768,True
+Sahiwal,2006,sugarcane,54.301,True
+Sahiwal,2007,sugarcane,62.935,True
+Sahiwal,2008,sugarcane,57.67,True
+Sahiwal,2009,sugarcane,62.199,True
+Sahiwal,2010,sugarcane,61.9,True
+Sahiwal,2011,sugarcane,64.467,True
+Sahiwal,2012,sugarcane,58.36,True
+Sahiwal,2013,sugarcane,62.247,True
+Sahiwal,2014,sugarcane,62.75,True
+Sahiwal,2015,sugarcane,59.837,True
+Sahiwal,2016,sugarcane,68.495,True
+Sahiwal,2017,sugarcane,67.746,True
+Sahiwal,2018,sugarcane,67.57,True
+Sahiwal,2019,sugarcane,71.015,True
+Sahiwal,2020,sugarcane,70.051,True
+Sahiwal,2021,sugarcane,71.046,True
+Sahiwal,2022,sugarcane,65.804,True
+Rahim Yar Khan,2003,sugarcane,54.391,True
+Rahim Yar Khan,2004,sugarcane,52.604,True
+Rahim Yar Khan,2005,sugarcane,54.373,True
+Rahim Yar Khan,2006,sugarcane,53.268,True
+Rahim Yar Khan,2007,sugarcane,49.013,True
+Rahim Yar Khan,2008,sugarcane,55.918,True
+Rahim Yar Khan,2009,sugarcane,49.478,True
+Rahim Yar Khan,2010,sugarcane,57.443,True
+Rahim Yar Khan,2011,sugarcane,55.895,True
+Rahim Yar Khan,2012,sugarcane,59.271,True
+Rahim Yar Khan,2013,sugarcane,52.152,True
+Rahim Yar Khan,2014,sugarcane,58.422,True
+Rahim Yar Khan,2015,sugarcane,55.678,True
+Rahim Yar Khan,2016,sugarcane,55.832,True
+Rahim Yar Khan,2017,sugarcane,60.255,True
+Rahim Yar Khan,2018,sugarcane,57.708,True
+Rahim Yar Khan,2019,sugarcane,60.741,True
+Rahim Yar Khan,2020,sugarcane,56.767,True
+Rahim Yar Khan,2021,sugarcane,61.75,True
+Rahim Yar Khan,2022,sugarcane,57.666,True
+Dera Ghazi Khan,2003,sugarcane,63.193,True
+Dera Ghazi Khan,2004,sugarcane,61.765,True
+Dera Ghazi Khan,2005,sugarcane,67.578,True
+Dera Ghazi Khan,2006,sugarcane,57.622,True
+Dera Ghazi Khan,2007,sugarcane,58.665,True
+Dera Ghazi Khan,2008,sugarcane,65.528,True
+Dera Ghazi Khan,2009,sugarcane,68.438,True
+Dera Ghazi Khan,2010,sugarcane,64.767,True
+Dera Ghazi Khan,2011,sugarcane,72.247,True
+Dera Ghazi Khan,2012,sugarcane,64.972,True
+Dera Ghazi Khan,2013,sugarcane,67.223,True
+Dera Ghazi Khan,2014,sugarcane,69.199,True
+Dera Ghazi Khan,2015,sugarcane,69.714,True
+Dera Ghazi Khan,2016,sugarcane,68.877,True
+Dera Ghazi Khan,2017,sugarcane,76.989,True
+Dera Ghazi Khan,2018,sugarcane,65.689,True
+Dera Ghazi Khan,2019,sugarcane,66.093,True
+Dera Ghazi Khan,2020,sugarcane,69.174,True
+Dera Ghazi Khan,2021,sugarcane,73.818,True
+Dera Ghazi Khan,2022,sugarcane,74.355,True
+Jhang,2003,sugarcane,60.145,True
+Jhang,2004,sugarcane,62.204,True
+Jhang,2005,sugarcane,61.508,True
+Jhang,2006,sugarcane,63.011,True
+Jhang,2007,sugarcane,59.262,True
+Jhang,2008,sugarcane,68.915,True
+Jhang,2009,sugarcane,63.886,True
+Jhang,2010,sugarcane,64.649,True
+Jhang,2011,sugarcane,64.103,True
+Jhang,2012,sugarcane,67.263,True
+Jhang,2013,sugarcane,62.188,True
+Jhang,2014,sugarcane,66.23,True
+Jhang,2015,sugarcane,70.219,True
+Jhang,2016,sugarcane,66.087,True
+Jhang,2017,sugarcane,76.77,True
+Jhang,2018,sugarcane,73.534,True
+Jhang,2019,sugarcane,70.246,True
+Jhang,2020,sugarcane,69.484,True
+Jhang,2021,sugarcane,81.402,True
+Jhang,2022,sugarcane,69.547,True
+Okara,2003,sugarcane,55.806,True
+Okara,2004,sugarcane,58.625,True
+Okara,2005,sugarcane,60.807,True
+Okara,2006,sugarcane,58.8,True
+Okara,2007,sugarcane,56.82,True
+Okara,2008,sugarcane,59.506,True
+Okara,2009,sugarcane,60.14,True
+Okara,2010,sugarcane,56.406,True
+Okara,2011,sugarcane,57.528,True
+Okara,2012,sugarcane,58.682,True
+Okara,2013,sugarcane,62.588,True
+Okara,2014,sugarcane,61.253,True
+Okara,2015,sugarcane,58.652,True
+Okara,2016,sugarcane,61.29,True
+Okara,2017,sugarcane,66.658,True
+Okara,2018,sugarcane,69.023,True
+Okara,2019,sugarcane,66.602,True
+Okara,2020,sugarcane,60.237,True
+Okara,2021,sugarcane,66.429,True
+Okara,2022,sugarcane,68.47,True
+Sialkot,2003,sugarcane,52.314,True
+Sialkot,2004,sugarcane,52.373,True
+Sialkot,2005,sugarcane,62.336,True
+Sialkot,2006,sugarcane,51.052,True
+Sialkot,2007,sugarcane,56.572,True
+Sialkot,2008,sugarcane,53.986,True
+Sialkot,2009,sugarcane,59.892,True
+Sialkot,2010,sugarcane,58.933,True
+Sialkot,2011,sugarcane,61.287,True
+Sialkot,2012,sugarcane,60.833,True
+Sialkot,2013,sugarcane,62.374,True
+Sialkot,2014,sugarcane,66.478,True
+Sialkot,2015,sugarcane,58.701,True
+Sialkot,2016,sugarcane,61.894,True
+Sialkot,2017,sugarcane,62.473,True
+Sialkot,2018,sugarcane,63.526,True
+Sialkot,2019,sugarcane,66.462,True
+Sialkot,2020,sugarcane,68.111,True
+Sialkot,2021,sugarcane,68.123,True
+Sialkot,2022,sugarcane,71.915,True
+Bahawalnagar,2003,sugarcane,52.115,True
+Bahawalnagar,2004,sugarcane,55.422,True
+Bahawalnagar,2005,sugarcane,51.476,True
+Bahawalnagar,2006,sugarcane,55.309,True
+Bahawalnagar,2007,sugarcane,52.713,True
+Bahawalnagar,2008,sugarcane,55.965,True
+Bahawalnagar,2009,sugarcane,56.988,True
+Bahawalnagar,2010,sugarcane,59.732,True
+Bahawalnagar,2011,sugarcane,59.337,True
+Bahawalnagar,2012,sugarcane,58.373,True
+Bahawalnagar,2013,sugarcane,60.935,True
+Bahawalnagar,2014,sugarcane,61.389,True
+Bahawalnagar,2015,sugarcane,53.279,True
+Bahawalnagar,2016,sugarcane,65.895,True
+Bahawalnagar,2017,sugarcane,62.788,True
+Bahawalnagar,2018,sugarcane,64.812,True
+Bahawalnagar,2019,sugarcane,58.675,True
+Bahawalnagar,2020,sugarcane,67.874,True
+Bahawalnagar,2021,sugarcane,65.657,True
+Bahawalnagar,2022,sugarcane,69.937,True
+Lahore,2003,wheat,3.235,True
+Lahore,2004,wheat,2.979,True
+Lahore,2005,wheat,2.638,True
+Lahore,2006,wheat,3.313,True
+Lahore,2007,wheat,3.213,True
+Lahore,2008,wheat,2.884,True
+Lahore,2009,wheat,3.107,True
+Lahore,2010,wheat,3.373,True
+Lahore,2011,wheat,3.41,True
+Lahore,2012,wheat,3.262,True
+Lahore,2013,wheat,2.88,True
+Lahore,2014,wheat,3.302,True
+Lahore,2015,wheat,3.092,True
+Lahore,2016,wheat,3.562,True
+Lahore,2017,wheat,3.409,True
+Lahore,2018,wheat,3.376,True
+Lahore,2019,wheat,3.502,True
+Lahore,2020,wheat,3.626,True
+Lahore,2021,wheat,3.268,True
+Lahore,2022,wheat,3.563,True
+Faisalabad,2003,wheat,2.96,True
+Faisalabad,2004,wheat,3.158,True
+Faisalabad,2005,wheat,3.031,True
+Faisalabad,2006,wheat,3.095,True
+Faisalabad,2007,wheat,3.2,True
+Faisalabad,2008,wheat,3.185,True
+Faisalabad,2009,wheat,3.082,True
+Faisalabad,2010,wheat,3.111,True
+Faisalabad,2011,wheat,3.439,True
+Faisalabad,2012,wheat,3.251,True
+Faisalabad,2013,wheat,3.264,True
+Faisalabad,2014,wheat,3.036,True
+Faisalabad,2015,wheat,3.425,True
+Faisalabad,2016,wheat,3.76,True
+Faisalabad,2017,wheat,3.482,True
+Faisalabad,2018,wheat,3.066,True
+Faisalabad,2019,wheat,2.989,True
+Faisalabad,2020,wheat,3.151,True
+Faisalabad,2021,wheat,3.401,True
+Faisalabad,2022,wheat,3.924,True
+Multan,2003,wheat,2.843,True
+Multan,2004,wheat,2.743,True
+Multan,2005,wheat,2.661,True
+Multan,2006,wheat,2.189,True
+Multan,2007,wheat,2.249,True
+Multan,2008,wheat,2.785,True
+Multan,2009,wheat,2.848,True
+Multan,2010,wheat,3.004,True
+Multan,2011,wheat,2.406,True
+Multan,2012,wheat,3.174,True
+Multan,2013,wheat,3.073,True
+Multan,2014,wheat,3.039,True
+Multan,2015,wheat,3.157,True
+Multan,2016,wheat,2.93,True
+Multan,2017,wheat,3.064,True
+Multan,2018,wheat,3.353,True
+Multan,2019,wheat,3.413,True
+Multan,2020,wheat,3.432,True
+Multan,2021,wheat,3.208,True
+Multan,2022,wheat,3.385,True
+Rawalpindi,2003,wheat,2.776,True
+Rawalpindi,2004,wheat,2.858,True
+Rawalpindi,2005,wheat,2.698,True
+Rawalpindi,2006,wheat,2.793,True
+Rawalpindi,2007,wheat,2.918,True
+Rawalpindi,2008,wheat,2.912,True
+Rawalpindi,2009,wheat,2.81,True
+Rawalpindi,2010,wheat,2.995,True
+Rawalpindi,2011,wheat,3.296,True
+Rawalpindi,2012,wheat,3.021,True
+Rawalpindi,2013,wheat,3.164,True
+Rawalpindi,2014,wheat,2.76,True
+Rawalpindi,2015,wheat,3.061,True
+Rawalpindi,2016,wheat,3.301,True
+Rawalpindi,2017,wheat,2.646,True
+Rawalpindi,2018,wheat,3.059,True
+Rawalpindi,2019,wheat,3.328,True
+Rawalpindi,2020,wheat,3.151,True
+Rawalpindi,2021,wheat,3.418,True
+Rawalpindi,2022,wheat,3.289,True
+Sargodha,2003,wheat,2.534,True
+Sargodha,2004,wheat,2.509,True
+Sargodha,2005,wheat,2.501,True
+Sargodha,2006,wheat,2.539,True
+Sargodha,2007,wheat,2.715,True
+Sargodha,2008,wheat,2.767,True
+Sargodha,2009,wheat,2.397,True
+Sargodha,2010,wheat,2.09,True
+Sargodha,2011,wheat,2.366,True
+Sargodha,2012,wheat,2.705,True
+Sargodha,2013,wheat,2.981,True
+Sargodha,2014,wheat,2.844,True
+Sargodha,2015,wheat,2.928,True
+Sargodha,2016,wheat,2.504,True
+Sargodha,2017,wheat,2.763,True
+Sargodha,2018,wheat,2.852,True
+Sargodha,2019,wheat,2.762,True
+Sargodha,2020,wheat,3.061,True
+Sargodha,2021,wheat,2.654,True
+Sargodha,2022,wheat,2.871,True
+Gujranwala,2003,wheat,3.184,True
+Gujranwala,2004,wheat,3.339,True
+Gujranwala,2005,wheat,3.235,True
+Gujranwala,2006,wheat,3.247,True
+Gujranwala,2007,wheat,3.369,True
+Gujranwala,2008,wheat,3.22,True
+Gujranwala,2009,wheat,2.831,True
+Gujranwala,2010,wheat,3.038,True
+Gujranwala,2011,wheat,3.24,True
+Gujranwala,2012,wheat,3.177,True
+Gujranwala,2013,wheat,3.664,True
+Gujranwala,2014,wheat,3.737,True
+Gujranwala,2015,wheat,3.586,True
+Gujranwala,2016,wheat,3.211,True
+Gujranwala,2017,wheat,3.764,True
+Gujranwala,2018,wheat,3.955,True
+Gujranwala,2019,wheat,3.163,True
+Gujranwala,2020,wheat,3.672,True
+Gujranwala,2021,wheat,3.514,True
+Gujranwala,2022,wheat,3.935,True
+Bahawalpur,2003,wheat,2.44,True
+Bahawalpur,2004,wheat,2.37,True
+Bahawalpur,2005,wheat,2.769,True
+Bahawalpur,2006,wheat,3.277,True
+Bahawalpur,2007,wheat,2.982,True
+Bahawalpur,2008,wheat,3.149,True
+Bahawalpur,2009,wheat,3.202,True
+Bahawalpur,2010,wheat,2.679,True
+Bahawalpur,2011,wheat,3.514,True
+Bahawalpur,2012,wheat,3.062,True
+Bahawalpur,2013,wheat,2.723,True
+Bahawalpur,2014,wheat,3.278,True
+Bahawalpur,2015,wheat,3.035,True
+Bahawalpur,2016,wheat,3.074,True
+Bahawalpur,2017,wheat,3.241,True
+Bahawalpur,2018,wheat,2.812,True
+Bahawalpur,2019,wheat,3.111,True
+Bahawalpur,2020,wheat,3.165,True
+Bahawalpur,2021,wheat,1.941,True
+Bahawalpur,2022,wheat,3.117,True
+Sahiwal,2003,wheat,2.974,True
+Sahiwal,2004,wheat,3.013,True
+Sahiwal,2005,wheat,2.988,True
+Sahiwal,2006,wheat,2.503,True
+Sahiwal,2007,wheat,2.915,True
+Sahiwal,2008,wheat,3.141,True
+Sahiwal,2009,wheat,3.018,True
+Sahiwal,2010,wheat,2.972,True
+Sahiwal,2011,wheat,3.171,True
+Sahiwal,2012,wheat,2.451,True
+Sahiwal,2013,wheat,3.166,True
+Sahiwal,2014,wheat,3.229,True
+Sahiwal,2015,wheat,2.601,True
+Sahiwal,2016,wheat,3.377,True
+Sahiwal,2017,wheat,3.086,True
+Sahiwal,2018,wheat,3.682,True
+Sahiwal,2019,wheat,3.428,True
+Sahiwal,2020,wheat,3.328,True
+Sahiwal,2021,wheat,3.78,True
+Sahiwal,2022,wheat,3.058,True
+Rahim Yar Khan,2003,wheat,2.636,True
+Rahim Yar Khan,2004,wheat,2.685,True
+Rahim Yar Khan,2005,wheat,2.63,True
+Rahim Yar Khan,2006,wheat,2.696,True
+Rahim Yar Khan,2007,wheat,2.26,True
+Rahim Yar Khan,2008,wheat,2.67,True
+Rahim Yar Khan,2009,wheat,2.449,True
+Rahim Yar Khan,2010,wheat,2.28,True
+Rahim Yar Khan,2011,wheat,2.237,True
+Rahim Yar Khan,2012,wheat,2.603,True
+Rahim Yar Khan,2013,wheat,1.92,True
+Rahim Yar Khan,2014,wheat,2.876,True
+Rahim Yar Khan,2015,wheat,2.392,True
+Rahim Yar Khan,2016,wheat,2.407,True
+Rahim Yar Khan,2017,wheat,2.626,True
+Rahim Yar Khan,2018,wheat,2.831,True
+Rahim Yar Khan,2019,wheat,2.432,True
+Rahim Yar Khan,2020,wheat,2.069,True
+Rahim Yar Khan,2021,wheat,2.581,True
+Rahim Yar Khan,2022,wheat,2.507,True
+Dera Ghazi Khan,2003,wheat,3.29,True
+Dera Ghazi Khan,2004,wheat,3.248,True
+Dera Ghazi Khan,2005,wheat,3.09,True
+Dera Ghazi Khan,2006,wheat,2.553,True
+Dera Ghazi Khan,2007,wheat,3.024,True
+Dera Ghazi Khan,2008,wheat,2.901,True
+Dera Ghazi Khan,2009,wheat,3.185,True
+Dera Ghazi Khan,2010,wheat,2.955,True
+Dera Ghazi Khan,2011,wheat,3.478,True
+Dera Ghazi Khan,2012,wheat,3.416,True
+Dera Ghazi Khan,2013,wheat,3.393,True
+Dera Ghazi Khan,2014,wheat,3.451,True
+Dera Ghazi Khan,2015,wheat,3.437,True
+Dera Ghazi Khan,2016,wheat,3.476,True
+Dera Ghazi Khan,2017,wheat,3.457,True
+Dera Ghazi Khan,2018,wheat,3.453,True
+Dera Ghazi Khan,2019,wheat,3.747,True
+Dera Ghazi Khan,2020,wheat,3.74,True
+Dera Ghazi Khan,2021,wheat,3.686,True
+Dera Ghazi Khan,2022,wheat,3.789,True
+Jhang,2003,wheat,3.319,True
+Jhang,2004,wheat,2.912,True
+Jhang,2005,wheat,2.868,True
+Jhang,2006,wheat,3.397,True
+Jhang,2007,wheat,2.381,True
+Jhang,2008,wheat,3.06,True
+Jhang,2009,wheat,3.43,True
+Jhang,2010,wheat,3.361,True
+Jhang,2011,wheat,3.522,True
+Jhang,2012,wheat,3.409,True
+Jhang,2013,wheat,3.348,True
+Jhang,2014,wheat,3.337,True
+Jhang,2015,wheat,3.207,True
+Jhang,2016,wheat,3.353,True
+Jhang,2017,wheat,3.528,True
+Jhang,2018,wheat,3.434,True
+Jhang,2019,wheat,3.58,True
+Jhang,2020,wheat,3.642,True
+Jhang,2021,wheat,3.916,True
+Jhang,2022,wheat,3.746,True
+Okara,2003,wheat,2.869,True
+Okara,2004,wheat,2.77,True
+Okara,2005,wheat,3.02,True
+Okara,2006,wheat,3.142,True
+Okara,2007,wheat,2.68,True
+Okara,2008,wheat,3.09,True
+Okara,2009,wheat,2.903,True
+Okara,2010,wheat,2.892,True
+Okara,2011,wheat,3.217,True
+Okara,2012,wheat,2.995,True
+Okara,2013,wheat,2.948,True
+Okara,2014,wheat,3.203,True
+Okara,2015,wheat,2.614,True
+Okara,2016,wheat,1.953,True
+Okara,2017,wheat,3.118,True
+Okara,2018,wheat,3.148,True
+Okara,2019,wheat,3.696,True
+Okara,2020,wheat,3.516,True
+Okara,2021,wheat,3.437,True
+Okara,2022,wheat,3.035,True
+Sialkot,2003,wheat,2.798,True
+Sialkot,2004,wheat,2.825,True
+Sialkot,2005,wheat,2.925,True
+Sialkot,2006,wheat,2.605,True
+Sialkot,2007,wheat,2.803,True
+Sialkot,2008,wheat,2.679,True
+Sialkot,2009,wheat,3.064,True
+Sialkot,2010,wheat,3.178,True
+Sialkot,2011,wheat,2.962,True
+Sialkot,2012,wheat,3.08,True
+Sialkot,2013,wheat,2.425,True
+Sialkot,2014,wheat,3.129,True
+Sialkot,2015,wheat,2.806,True
+Sialkot,2016,wheat,3.087,True
+Sialkot,2017,wheat,3.175,True
+Sialkot,2018,wheat,3.009,True
+Sialkot,2019,wheat,3.37,True
+Sialkot,2020,wheat,3.443,True
+Sialkot,2021,wheat,3.415,True
+Sialkot,2022,wheat,3.528,True
+Bahawalnagar,2003,wheat,2.256,True
+Bahawalnagar,2004,wheat,2.538,True
+Bahawalnagar,2005,wheat,2.331,True
+Bahawalnagar,2006,wheat,2.547,True
+Bahawalnagar,2007,wheat,3.218,True
+Bahawalnagar,2008,wheat,2.916,True
+Bahawalnagar,2009,wheat,2.89,True
+Bahawalnagar,2010,wheat,2.721,True
+Bahawalnagar,2011,wheat,2.547,True
+Bahawalnagar,2012,wheat,2.52,True
+Bahawalnagar,2013,wheat,2.456,True
+Bahawalnagar,2014,wheat,2.668,True
+Bahawalnagar,2015,wheat,2.075,True
+Bahawalnagar,2016,wheat,3.128,True
+Bahawalnagar,2017,wheat,3.49,True
+Bahawalnagar,2018,wheat,3.43,True
+Bahawalnagar,2019,wheat,3.258,True
+Bahawalnagar,2020,wheat,3.211,True
+Bahawalnagar,2021,wheat,3.223,True
+Bahawalnagar,2022,wheat,3.641,True

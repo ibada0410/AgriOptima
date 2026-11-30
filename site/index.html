@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add('js')</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgriOptima · soil to sale for Punjab's farmers</title>
+<meta name="description" content="A phone app that helps farmers in Punjab decide what to grow, how much to plant and where to sell. Built on public harvest, weather, price and road data.">
+<meta name="theme-color" content="#0B1F16">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --night: #0B1F16;      /* night field: page ground */
+    --field: #123B24;      /* raised panels */
+    --leaf: #2E7D32;
+    --lime: #C6F432;       /* one accent, used sparingly */
+    --wheat: #F2B134;      /* data, prices, highlights */
+    --clay: #E8664A;       /* limits and warnings */
+    --chalk: #EEF2E6;      /* text on dark */
+    --sage: #A9BEAE;       /* secondary text on dark */
+    --line: rgba(238, 242, 230, .12);
+    --display: "Big Shoulders Display", "Arial Narrow", sans-serif;
+    --body: "Instrument Sans", system-ui, sans-serif;
+    --mono: "JetBrains Mono", ui-monospace, monospace;
+    --wrap: min(1180px, 100% - 40px);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--night); color: var(--chalk); font: 400 17px/1.6 var(--body); -webkit-font-smoothing: antialiased; }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--lime); outline-offset: 3px; border-radius: 6px; }
+  .wrap { width: var(--wrap); margin-inline: auto; }
+  .eyebrow { font: 600 13px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--wheat); }
+  h1, h2, h3 { font-family: var(--display); font-weight: 900; line-height: .92; margin: 0; letter-spacing: .005em; text-transform: uppercase; }
+  h2 { font-size: clamp(44px, 6vw, 84px); }
+  h3 { font-size: 30px; line-height: 1; }
+  p { margin: 0; }
+  .lede { color: var(--sage); font-size: 19px; max-width: 58ch; }
+  section { padding: 120px 0; border-top: 1px solid var(--line); }
+
+  /* ---------- header ---------- */
+  .top { position: absolute; inset: 0 0 auto; z-index: 3; }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; padding: 22px 0; }
+  .brand { display: flex; gap: 10px; align-items: center; font: 800 24px/1 var(--display); text-transform: uppercase; letter-spacing: .04em; text-decoration: none; }
+  .brand svg { width: 26px; height: 26px; }
+  .top nav { display: flex; gap: 26px; font-weight: 600; font-size: 15px; }
+  .top nav a { text-decoration: none; color: var(--sage); }
+  .top nav a:hover { color: var(--chalk); }
+  @media (max-width: 760px) { .top nav a:not(.gh) { display: none; } }
+
+  /* ---------- hero: the real road network ---------- */
+  .hero { position: relative; min-height: 100vh; display: grid; align-items: end; overflow: hidden; border: 0; padding: 140px 0 70px; }
+  .hero .map { position: absolute; inset: 0; background: url(assets/hero_map.webp) 72% 40% / cover no-repeat; opacity: .78; }
+  .hero::after { content: ""; position: absolute; inset: 0; background:
+      linear-gradient(90deg, var(--night) 8%, rgba(11,31,22,.72) 46%, rgba(11,31,22,.05) 100%),
+      linear-gradient(0deg, var(--night) 0%, rgba(11,31,22,0) 40%); }
+  .hero .wrap { position: relative; z-index: 2; }
+  @media (max-width: 760px) {
+    .hero { min-height: 0; padding-top: 120px; }
+    .hero .map { opacity: .35; background-position: 60% 20%; }
+    .hero::after { background: linear-gradient(0deg, var(--night) 10%, rgba(11,31,22,.55) 100%); }
+  }
+  .hero h1 { font-size: clamp(64px, 11.5vw, 170px); line-height: .84; max-width: 9ch; }
+  .hero h1 em { font-style: normal; color: var(--lime); }
+  .hero .lede { margin-top: 26px; color: #CFE3C8; }
+  .ctas { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px; }
+  .btn { display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 26px; border-radius: 999px; font-weight: 700; text-decoration: none; transition: transform .2s ease, background .2s ease; }
+  .btn:hover { transform: translateY(-2px); }
+  .btn.primary { background: var(--lime); color: var(--night); }
+  .btn.ghost { border: 1.5px solid rgba(238,242,230,.5); }
+  .btn.ghost:hover { background: rgba(238,242,230,.08); }
+  .legend { margin-top: 56px; display: flex; flex-wrap: wrap; gap: 28px; font: 400 13px/1.4 var(--mono); color: var(--sage); }
+  .legend b { display: block; font: 800 40px/1 var(--display); color: var(--chalk); letter-spacing: .02em; }
+
+  /* ---------- the four decisions, a real sequence from soil to sale ---------- */
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; margin-top: 64px; }
+  .step { position: relative; }
+  .step .n { font: 900 112px/.8 var(--display); color: transparent; -webkit-text-stroke: 1.5px rgba(198,244,50,.55); }
+  .step h3 { margin: 14px 0 8px; }
+  .step p { color: var(--sage); font-size: 15.5px; }
+  .phone { margin-top: 22px; border-radius: 30px; overflow: hidden; border: 6px solid #1C2B22; box-shadow: 0 30px 60px rgba(0,0,0,.45); background: #000; }
+  .step:nth-child(even) .phone { transform: translateY(36px); }
+  @media (max-width: 980px) { .steps { grid-template-columns: repeat(2, 1fr); } .step:nth-child(even) .phone { transform: none; } }
+  @media (max-width: 560px) { .steps { grid-template-columns: 1fr; } }
+
+  /* ---------- signature: Dijkstra versus A* ---------- */
+  .search { background: radial-gradient(1200px 500px at 80% 0%, rgba(242,177,52,.09), transparent 70%); }
+  .split { display: grid; grid-template-columns: 1fr 1.25fr; gap: 56px; align-items: center; margin-top: 56px; }
+  @media (max-width: 900px) { .split { grid-template-columns: 1fr; } }
+  .compare { position: relative; border-radius: 22px; overflow: hidden; aspect-ratio: 1760 / 1540; border: 1px solid var(--line); user-select: none; touch-action: none; }
+  .compare img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .compare .after { clip-path: inset(0 0 0 var(--cut, 50%)); }
+  .compare .handle { position: absolute; top: 0; bottom: 0; left: var(--cut, 50%); width: 2px; background: var(--lime); transform: translateX(-1px); }
+  .compare .handle span { position: absolute; top: 50%; left: 50%; width: 46px; height: 46px; border-radius: 50%; background: var(--lime); color: var(--night); display: grid; place-items: center; transform: translate(-50%, -50%); font: 700 18px/1 var(--mono); box-shadow: 0 6px 20px rgba(0,0,0,.4); }
+  .compare input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; margin: 0; }
+  .compare .tag { position: absolute; bottom: 14px; font: 600 12px/1 var(--mono); padding: 8px 10px; border-radius: 8px; background: rgba(11,31,22,.82); }
+  .compare .tag.l { left: 14px; color: #F7A26B; } .compare .tag.r { right: 14px; color: var(--lime); }
+  .tally { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 34px; }
+  .tally div { padding: 18px 20px; border-radius: 16px; background: var(--field); border: 1px solid var(--line); }
+  .tally b { display: block; font: 900 56px/1 var(--display); }
+  .tally small { font: 400 13px/1.4 var(--mono); color: var(--sage); }
+  .tally .a b { color: var(--lime); } .tally .d b { color: #F7A26B; }
+  .note { margin-top: 18px; color: var(--sage); font-size: 15px; }
+
+  /* ---------- markets: what the farmer keeps ---------- */
+  .ledger { margin-top: 56px; display: grid; gap: 14px; }
+  .row { display: grid; grid-template-columns: 220px 1fr 150px; gap: 20px; align-items: center; padding: 18px 22px; background: var(--field); border: 1px solid var(--line); border-radius: 18px; }
+  .row .who b { display: block; font: 800 26px/1 var(--display); text-transform: uppercase; }
+  .row .who small { font: 400 13px/1.6 var(--mono); color: var(--sage); }
+  .bar { display: flex; height: 28px; border-radius: 8px; overflow: hidden; background: rgba(238,242,230,.06); }
+  .bar i { display: block; height: 100%; }
+  .bar .k { background: var(--leaf); } .bar .t { background: var(--wheat); } .bar .s { background: var(--clay); }
+  .row .keep { text-align: right; font: 800 30px/1 var(--display); color: var(--lime); }
+  .row .keep small { display: block; font: 400 12px/1.6 var(--mono); color: var(--sage); }
+  .key { display: flex; gap: 22px; flex-wrap: wrap; margin-top: 14px; font: 400 13px/1 var(--mono); color: var(--sage); }
+  .key span::before { content: ""; display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 8px; vertical-align: -1px; background: var(--c); }
+  @media (max-width: 760px) { .row { grid-template-columns: 1fr; } .row .keep { text-align: left; } }
+
+  /* ---------- honest results ---------- */
+  .scores { width: 100%; border-collapse: collapse; margin-top: 48px; font-size: 16px; }
+  .scores th { text-align: left; font: 600 12px/1.2 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--sage); padding: 0 12px 14px 0; border-bottom: 1px solid var(--line); }
+  .scores td { padding: 16px 12px 16px 0; border-bottom: 1px solid var(--line); vertical-align: middle; }
+  .scores td:first-child { font: 800 24px/1 var(--display); text-transform: uppercase; }
+  .scores .num { font-family: var(--mono); }
+  .pill { display: inline-block; padding: 5px 11px; border-radius: 999px; font: 600 12px/1 var(--mono); }
+  .pill.good { background: rgba(198,244,50,.14); color: var(--lime); }
+  .pill.same { background: rgba(169,190,174,.16); color: var(--sage); }
+  .pill.weak { background: rgba(232,102,74,.16); color: #FF9F86; }
+  .meter { width: 120px; height: 8px; border-radius: 99px; background: rgba(238,242,230,.1); position: relative; }
+  .meter i { position: absolute; inset: 0 auto 0 0; border-radius: 99px; background: var(--wheat); }
+  .meter::after { content: ""; position: absolute; left: 80%; top: -4px; bottom: -4px; width: 2px; background: var(--chalk); }
+  .table-scroll { overflow-x: auto; }
+  .caveat { margin-top: 30px; padding: 22px 24px; border-left: 3px solid var(--clay); background: rgba(232,102,74,.07); border-radius: 0 14px 14px 0; color: #E7D9D2; max-width: 80ch; }
+
+  /* ---------- under the hood ---------- */
+  .stack { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 56px; }
+  .card { padding: 26px; border-radius: 20px; background: var(--field); border: 1px solid var(--line); }
+  .card h3 { font-size: 26px; margin-bottom: 12px; }
+  .card p { color: var(--sage); font-size: 15.5px; }
+  .card code { font: 400 13px var(--mono); color: var(--wheat); }
+  @media (max-width: 900px) { .stack { grid-template-columns: 1fr; } }
+  .counts { display: flex; flex-wrap: wrap; gap: 40px; margin-top: 56px; }
+  .counts div { font: 400 13px/1.4 var(--mono); color: var(--sage); }
+  .counts b { display: block; font: 900 64px/1 var(--display); color: var(--chalk); }
+
+  /* ---------- urdu + mandi ---------- */
+  .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; margin-top: 56px; align-items: start; }
+  .duo .phone { max-width: 320px; }
+  .duo p { color: var(--sage); margin-top: 14px; }
+  @media (max-width: 760px) { .duo { grid-template-columns: 1fr; } }
+
+  /* ---------- run it ---------- */
+  pre { margin: 28px 0 0; padding: 24px; border-radius: 18px; background: #06140D; border: 1px solid var(--line); overflow-x: auto; font: 400 14px/1.8 var(--mono); color: #D8E6CF; }
+  pre .c { color: #6E8A76; }
+  footer { padding: 60px 0 80px; border-top: 1px solid var(--line); color: var(--sage); font-size: 14px; }
+  footer .wrap { display: grid; gap: 14px; }
+
+  /* motion: one orchestrated entrance, nothing else moves on its own */
+  /* hidden only when JavaScript runs, so the page never stays blank */
+  .js .rise { opacity: 0; transform: translateY(24px); transition: opacity .8s cubic-bezier(.2,.7,.2,1), transform .8s cubic-bezier(.2,.7,.2,1); }
+  .js .rise.in { opacity: 1; transform: none; }
+  @keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+  .js .hero .rise { opacity: 1; transform: none; transition: none; animation: rise .9s cubic-bezier(.2,.7,.2,1) both; }
+  .js .hero .rise:nth-child(2) { animation-delay: .08s; } .js .hero .rise:nth-child(3) { animation-delay: .18s; }
+  .js .hero .rise:nth-child(4) { animation-delay: .28s; } .js .hero .rise:nth-child(5) { animation-delay: .38s; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .js .rise, .js .hero .rise { opacity: 1; transform: none; transition: none; animation: none; } .btn { transition: none; } }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="AgriOptima home">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21c0-6 3-10 9-12-1 7-4 11-9 12Zm0 0C12 15 9 11 3 9c1 7 4 11 9 12Z" fill="#C6F432"/></svg>
+      AgriOptima
+    </a>
+    <nav aria-label="Sections">
+      <a href="#how">How it works</a>
+      <a href="#search">Route search</a>
+      <a href="#results">Results</a>
+      <a href="#run">Run it</a>
+      <a class="gh" href="https://github.com/ibada0410/AgriOptima">GitHub ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="map" role="img" aria-label="Punjab's main road network, with routes from a farm to several markets"></div>
+    <div class="wrap">
+      <p class="eyebrow rise">Punjab · BS Computer Science capstone</p>
+      <h1 id="hero-title" class="rise">From soil <em>to sale</em></h1>
+      <p class="lede rise">A phone app for Punjab's small farmers. Drop a pin on your field and get four answers: how healthy the soil is, which crops suit it, how much of each to plant, and which market leaves you the most money after the road.</p>
+      <div class="ctas rise">
+        <a class="btn primary" href="#how">See how it works</a>
+        <a class="btn ghost" href="https://github.com/ibada0410/AgriOptima">Read the code</a>
+      </div>
+      <div class="legend rise" aria-label="Key figures">
+        <div><b>20,590</b>road junctions mapped</div>
+        <div><b>50</b>wholesale markets</div>
+        <div><b>14</b>districts</div>
+        <div><b>اردو</b>full Urdu, right to left</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <p class="eyebrow">How it works</p>
+      <h2 id="how-title" class="rise">One pin, four answers</h2>
+      <p class="lede rise" style="margin-top:20px">The steps follow a season, from the ground to the market gate. Every screen below is the real app talking to the real server.</p>
+      <div class="steps">
+        <article class="step rise">
+          <div class="n" aria-hidden="true">1</div>
+          <h3>Know the soil</h3>
+          <p>pH, nitrogen and moisture at your exact point, estimated by kriging from nearby samples, with a ± range.</p>
+          <div class="phone"><img src="assets/03_soil.webp" alt="Soil report screen with gauges for pH 8.4, nitrogen and moisture" loading="lazy" width="540" height="1168"></div>
+        </article>
+        <article class="step rise">
+          <div class="n" aria-hidden="true">2</div>
+          <h3>Pick the crop</h3>
+          <p>Five crops ranked for your district, each with a low, expected and high harvest, and a warning when testing showed a forecast is weak.</p>
+          <div class="phone"><img src="assets/05_crops.webp" alt="Crop advice screen ranking maize, sugarcane and rice with expected yields" loading="lazy" width="540" height="1168"></div>
+        </article>
+        <article class="step rise">
+          <div class="n" aria-hidden="true">3</div>
+          <h3>Plan the land</h3>
+          <p>Enter your acres, money and water. An optimiser picks the most profitable mix and tells you which limit holds you back.</p>
+          <div class="phone"><img src="assets/09_plan_result.webp" alt="Planting plan with a donut chart: sugarcane 4.5 acres, maize 2.5 acres" loading="lazy" width="540" height="1168"></div>
+        </article>
+        <article class="step rise">
+          <div class="n" aria-hidden="true">4</div>
+          <h3>Sell well</h3>
+          <p>The three markets that leave you the most after transport and spoilage, with the road to take.</p>
+          <div class="phone"><img src="assets/11_sell_route.webp" alt="Route on a map from the farm to Kot Momin Mandi, 128 km" loading="lazy" width="540" height="1168"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="search" class="search" aria-labelledby="search-title">
+    <div class="wrap">
+      <p class="eyebrow">The algorithm at the centre</p>
+      <h2 id="search-title" class="rise">Same road, a third of the work</h2>
+      <div class="split">
+        <div>
+          <p class="lede">We wrote our own route search on OpenStreetMap's Punjab roads. Dijkstra spreads out in every direction until it reaches the market. A* uses the straight-line distance as a compass, so it heads towards the goal.</p>
+          <div class="tally">
+            <div class="d"><b>6,275</b><small>junctions checked by Dijkstra</small></div>
+            <div class="a"><b>2,176</b><small>checked by A*, same best route</small></div>
+          </div>
+          <p class="note">A farm near Faisalabad to Lahore, 151 km. Across our benchmarks A* checks 36–68% fewer junctions, and both match the NetworkX reference library on every query. A third method, Pareto search, offers a short menu of routes: fastest, cheapest, smoothest or freshest.</p>
+        </div>
+        <div class="compare" id="compare" style="--cut:50%">
+          <img src="assets/search_dijkstra.webp" alt="Dijkstra: orange dots cover a wide area around the route" width="1100" height="963">
+          <img class="after" src="assets/search_astar.webp" alt="A*: green dots stay close to the route" width="1100" height="963">
+          <div class="handle" aria-hidden="true"><span>⇆</span></div>
+          <span class="tag l">Dijkstra</span><span class="tag r">A*</span>
+          <input type="range" min="0" max="100" value="50" aria-label="Drag to compare Dijkstra and A* search">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="markets-title">
+    <div class="wrap">
+      <p class="eyebrow">Selling 50 maunds of tomatoes · prices of 29 Nov 2026</p>
+      <h2 id="markets-title" class="rise">Count what you keep</h2>
+      <p class="lede rise" style="margin-top:20px">A good price far away can shrink on the road. The app takes the transport cost and the value lost to heat and bumps off the sale, then ranks the markets by what is left.</p>
+      <div class="ledger">
+        <div class="row rise">
+          <div class="who"><b>Kot Momin</b><small>Rs 4,600 per maund</small></div>
+          <div class="bar" role="img" aria-label="Sale Rs 230,000: keeps 210,828, transport 17,547, spoilage 1,625"><i class="k" style="width:91.7%"></i><i class="t" style="width:7.6%"></i><i class="s" style="width:0.7%"></i></div>
+          <div class="keep">Rs 210,828<small>you keep</small></div>
+        </div>
+        <div class="row rise">
+          <div class="who"><b>Chak Jhumra</b><small>Rs 3,900 per maund</small></div>
+          <div class="bar" role="img" aria-label="Sale Rs 195,000: keeps 188,568, transport 5,763, spoilage 669" style="width:84.8%"><i class="k" style="width:96.7%"></i><i class="t" style="width:3%"></i><i class="s" style="width:0.3%"></i></div>
+          <div class="keep">Rs 188,568<small>you keep</small></div>
+        </div>
+        <div class="row rise">
+          <div class="who"><b>Tandlianwala</b><small>Rs 3,840 per maund</small></div>
+          <div class="bar" role="img" aria-label="Sale Rs 192,000: keeps 182,075, transport 8,868, spoilage 1,057" style="width:83.5%"><i class="k" style="width:94.8%"></i><i class="t" style="width:4.6%"></i><i class="s" style="width:0.6%"></i></div>
+          <div class="keep">Rs 182,075<small>you keep</small></div>
+        </div>
+      </div>
+      <div class="key"><span style="--c:var(--leaf)">farmer keeps</span><span style="--c:var(--wheat)">transport</span><span style="--c:var(--clay)">spoilage</span></div>
+      <p class="note">Prices are government (AMIS) mandi quotes. Freight and spoilage rates are our estimates.</p>
+    </div>
+  </section>
+
+  <section id="results" aria-labelledby="results-title">
+    <div class="wrap">
+      <p class="eyebrow">Tested on real seasons, 2019 onwards</p>
+      <h2 id="results-title" class="rise">How good are the forecasts?</h2>
+      <p class="lede rise" style="margin-top:20px">We hid the recent seasons, let the computer choose its method on 2016–2018, then checked it once on the hidden years. For most crops the best forecast turned out to be the farm's own recent history, so that is what the app uses.</p>
+      <div class="table-scroll">
+        <table class="scores">
+          <thead><tr><th scope="col">Crop</th><th scope="col">Method chosen</th><th scope="col">Typical miss</th><th scope="col">Vs. “same as last year”</th><th scope="col">Real harvest inside the range</th></tr></thead>
+          <tbody>
+            <tr><td>Wheat</td><td>3-year average</td><td class="num">6.8%</td><td><span class="pill weak">slightly worse (6.4%)</span></td><td><div class="meter" role="img" aria-label="70 percent, target 80"><i style="width:70%"></i></div><span class="num"> 70%</span></td></tr>
+            <tr><td>Rice</td><td>last year's yield</td><td class="num">7.9%</td><td><span class="pill same">same method</span></td><td><div class="meter" role="img" aria-label="74 percent, target 80"><i style="width:74%"></i></div><span class="num"> 74%</span></td></tr>
+            <tr><td>Cotton</td><td>3-year average</td><td class="num">21.9%</td><td><span class="pill good">better (27.3%)</span></td><td><div class="meter" role="img" aria-label="52 percent, target 80"><i style="width:52%"></i></div><span class="num"> 52%</span></td></tr>
+            <tr><td>Maize</td><td>ridge regression</td><td class="num">18.0%</td><td><span class="pill good">better (18.8%)</span></td><td><div class="meter" role="img" aria-label="62 percent, target 80"><i style="width:62%"></i></div><span class="num"> 62%</span></td></tr>
+            <tr><td>Sugarcane</td><td>last year's yield</td><td class="num">8.8%</td><td><span class="pill same">same method</span></td><td><div class="meter" role="img" aria-label="70 percent, target 80"><i style="width:70%"></i></div><span class="num"> 70%</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="caveat"><strong>What this does not show.</strong> The project's goal was a score (R²) of 0.82; wheat comes closest at 0.78. The ranges hold the real harvest less often than the 80% aimed for, marked by the white line. The method was widened after the first test results had been seen, so treat these figures as a first estimate until newer seasons confirm them. Soil samples are synthetic, and the app shows a notice on every screen.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="duo-title">
+    <div class="wrap">
+      <p class="eyebrow">Built for the farmer's phone</p>
+      <h2 id="duo-title" class="rise">In Urdu, and to market</h2>
+      <div class="duo">
+        <div class="rise">
+          <div class="phone"><img src="assets/12_urdu_home.webp" alt="Home screen in Urdu, laid out right to left" loading="lazy" width="540" height="1168"></div>
+          <h3 style="margin-top:28px">Every screen in Urdu</h3>
+          <p>Right-to-left layout, harvests in maunds per acre, water in acre-inches, and saved answers when the signal drops. The server explains itself in Urdu too.</p>
+        </div>
+        <div class="rise">
+          <div class="phone"><img src="assets/14_mandi_open.webp" alt="Digital mandi with open lots of potato and wheat" loading="lazy" width="540" height="1168"></div>
+          <h3 style="margin-top:28px">A practice digital mandi</h3>
+          <p>Offer a lot, receive bids and follow each step of the deal. It is practice only: no money moves until a licensed payment partner is in place.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="stack-title">
+    <div class="wrap">
+      <p class="eyebrow">Under the hood</p>
+      <h2 id="stack-title" class="rise">Four engines, one app</h2>
+      <div class="stack">
+        <div class="card rise"><h3>Brain</h3><p>Kriging for soil maps; ridge, XGBoost and LightGBM against history forecasts, chosen on held-out years; conformal ranges; SHAP reasons. <code>ml/</code></p></div>
+        <div class="card rise"><h3>Routes</h3><p>Own Dijkstra, A* and Pareto search with a spoilage model that depends on heat and road roughness. <code>ml/…/logistics</code></p></div>
+        <div class="card rise"><h3>Planner</h3><p>A mixed-integer program (PuLP, CBC) for land, money and water, with shadow prices that say which limit matters. <code>ml/…/allocation</code></p></div>
+        <div class="card rise"><h3>Server</h3><p>FastAPI with 33 operations, PostgreSQL and PostGIS, login, audit log and Urdu messages. <code>backend/</code></p></div>
+        <div class="card rise"><h3>App</h3><p>Flutter with Riverpod and go_router, maps, charts, offline cache, English and Urdu. <code>mobile/</code></p></div>
+        <div class="card rise"><h3>Data</h3><p>Punjab Crop Reporting Service yields and costs, NASA POWER weather, AMIS mandi prices, OpenStreetMap roads. Soil is synthetic. <code>data/</code></p></div>
+      </div>
+      <div class="counts">
+        <div><b>278</b>automated tests pass</div>
+        <div><b>161</b>models and algorithms</div>
+        <div><b>83</b>server</div>
+        <div><b>34</b>app screens</div>
+        <div><b>1</b>full run on an Android emulator, GPS included</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="run" aria-labelledby="run-title">
+    <div class="wrap">
+      <p class="eyebrow">Try it on your computer</p>
+      <h2 id="run-title" class="rise">Run it</h2>
+      <p class="lede" style="margin-top:20px">You need Docker Desktop. The full guide, with Windows steps and the Android app, is in the README.</p>
+<pre><span class="c"># 1. get the code</span>
+git clone https://github.com/ibada0410/AgriOptima.git
+cd AgriOptima
+<span class="c"># 2. copy the settings file, then set POSTGRES_PASSWORD and JWT_SECRET in .env</span>
+cp .env.example .env
+<span class="c"># 3. train the models, then start the server and database</span>
+docker compose run --rm api python -m agrioptima_ml.pipeline --all
+docker compose up --build
+<span class="c"># 4. open http://localhost:8000/docs</span></pre>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong style="color:var(--chalk)">AgriOptima</strong> is a student prototype, not farming advice.</p>
+    <p>Data: Punjab Crop Reporting Service, NASA POWER, AMIS Punjab. Map data © OpenStreetMap contributors (ODbL).</p>
+    <p><a href="https://github.com/ibada0410/AgriOptima">github.com/ibada0410/AgriOptima</a></p>
+  </div>
+</footer>
+
+<script>
+  // Dijkstra / A* comparison slider
+  const compare = document.getElementById('compare');
+  compare.querySelector('input').addEventListener('input', e => compare.style.setProperty('--cut', e.target.value + '%'));
+
+  // one entrance animation per element, as it scrolls into view
+  // the hero animates in with CSS; the other sections rise as they scroll into view
+  const items = document.querySelectorAll('main > section:not(.hero) .rise');
+  if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    items.forEach(el => el.classList.add('in'));
+  } else {
+    const seen = new IntersectionObserver(entries => entries.forEach(entry => {
+      if (entry.isIntersecting) { entry.target.classList.add('in'); seen.unobserve(entry.target); }
+    }), { rootMargin: '0px 0px -8% 0px' });
+    items.forEach((el, i) => { el.style.transitionDelay = (i % 4) * 70 + 'ms'; seen.observe(el); });
+  }
+</script>
+</body>
+</html>

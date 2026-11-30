@@ -1,0 +1,496 @@
+{
+  "synthetic": {
+    "weather": false,
+    "yields": false,
+    "soil": true
+  },
+  "split": {
+    "train_end": 2015,
+    "val_end": 2018,
+    "test": "> val_end"
+  },
+  "r2_target": 0.82,
+  "selected_models": {
+    "wheat": "history_3yr_mean",
+    "rice": "history_last_year",
+    "cotton": "history_3yr_mean",
+    "maize": "ridge",
+    "sugarcane": "history_last_year"
+  },
+  "notebook_mode": false,
+  "candidates": [
+    "ridge",
+    "xgboost",
+    "lightgbm",
+    "history_last_year",
+    "history_3yr_mean"
+  ],
+  "validation_rmse": {
+    "wheat": {
+      "ridge": 0.21549,
+      "xgboost": 0.21064,
+      "lightgbm": 0.23411,
+      "history_last_year": 0.24001,
+      "history_3yr_mean": 0.20435
+    },
+    "rice": {
+      "ridge": 0.34227,
+      "xgboost": 0.4218,
+      "lightgbm": 0.40264,
+      "history_last_year": 0.22538,
+      "history_3yr_mean": 0.24835
+    },
+    "cotton": {
+      "ridge": 0.2221,
+      "xgboost": 0.21233,
+      "lightgbm": 0.21315,
+      "history_last_year": 0.29785,
+      "history_3yr_mean": 0.17841
+    },
+    "maize": {
+      "ridge": 0.66607,
+      "xgboost": 0.699,
+      "lightgbm": 0.71099,
+      "history_last_year": 0.75357,
+      "history_3yr_mean": 0.78229
+    },
+    "sugarcane": {
+      "ridge": 4.24645,
+      "xgboost": 4.40139,
+      "lightgbm": 4.829,
+      "history_last_year": 4.14331,
+      "history_3yr_mean": 5.12476
+    }
+  },
+  "results": [
+    {
+      "crop": "wheat",
+      "model": "crop_mean",
+      "selected": false,
+      "r2": -0.7778,
+      "rmse": 0.7429,
+      "mae": 0.6604,
+      "mape": 20.6494
+    },
+    {
+      "crop": "wheat",
+      "model": "persistence_lag1",
+      "selected": false,
+      "r2": 0.8017,
+      "rmse": 0.2481,
+      "mae": 0.1979,
+      "mape": 6.4308
+    },
+    {
+      "crop": "wheat",
+      "model": "crop_linear_trend",
+      "selected": false,
+      "r2": -0.0727,
+      "rmse": 0.5771,
+      "mae": 0.4726,
+      "mape": 16.0694
+    },
+    {
+      "crop": "wheat",
+      "model": "ridge",
+      "selected": false,
+      "r2": 0.6359,
+      "rmse": 0.3362,
+      "mae": 0.2831,
+      "mape": 8.9247
+    },
+    {
+      "crop": "wheat",
+      "model": "xgboost",
+      "selected": false,
+      "r2": 0.0517,
+      "rmse": 0.5426,
+      "mae": 0.4169,
+      "mape": 12.5656
+    },
+    {
+      "crop": "wheat",
+      "model": "lightgbm",
+      "selected": false,
+      "r2": -0.0948,
+      "rmse": 0.583,
+      "mae": 0.4395,
+      "mape": 13.2231
+    },
+    {
+      "crop": "wheat",
+      "model": "history_last_year",
+      "selected": false,
+      "r2": 0.8017,
+      "rmse": 0.2481,
+      "mae": 0.1979,
+      "mape": 6.4308
+    },
+    {
+      "crop": "wheat",
+      "model": "history_3yr_mean",
+      "selected": true,
+      "r2": 0.7844,
+      "rmse": 0.2587,
+      "mae": 0.2179,
+      "mape": 6.8037
+    },
+    {
+      "crop": "rice",
+      "model": "crop_mean",
+      "selected": false,
+      "r2": -2.2097,
+      "rmse": 0.6969,
+      "mae": 0.5896,
+      "mape": 17.5862
+    },
+    {
+      "crop": "rice",
+      "model": "persistence_lag1",
+      "selected": false,
+      "r2": 0.4102,
+      "rmse": 0.2987,
+      "mae": 0.2471,
+      "mape": 7.8665
+    },
+    {
+      "crop": "rice",
+      "model": "crop_linear_trend",
+      "selected": false,
+      "r2": -0.0511,
+      "rmse": 0.3988,
+      "mae": 0.3162,
+      "mape": 9.6735
+    },
+    {
+      "crop": "rice",
+      "model": "ridge",
+      "selected": false,
+      "r2": 0.0087,
+      "rmse": 0.3873,
+      "mae": 0.3324,
+      "mape": 10.2409
+    },
+    {
+      "crop": "rice",
+      "model": "xgboost",
+      "selected": false,
+      "r2": -0.0263,
+      "rmse": 0.394,
+      "mae": 0.3166,
+      "mape": 9.544
+    },
+    {
+      "crop": "rice",
+      "model": "lightgbm",
+      "selected": false,
+      "r2": -0.2026,
+      "rmse": 0.4266,
+      "mae": 0.3341,
+      "mape": 10.0021
+    },
+    {
+      "crop": "rice",
+      "model": "history_last_year",
+      "selected": true,
+      "r2": 0.4102,
+      "rmse": 0.2987,
+      "mae": 0.2471,
+      "mape": 7.8665
+    },
+    {
+      "crop": "rice",
+      "model": "history_3yr_mean",
+      "selected": false,
+      "r2": 0.473,
+      "rmse": 0.2824,
+      "mae": 0.2183,
+      "mape": 6.7773
+    },
+    {
+      "crop": "cotton",
+      "model": "crop_mean",
+      "selected": false,
+      "r2": -0.0068,
+      "rmse": 0.4638,
+      "mae": 0.3733,
+      "mape": 30.0956
+    },
+    {
+      "crop": "cotton",
+      "model": "persistence_lag1",
+      "selected": false,
+      "r2": -0.1014,
+      "rmse": 0.4851,
+      "mae": 0.3709,
+      "mape": 27.3443
+    },
+    {
+      "crop": "cotton",
+      "model": "crop_linear_trend",
+      "selected": false,
+      "r2": -0.0039,
+      "rmse": 0.4632,
+      "mae": 0.3735,
+      "mape": 29.9292
+    },
+    {
+      "crop": "cotton",
+      "model": "ridge",
+      "selected": false,
+      "r2": -0.2721,
+      "rmse": 0.5214,
+      "mae": 0.3908,
+      "mape": 28.0733
+    },
+    {
+      "crop": "cotton",
+      "model": "xgboost",
+      "selected": false,
+      "r2": 0.2481,
+      "rmse": 0.4008,
+      "mae": 0.3069,
+      "mape": 23.2542
+    },
+    {
+      "crop": "cotton",
+      "model": "lightgbm",
+      "selected": false,
+      "r2": 0.2417,
+      "rmse": 0.4026,
+      "mae": 0.3216,
+      "mape": 24.4833
+    },
+    {
+      "crop": "cotton",
+      "model": "history_last_year",
+      "selected": false,
+      "r2": -0.1014,
+      "rmse": 0.4851,
+      "mae": 0.3709,
+      "mape": 27.3443
+    },
+    {
+      "crop": "cotton",
+      "model": "history_3yr_mean",
+      "selected": true,
+      "r2": 0.3317,
+      "rmse": 0.3779,
+      "mae": 0.2951,
+      "mape": 21.9045
+    },
+    {
+      "crop": "maize",
+      "model": "crop_mean",
+      "selected": false,
+      "r2": -2.2779,
+      "rmse": 3.935,
+      "mae": 3.4571,
+      "mape": 46.096
+    },
+    {
+      "crop": "maize",
+      "model": "persistence_lag1",
+      "selected": false,
+      "r2": 0.2871,
+      "rmse": 1.8351,
+      "mae": 1.3137,
+      "mape": 18.8054
+    },
+    {
+      "crop": "maize",
+      "model": "crop_linear_trend",
+      "selected": false,
+      "r2": -0.4069,
+      "rmse": 2.578,
+      "mae": 2.0386,
+      "mape": 31.2512
+    },
+    {
+      "crop": "maize",
+      "model": "ridge",
+      "selected": true,
+      "r2": 0.3513,
+      "rmse": 1.7506,
+      "mae": 1.2379,
+      "mape": 18.0442
+    },
+    {
+      "crop": "maize",
+      "model": "xgboost",
+      "selected": false,
+      "r2": -0.0913,
+      "rmse": 2.2705,
+      "mae": 1.6066,
+      "mape": 20.61
+    },
+    {
+      "crop": "maize",
+      "model": "lightgbm",
+      "selected": false,
+      "r2": -0.096,
+      "rmse": 2.2753,
+      "mae": 1.6174,
+      "mape": 20.7689
+    },
+    {
+      "crop": "maize",
+      "model": "history_last_year",
+      "selected": false,
+      "r2": 0.2871,
+      "rmse": 1.8351,
+      "mae": 1.3137,
+      "mape": 18.8054
+    },
+    {
+      "crop": "maize",
+      "model": "history_3yr_mean",
+      "selected": false,
+      "r2": 0.161,
+      "rmse": 1.9908,
+      "mae": 1.4334,
+      "mape": 20.235
+    },
+    {
+      "crop": "sugarcane",
+      "model": "crop_mean",
+      "selected": false,
+      "r2": -2.6889,
+      "rmse": 21.2224,
+      "mae": 18.3526,
+      "mape": 25.0749
+    },
+    {
+      "crop": "sugarcane",
+      "model": "persistence_lag1",
+      "selected": false,
+      "r2": 0.4988,
+      "rmse": 7.8225,
+      "mae": 6.101,
+      "mape": 8.7998
+    },
+    {
+      "crop": "sugarcane",
+      "model": "crop_linear_trend",
+      "selected": false,
+      "r2": -0.6822,
+      "rmse": 14.3312,
+      "mae": 11.0597,
+      "mape": 14.8575
+    },
+    {
+      "crop": "sugarcane",
+      "model": "ridge",
+      "selected": false,
+      "r2": -0.0043,
+      "rmse": 11.0735,
+      "mae": 7.9862,
+      "mape": 11.5662
+    },
+    {
+      "crop": "sugarcane",
+      "model": "xgboost",
+      "selected": false,
+      "r2": 0.0878,
+      "rmse": 10.5533,
+      "mae": 7.8792,
+      "mape": 11.0441
+    },
+    {
+      "crop": "sugarcane",
+      "model": "lightgbm",
+      "selected": false,
+      "r2": 0.1228,
+      "rmse": 10.349,
+      "mae": 7.6088,
+      "mape": 10.7619
+    },
+    {
+      "crop": "sugarcane",
+      "model": "history_last_year",
+      "selected": true,
+      "r2": 0.4988,
+      "rmse": 7.8225,
+      "mae": 6.101,
+      "mape": 8.7998
+    },
+    {
+      "crop": "sugarcane",
+      "model": "history_3yr_mean",
+      "selected": false,
+      "r2": 0.3481,
+      "rmse": 8.9215,
+      "mae": 6.6858,
+      "mape": 9.533
+    }
+  ],
+  "quantile_coverage": [
+    {
+      "crop": "wheat",
+      "coverage_raw": 0.286,
+      "coverage_calibrated": 0.704,
+      "band_width_calibrated": 0.596,
+      "conformal_q": 0.095,
+      "band_method": "relative_conformal"
+    },
+    {
+      "crop": "rice",
+      "coverage_raw": 0.09,
+      "coverage_calibrated": 0.744,
+      "band_width_calibrated": 0.72,
+      "conformal_q": 0.115,
+      "band_method": "relative_conformal"
+    },
+    {
+      "crop": "cotton",
+      "coverage_raw": 0.517,
+      "coverage_calibrated": 0.517,
+      "band_width_calibrated": 0.489,
+      "conformal_q": 0.153,
+      "band_method": "relative_conformal"
+    },
+    {
+      "crop": "maize",
+      "coverage_raw": 0.333,
+      "coverage_calibrated": 0.615,
+      "band_width_calibrated": 2.114,
+      "conformal_q": 0.158,
+      "band_method": "relative_conformal"
+    },
+    {
+      "crop": "sugarcane",
+      "coverage_raw": 0.184,
+      "coverage_calibrated": 0.697,
+      "band_width_calibrated": 15.219,
+      "conformal_q": 0.114,
+      "band_method": "relative_conformal"
+    }
+  ],
+  "rows": {
+    "wheat": {
+      "train": 182,
+      "validation": 42,
+      "test": 98
+    },
+    "rice": {
+      "train": 154,
+      "validation": 37,
+      "test": 78
+    },
+    "cotton": {
+      "train": 130,
+      "validation": 30,
+      "test": 60
+    },
+    "maize": {
+      "train": 182,
+      "validation": 42,
+      "test": 78
+    },
+    "sugarcane": {
+      "train": 169,
+      "validation": 39,
+      "test": 76
+    }
+  }
+}

@@ -1,0 +1,28 @@
+name,lat,lon,district,crops_accepted,coords_approximate,is_synthetic
+Badami Bagh Fruit and Vegetable Market,31.597,74.317,Lahore,potato;tomato;mango,True,True
+Akbari Mandi,31.584,74.3205,Lahore,wheat;rice;maize,True,True
+Kot Lakhpat Sabzi Mandi,31.462,74.335,Lahore,potato;tomato;mango,True,True
+Ghalla Mandi Faisalabad,31.418,73.08,Faisalabad,wheat;rice;maize;cotton;sugarcane,True,True
+Sabzi Mandi Faisalabad,31.395,73.055,Faisalabad,potato;tomato;mango,True,True
+Ghalla Mandi Multan,30.193,71.47,Multan,wheat;rice;maize;cotton;sugarcane,True,True
+Sabzi Mandi Multan,30.165,71.5,Multan,potato;tomato;mango,True,True
+Ganj Mandi Rawalpindi,33.614,73.055,Rawalpindi,wheat;rice;maize,True,True
+Sabzi Mandi Rawalpindi,33.633,73.045,Rawalpindi,potato;tomato;mango,True,True
+Ghalla Mandi Sargodha,32.075,72.686,Sargodha,wheat;rice;maize;cotton;sugarcane,True,True
+Sabzi Mandi Sargodha,32.092,72.662,Sargodha,potato;tomato;mango,True,True
+Ghalla Mandi Gujranwala,32.162,74.183,Gujranwala,wheat;rice;maize,True,True
+Sabzi Mandi Gujranwala,32.173,74.168,Gujranwala,potato;tomato;mango,True,True
+Ghalla Mandi Bahawalpur,29.39,71.67,Bahawalpur,wheat;rice;maize;cotton;sugarcane,True,True
+Sabzi Mandi Bahawalpur,29.405,71.685,Bahawalpur,potato;tomato;mango,True,True
+Ghalla Mandi Sahiwal,30.66,73.101,Sahiwal,wheat;rice;maize;cotton;sugarcane,True,True
+Sabzi Mandi Sahiwal,30.674,73.122,Sahiwal,potato;tomato;mango,True,True
+Ghalla Mandi Rahim Yar Khan,28.423,70.303,Rahim Yar Khan,wheat;rice;maize;cotton;sugarcane,True,True
+Sabzi Mandi Rahim Yar Khan,28.412,70.29,Rahim Yar Khan,potato;tomato;mango,True,True
+Ghalla Mandi Dera Ghazi Khan,30.052,70.64,Dera Ghazi Khan,wheat;rice;maize;cotton;sugarcane,True,True
+Sabzi Mandi Dera Ghazi Khan,30.042,70.652,Dera Ghazi Khan,potato;tomato;mango,True,True
+Ghalla Mandi Jhang,31.272,72.324,Jhang,wheat;rice;maize;cotton;sugarcane,True,True
+Ghalla Mandi Okara,30.81,73.449,Okara,wheat;rice;maize;cotton;sugarcane,True,True
+Sabzi Mandi Okara,30.82,73.462,Okara,potato;tomato;mango,True,True
+Ghalla Mandi Sialkot,32.49,74.533,Sialkot,wheat;rice;maize,True,True
+Sabzi Mandi Sialkot,32.505,74.515,Sialkot,potato;tomato;mango,True,True
+Ghalla Mandi Bahawalnagar,29.993,73.25,Bahawalnagar,wheat;rice;maize;cotton;sugarcane;potato;tomato,True,True

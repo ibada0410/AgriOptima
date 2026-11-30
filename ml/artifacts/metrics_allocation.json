@@ -1,0 +1,585 @@
+{
+  "inputs": {
+    "district": "Faisalabad",
+    "total_acres": 12.0,
+    "capital_pkr": 900000.0,
+    "water_m3": 40000.0,
+    "date": "2026-11-29"
+  },
+  "examples": [
+    {
+      "season": "rabi",
+      "include_vegetables": true,
+      "risk_aversion": 0.0,
+      "prices_synthetic": false,
+      "result": {
+        "status": "optimal",
+        "message": "",
+        "allocation": [
+          {
+            "crop": "wheat",
+            "acres": 7.0,
+            "share": 0.5833,
+            "cost_pkr": 485044,
+            "water_m3": 15580.6,
+            "profit_low": 725675,
+            "profit_median": 852896,
+            "profit_high": 980117,
+            "expected_profit": 852896,
+            "revenue_median": 1337940,
+            "yield_t_ha": {
+              "low": 3.384,
+              "median": 3.74,
+              "high": 4.095
+            },
+            "margin_per_acre_pkr": 121842,
+            "price_pkr_per_40kg": 5052.0,
+            "price_source": "mean of all Punjab mandis to 2026-11-29",
+            "yield_source": "model"
+          },
+          {
+            "crop": "tomato",
+            "acres": 2.0,
+            "share": 0.1667,
+            "cost_pkr": 368328,
+            "water_m3": 4856.2,
+            "profit_low": 462220,
+            "profit_median": 479643,
+            "profit_high": 491248,
+            "expected_profit": 479643,
+            "revenue_median": 847971,
+            "yield_t_ha": {
+              "low": 28.269,
+              "median": 28.862,
+              "high": 29.257
+            },
+            "margin_per_acre_pkr": 239821,
+            "price_pkr_per_40kg": 1452.0,
+            "price_source": "official 2023-24 price, same sheet as the cost; today's mandi average Rs 3,870",
+            "yield_source": "district records"
+          },
+          {
+            "crop": "potato",
+            "acres": 0.0,
+            "share": 0.0,
+            "cost_pkr": 0,
+            "water_m3": 0.0,
+            "profit_low": 0,
+            "profit_median": 0,
+            "profit_high": 0,
+            "expected_profit": 0,
+            "revenue_median": 0,
+            "yield_t_ha": {
+              "low": 23.92,
+              "median": 24.414,
+              "high": 26.49
+            },
+            "margin_per_acre_pkr": 88847,
+            "price_pkr_per_40kg": 1278.0,
+            "price_source": "official 2023-24 price, same sheet as the cost; today's mandi average Rs 2,850",
+            "yield_source": "district records"
+          }
+        ],
+        "totals": {
+          "acres_used": 9.0,
+          "acres_idle": 3.0,
+          "capital_used_pkr": 853372,
+          "water_used_m3": 20436.8,
+          "profit_low_pkr": 1187895,
+          "profit_median_pkr": 1332539,
+          "profit_high_pkr": 1471364,
+          "expected_profit_pkr": 1332539,
+          "revenue_median_pkr": 2185911
+        },
+        "constraints": [
+          {
+            "name": "land",
+            "kind": "land",
+            "crop": null,
+            "limit": 12.0,
+            "used": 9.0,
+            "slack": 3.0,
+            "unit": "acres",
+            "binding": false,
+            "shadow_price": 0.0
+          },
+          {
+            "name": "capital",
+            "kind": "capital",
+            "crop": null,
+            "limit": 900000.0,
+            "used": 853372.0,
+            "slack": 46628.0,
+            "unit": "PKR",
+            "binding": true,
+            "shadow_price": 1.302216
+          },
+          {
+            "name": "water",
+            "kind": "water",
+            "crop": null,
+            "limit": 40000.0,
+            "used": 20436.8,
+            "slack": 19563.2,
+            "unit": "m3",
+            "binding": false,
+            "shadow_price": 0.0
+          },
+          {
+            "name": "diversity:wheat",
+            "kind": "diversity",
+            "crop": "wheat",
+            "limit": 7.2,
+            "used": 7.0,
+            "slack": 0.2,
+            "unit": "acres",
+            "binding": true,
+            "shadow_price": 31609.1
+          }
+        ],
+        "risk_aversion": 0.0,
+        "notes": [
+          "3 acres are left unplanted under these limits."
+        ],
+        "solver": {
+          "name": "CBC (PuLP)",
+          "acre_step": 0.5,
+          "shadow_price_source": "LP relaxation"
+        }
+      }
+    },
+    {
+      "season": "rabi",
+      "include_vegetables": true,
+      "risk_aversion": 1.0,
+      "prices_synthetic": false,
+      "result": {
+        "status": "optimal",
+        "message": "",
+        "allocation": [
+          {
+            "crop": "wheat",
+            "acres": 5.0,
+            "share": 0.4167,
+            "cost_pkr": 346460,
+            "water_m3": 11129.0,
+            "profit_low": 518339,
+            "profit_median": 609211,
+            "profit_high": 700083,
+            "expected_profit": 518339,
+            "revenue_median": 955671,
+            "yield_t_ha": {
+              "low": 3.384,
+              "median": 3.74,
+              "high": 4.095
+            },
+            "margin_per_acre_pkr": 103668,
+            "price_pkr_per_40kg": 5052.0,
+            "price_source": "mean of all Punjab mandis to 2026-11-29",
+            "yield_source": "model"
+          },
+          {
+            "crop": "tomato",
+            "acres": 3.0,
+            "share": 0.25,
+            "cost_pkr": 552492,
+            "water_m3": 7284.3,
+            "profit_low": 693330,
+            "profit_median": 719464,
+            "profit_high": 736872,
+            "expected_profit": 693330,
+            "revenue_median": 1271956,
+            "yield_t_ha": {
+              "low": 28.269,
+              "median": 28.862,
+              "high": 29.257
+            },
+            "margin_per_acre_pkr": 231110,
+            "price_pkr_per_40kg": 1452.0,
+            "price_source": "official 2023-24 price, same sheet as the cost; today's mandi average Rs 3,870",
+            "yield_source": "district records"
+          },
+          {
+            "crop": "potato",
+            "acres": 0.0,
+            "share": 0.0,
+            "cost_pkr": 0,
+            "water_m3": 0.0,
+            "profit_low": 0,
+            "profit_median": 0,
+            "profit_high": 0,
+            "expected_profit": 0,
+            "revenue_median": 0,
+            "yield_t_ha": {
+              "low": 23.92,
+              "median": 24.414,
+              "high": 26.49
+            },
+            "margin_per_acre_pkr": 82460,
+            "price_pkr_per_40kg": 1278.0,
+            "price_source": "official 2023-24 price, same sheet as the cost; today's mandi average Rs 2,850",
+            "yield_source": "district records"
+          }
+        ],
+        "totals": {
+          "acres_used": 8.0,
+          "acres_idle": 4.0,
+          "capital_used_pkr": 898952,
+          "water_used_m3": 18413.3,
+          "profit_low_pkr": 1211670,
+          "profit_median_pkr": 1328675,
+          "profit_high_pkr": 1436955,
+          "expected_profit_pkr": 1211670,
+          "revenue_median_pkr": 2227627
+        },
+        "constraints": [
+          {
+            "name": "land",
+            "kind": "land",
+            "crop": null,
+            "limit": 12.0,
+            "used": 8.0,
+            "slack": 4.0,
+            "unit": "acres",
+            "binding": false,
+            "shadow_price": 0.0
+          },
+          {
+            "name": "capital",
+            "kind": "capital",
+            "crop": null,
+            "limit": 900000.0,
+            "used": 898952.0,
+            "slack": 1048.0,
+            "unit": "PKR",
+            "binding": true,
+            "shadow_price": 1.254915
+          },
+          {
+            "name": "water",
+            "kind": "water",
+            "crop": null,
+            "limit": 40000.0,
+            "used": 18413.3,
+            "slack": 21586.7,
+            "unit": "m3",
+            "binding": false,
+            "shadow_price": 0.0
+          }
+        ],
+        "risk_aversion": 1.0,
+        "notes": [
+          "4 acres are left unplanted under these limits."
+        ],
+        "solver": {
+          "name": "CBC (PuLP)",
+          "acre_step": 0.5,
+          "shadow_price_source": "LP relaxation"
+        }
+      }
+    },
+    {
+      "season": "kharif",
+      "include_vegetables": false,
+      "risk_aversion": 0.0,
+      "prices_synthetic": false,
+      "result": {
+        "status": "optimal",
+        "message": "",
+        "allocation": [
+          {
+            "crop": "maize",
+            "acres": 3.5,
+            "share": 0.2917,
+            "cost_pkr": 325986,
+            "water_m3": 9206.8,
+            "profit_low": 204011,
+            "profit_median": 303402,
+            "profit_high": 402792,
+            "expected_profit": 303402,
+            "revenue_median": 629388,
+            "yield_t_ha": {
+              "low": 5.73,
+              "median": 6.804,
+              "high": 7.879
+            },
+            "margin_per_acre_pkr": 86686,
+            "price_pkr_per_40kg": 2612.2,
+            "price_source": "mean of all Punjab mandis to 2026-11-29",
+            "yield_source": "model"
+          },
+          {
+            "crop": "sugarcane",
+            "acres": 3.5,
+            "share": 0.2917,
+            "cost_pkr": 531346,
+            "water_m3": 28328.0,
+            "profit_low": 519885,
+            "profit_median": 655225,
+            "profit_high": 790565,
+            "expected_profit": 655225,
+            "revenue_median": 1186571,
+            "yield_t_ha": {
+              "low": 64.538,
+              "median": 72.847,
+              "high": 81.156
+            },
+            "margin_per_acre_pkr": 187207,
+            "price_pkr_per_40kg": 460.0,
+            "price_source": "official reference price",
+            "yield_source": "model"
+          },
+          {
+            "crop": "rice",
+            "acres": 0.5,
+            "share": 0.0417,
+            "cost_pkr": 41984,
+            "water_m3": 1163.5,
+            "profit_low": 23821,
+            "profit_median": 32340,
+            "profit_high": 40859,
+            "expected_profit": 32340,
+            "revenue_median": 74325,
+            "yield_t_ha": {
+              "low": 2.838,
+              "median": 3.206,
+              "high": 3.573
+            },
+            "margin_per_acre_pkr": 64680,
+            "price_pkr_per_40kg": 4583.3,
+            "price_source": "mean of all Punjab mandis to 2026-11-29",
+            "yield_source": "model"
+          },
+          {
+            "crop": "cotton",
+            "acres": 0.0,
+            "share": 0.0,
+            "cost_pkr": 0,
+            "water_m3": 0.0,
+            "profit_low": 0,
+            "profit_median": 0,
+            "profit_high": 0,
+            "expected_profit": 0,
+            "revenue_median": 0,
+            "yield_t_ha": {
+              "low": 1.739,
+              "median": 2.053,
+              "high": 2.366
+            },
+            "margin_per_acre_pkr": 70671,
+            "price_pkr_per_40kg": 7830.0,
+            "price_source": "mean of all Punjab mandis to 2026-11-29",
+            "yield_source": "model"
+          }
+        ],
+        "totals": {
+          "acres_used": 7.5,
+          "acres_idle": 4.5,
+          "capital_used_pkr": 899316,
+          "water_used_m3": 38698.2,
+          "profit_low_pkr": 747717,
+          "profit_median_pkr": 990967,
+          "profit_high_pkr": 1234216,
+          "expected_profit_pkr": 990967,
+          "revenue_median_pkr": 1890283
+        },
+        "constraints": [
+          {
+            "name": "land",
+            "kind": "land",
+            "crop": null,
+            "limit": 12.0,
+            "used": 7.5,
+            "slack": 4.5,
+            "unit": "acres",
+            "binding": false,
+            "shadow_price": 0.0
+          },
+          {
+            "name": "capital",
+            "kind": "capital",
+            "crop": null,
+            "limit": 900000.0,
+            "used": 899316.5,
+            "slack": 683.5,
+            "unit": "PKR",
+            "binding": true,
+            "shadow_price": 0.590033
+          },
+          {
+            "name": "water",
+            "kind": "water",
+            "crop": null,
+            "limit": 40000.0,
+            "used": 38698.15,
+            "slack": 1301.85,
+            "unit": "m3",
+            "binding": true,
+            "shadow_price": 12.06277
+          }
+        ],
+        "risk_aversion": 0.0,
+        "notes": [
+          "4.5 acres are left unplanted under these limits."
+        ],
+        "solver": {
+          "name": "CBC (PuLP)",
+          "acre_step": 0.5,
+          "shadow_price_source": "LP relaxation"
+        }
+      }
+    },
+    {
+      "season": "kharif",
+      "include_vegetables": false,
+      "risk_aversion": 1.0,
+      "prices_synthetic": false,
+      "result": {
+        "status": "optimal",
+        "message": "",
+        "allocation": [
+          {
+            "crop": "sugarcane",
+            "acres": 4.0,
+            "share": 0.3333,
+            "cost_pkr": 607252,
+            "water_m3": 32374.8,
+            "profit_low": 594154,
+            "profit_median": 748829,
+            "profit_high": 903503,
+            "expected_profit": 594154,
+            "revenue_median": 1356081,
+            "yield_t_ha": {
+              "low": 64.538,
+              "median": 72.847,
+              "high": 81.156
+            },
+            "margin_per_acre_pkr": 148539,
+            "price_pkr_per_40kg": 460.0,
+            "price_source": "official reference price",
+            "yield_source": "model"
+          },
+          {
+            "crop": "maize",
+            "acres": 2.0,
+            "share": 0.1667,
+            "cost_pkr": 186278,
+            "water_m3": 5261.0,
+            "profit_low": 116578,
+            "profit_median": 173372,
+            "profit_high": 230167,
+            "expected_profit": 116578,
+            "revenue_median": 359650,
+            "yield_t_ha": {
+              "low": 5.73,
+              "median": 6.804,
+              "high": 7.879
+            },
+            "margin_per_acre_pkr": 58289,
+            "price_pkr_per_40kg": 2612.2,
+            "price_source": "mean of all Punjab mandis to 2026-11-29",
+            "yield_source": "model"
+          },
+          {
+            "crop": "rice",
+            "acres": 1.0,
+            "share": 0.0833,
+            "cost_pkr": 83969,
+            "water_m3": 2326.9,
+            "profit_low": 47642,
+            "profit_median": 64680,
+            "profit_high": 81718,
+            "expected_profit": 47642,
+            "revenue_median": 148649,
+            "yield_t_ha": {
+              "low": 2.838,
+              "median": 3.206,
+              "high": 3.573
+            },
+            "margin_per_acre_pkr": 47642,
+            "price_pkr_per_40kg": 4583.3,
+            "price_source": "mean of all Punjab mandis to 2026-11-29",
+            "yield_source": "model"
+          },
+          {
+            "crop": "cotton",
+            "acres": 0.0,
+            "share": 0.0,
+            "cost_pkr": 0,
+            "water_m3": 0.0,
+            "profit_low": 0,
+            "profit_median": 0,
+            "profit_high": 0,
+            "expected_profit": 0,
+            "revenue_median": 0,
+            "yield_t_ha": {
+              "low": 1.739,
+              "median": 2.053,
+              "high": 2.366
+            },
+            "margin_per_acre_pkr": 45836,
+            "price_pkr_per_40kg": 7830.0,
+            "price_source": "mean of all Punjab mandis to 2026-11-29",
+            "yield_source": "model"
+          }
+        ],
+        "totals": {
+          "acres_used": 7.0,
+          "acres_idle": 5.0,
+          "capital_used_pkr": 877499,
+          "water_used_m3": 39962.7,
+          "profit_low_pkr": 758374,
+          "profit_median_pkr": 986881,
+          "profit_high_pkr": 1215388,
+          "expected_profit_pkr": 758374,
+          "revenue_median_pkr": 1864380
+        },
+        "constraints": [
+          {
+            "name": "land",
+            "kind": "land",
+            "crop": null,
+            "limit": 12.0,
+            "used": 7.0,
+            "slack": 5.0,
+            "unit": "acres",
+            "binding": false,
+            "shadow_price": 0.0
+          },
+          {
+            "name": "capital",
+            "kind": "capital",
+            "crop": null,
+            "limit": 900000.0,
+            "used": 877499.0,
+            "slack": 22501.0,
+            "unit": "PKR",
+            "binding": true,
+            "shadow_price": 0.228615
+          },
+          {
+            "name": "water",
+            "kind": "water",
+            "crop": null,
+            "limit": 40000.0,
+            "used": 39962.7,
+            "slack": 37.3,
+            "unit": "m3",
+            "binding": true,
+            "shadow_price": 14.064253
+          }
+        ],
+        "risk_aversion": 1.0,
+        "notes": [
+          "5 acres are left unplanted under these limits."
+        ],
+        "solver": {
+          "name": "CBC (PuLP)",
+          "acre_step": 0.5,
+          "shadow_price_source": "LP relaxation"
+        }
+      }
+    }
+  ],
+  "note": "Costs: Punjab CRS 2023-24 without land rent. Water: FAO indicative need. Prices: the price file (see prices_synthetic)."
+}

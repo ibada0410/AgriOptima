@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agrioptima-ml"
+version = "1.0.0"
+description = "AgriOptima ML pipeline, logistics and allocation engines"
+requires-python = ">=3.11"
+dynamic = ["dependencies"]
+
+[tool.setuptools.packages.find]
+include = ["agrioptima_ml*"]
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }

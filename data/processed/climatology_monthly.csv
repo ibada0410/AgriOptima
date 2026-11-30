@@ -1,0 +1,169 @@
+district,month,tmax,tmin,is_synthetic
+Bahawalnagar,1,21.904,7.197,False
+Bahawalnagar,2,26.187,10.029,False
+Bahawalnagar,3,32.552,15.798,False
+Bahawalnagar,4,38.927,21.835,False
+Bahawalnagar,5,43.271,27.379,False
+Bahawalnagar,6,43.711,30.949,False
+Bahawalnagar,7,41.641,31.236,False
+Bahawalnagar,8,40.415,29.547,False
+Bahawalnagar,9,39.121,26.12,False
+Bahawalnagar,10,36.211,20.653,False
+Bahawalnagar,11,29.785,14.606,False
+Bahawalnagar,12,24.133,9.342,False
+Bahawalpur,1,22.268,7.34,False
+Bahawalpur,2,26.462,10.171,False
+Bahawalpur,3,32.83,16.019,False
+Bahawalpur,4,39.195,22.119,False
+Bahawalpur,5,43.66,27.512,False
+Bahawalpur,6,44.236,31.477,False
+Bahawalpur,7,42.534,32.076,False
+Bahawalpur,8,41.138,30.155,False
+Bahawalpur,9,40.182,26.838,False
+Bahawalpur,10,36.855,20.86,False
+Bahawalpur,11,30.192,14.673,False
+Bahawalpur,12,24.329,9.369,False
+Dera Ghazi Khan,1,21.902,8.175,False
+Dera Ghazi Khan,2,25.593,10.773,False
+Dera Ghazi Khan,3,31.452,16.223,False
+Dera Ghazi Khan,4,37.7,22.164,False
+Dera Ghazi Khan,5,42.707,27.431,False
+Dera Ghazi Khan,6,43.995,31.082,False
+Dera Ghazi Khan,7,42.484,31.764,False
+Dera Ghazi Khan,8,41.1,30.071,False
+Dera Ghazi Khan,9,39.943,26.85,False
+Dera Ghazi Khan,10,36.003,21.057,False
+Dera Ghazi Khan,11,29.358,15.162,False
+Dera Ghazi Khan,12,23.975,10.308,False
+Faisalabad,1,20.769,6.273,False
+Faisalabad,2,24.537,8.876,False
+Faisalabad,3,30.802,14.426,False
+Faisalabad,4,37.222,20.423,False
+Faisalabad,5,42.398,26.364,False
+Faisalabad,6,43.67,30.434,False
+Faisalabad,7,40.608,30.215,False
+Faisalabad,8,39.25,28.692,False
+Faisalabad,9,37.858,25.502,False
+Faisalabad,10,34.675,19.657,False
+Faisalabad,11,28.253,13.397,False
+Faisalabad,12,23.005,8.421,False
+Gujranwala,1,20.309,6.687,False
+Gujranwala,2,23.762,9.331,False
+Gujranwala,3,29.911,14.422,False
+Gujranwala,4,36.505,20.069,False
+Gujranwala,5,41.697,25.827,False
+Gujranwala,6,42.696,29.335,False
+Gujranwala,7,38.497,28.554,False
+Gujranwala,8,35.883,26.674,False
+Gujranwala,9,34.85,23.897,False
+Gujranwala,10,32.485,18.84,False
+Gujranwala,11,27.301,13.352,False
+Gujranwala,12,22.481,8.639,False
+Jhang,1,20.689,6.319,False
+Jhang,2,24.432,8.793,False
+Jhang,3,30.66,14.318,False
+Jhang,4,37.13,20.411,False
+Jhang,5,42.437,26.264,False
+Jhang,6,43.943,30.583,False
+Jhang,7,41.132,30.581,False
+Jhang,8,39.901,29.148,False
+Jhang,9,38.251,25.746,False
+Jhang,10,34.759,19.679,False
+Jhang,11,28.192,13.414,False
+Jhang,12,22.913,8.522,False
+Lahore,1,20.615,6.52,False
+Lahore,2,24.355,9.264,False
+Lahore,3,30.621,14.619,False
+Lahore,4,37.173,20.53,False
+Lahore,5,42.075,26.33,False
+Lahore,6,42.93,29.851,False
+Lahore,7,39.155,29.127,False
+Lahore,8,36.998,27.313,False
+Lahore,9,35.788,24.398,False
+Lahore,10,33.274,19.317,False
+Lahore,11,27.731,13.545,False
+Lahore,12,22.783,8.586,False
+Multan,1,21.848,7.29,False
+Multan,2,25.906,10.007,False
+Multan,3,32.132,15.733,False
+Multan,4,38.653,21.859,False
+Multan,5,43.628,27.435,False
+Multan,6,44.79,31.634,False
+Multan,7,43.209,32.501,False
+Multan,8,41.767,30.674,False
+Multan,9,40.46,27.07,False
+Multan,10,36.591,20.778,False
+Multan,11,29.608,14.478,False
+Multan,12,23.848,9.36,False
+Okara,1,21.095,6.602,False
+Okara,2,25.113,9.388,False
+Okara,3,31.457,14.975,False
+Okara,4,37.913,20.959,False
+Okara,5,42.678,26.8,False
+Okara,6,43.446,30.344,False
+Okara,7,40.448,29.95,False
+Okara,8,38.987,28.387,False
+Okara,9,37.665,25.184,False
+Okara,10,34.8,19.873,False
+Okara,11,28.629,13.905,False
+Okara,12,23.346,8.79,False
+Rahim Yar Khan,1,23.394,8.801,False
+Rahim Yar Khan,2,27.512,11.653,False
+Rahim Yar Khan,3,33.7,17.31,False
+Rahim Yar Khan,4,39.742,23.216,False
+Rahim Yar Khan,5,44.197,28.122,False
+Rahim Yar Khan,6,44.488,31.358,False
+Rahim Yar Khan,7,42.686,31.895,False
+Rahim Yar Khan,8,41.038,30.056,False
+Rahim Yar Khan,9,40.504,27.38,False
+Rahim Yar Khan,10,37.503,21.803,False
+Rahim Yar Khan,11,31.022,15.984,False
+Rahim Yar Khan,12,25.322,10.768,False
+Rawalpindi,1,18.02,5.893,False
+Rawalpindi,2,20.321,7.762,False
+Rawalpindi,3,25.405,12.185,False
+Rawalpindi,4,31.503,17.094,False
+Rawalpindi,5,37.36,22.204,False
+Rawalpindi,6,39.977,26.329,False
+Rawalpindi,7,36.152,26.344,False
+Rawalpindi,8,33.534,24.891,False
+Rawalpindi,9,32.362,22.236,False
+Rawalpindi,10,29.827,17.086,False
+Rawalpindi,11,24.821,12.068,False
+Rawalpindi,12,20.512,8.108,False
+Sahiwal,1,21.565,6.878,False
+Sahiwal,2,25.72,9.702,False
+Sahiwal,3,32.094,15.374,False
+Sahiwal,4,38.541,21.399,False
+Sahiwal,5,43.215,27.076,False
+Sahiwal,6,43.936,30.802,False
+Sahiwal,7,41.645,31.028,False
+Sahiwal,8,40.415,29.451,False
+Sahiwal,9,38.985,25.939,False
+Sahiwal,10,35.889,20.361,False
+Sahiwal,11,29.368,14.235,False
+Sahiwal,12,23.832,9.086,False
+Sargodha,1,20.833,6.589,False
+Sargodha,2,24.185,9.026,False
+Sargodha,3,30.217,14.429,False
+Sargodha,4,36.606,20.309,False
+Sargodha,5,42.018,26.157,False
+Sargodha,6,43.737,30.358,False
+Sargodha,7,40.65,30.13,False
+Sargodha,8,39.278,28.619,False
+Sargodha,9,37.708,25.535,False
+Sargodha,10,34.232,19.598,False
+Sargodha,11,28.141,13.505,False
+Sargodha,12,23.203,8.723,False
+Sialkot,1,20.096,8.058,False
+Sialkot,2,23.197,10.394,False
+Sialkot,3,29.115,15.009,False
+Sialkot,4,35.577,20.208,False
+Sialkot,5,41.002,25.585,False
+Sialkot,6,42.251,29.01,False
+Sialkot,7,37.96,28.299,False
+Sialkot,8,35.035,26.519,False
+Sialkot,9,34.159,24.03,False
+Sialkot,10,31.976,19.454,False
+Sialkot,11,27.098,14.564,False
+Sialkot,12,22.35,10.178,False

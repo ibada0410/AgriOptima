@@ -1,0 +1,2286 @@
+district,year,crop,yield_t_ha,is_synthetic,source_file
+Bahawalnagar,1990,cotton,1.7146,False,cotton_1990_2022.pdf
+Bahawalnagar,1991,cotton,2.3565,False,cotton_1990_2022.pdf
+Bahawalnagar,1992,cotton,1.7819,False,cotton_1990_2022.pdf
+Bahawalnagar,1993,cotton,1.4665,False,cotton_1990_2022.pdf
+Bahawalnagar,1994,cotton,1.6482,False,cotton_1990_2022.pdf
+Bahawalnagar,1995,cotton,1.6961,False,cotton_1990_2022.pdf
+Bahawalnagar,1996,cotton,1.6066,False,cotton_1990_2022.pdf
+Bahawalnagar,1997,cotton,2.1038,False,cotton_1990_2022.pdf
+Bahawalnagar,1998,cotton,1.52,False,cotton_1990_2022.pdf
+Bahawalnagar,1999,cotton,1.9737,False,cotton_1990_2022.pdf
+Bahawalnagar,2000,cotton,1.4904,False,cotton_1990_2022.pdf
+Bahawalnagar,2001,cotton,1.3881,False,cotton_1990_2022.pdf
+Bahawalnagar,2002,cotton,1.5633,False,cotton_1990_2022.pdf
+Bahawalnagar,2003,cotton,1.6149,False,cotton_1990_2022.pdf
+Bahawalnagar,2004,cotton,2.3279,False,cotton_1990_2022.pdf
+Bahawalnagar,2005,cotton,1.8944,False,cotton_1990_2022.pdf
+Bahawalnagar,2006,cotton,2.1333,False,cotton_1990_2022.pdf
+Bahawalnagar,2007,cotton,1.8252,False,cotton_1990_2022.pdf
+Bahawalnagar,2008,cotton,2.0899,False,cotton_1990_2022.pdf
+Bahawalnagar,2009,cotton,1.8594,False,cotton_1990_2022.pdf
+Bahawalnagar,2010,cotton,1.9663,False,cotton_1990_2022.pdf
+Bahawalnagar,2011,cotton,2.3648,False,cotton_1990_2022.pdf
+Bahawalnagar,2012,cotton,2.2707,False,cotton_1990_2022.pdf
+Bahawalnagar,2013,cotton,2.2827,False,cotton_1990_2022.pdf
+Bahawalnagar,2014,cotton,2.2495,False,cotton_1990_2022.pdf
+Bahawalnagar,2015,cotton,1.7727,False,cotton_1990_2022.pdf
+Bahawalnagar,2016,cotton,1.9617,False,cotton_1990_2022.pdf
+Bahawalnagar,2017,cotton,1.7302,False,cotton_1990_2022.pdf
+Bahawalnagar,2018,cotton,1.5532,False,cotton_1990_2022.pdf
+Bahawalnagar,2019,cotton,1.757,False,cotton_1990_2022.pdf
+Bahawalnagar,2020,cotton,1.9393,False,cotton_1990_2022.pdf
+Bahawalnagar,2021,cotton,1.965,False,cotton_1990_2022.pdf
+Bahawalnagar,2022,cotton,1.0774,False,cotton_2022_2025.pdf
+Bahawalnagar,2023,cotton,1.9077,False,cotton_2022_2025.pdf
+Bahawalnagar,2024,cotton,1.4727,False,cotton_2022_2025.pdf
+Bahawalpur,1990,cotton,2.1397,False,cotton_1990_2022.pdf
+Bahawalpur,1991,cotton,2.5456,False,cotton_1990_2022.pdf
+Bahawalpur,1992,cotton,1.9562,False,cotton_1990_2022.pdf
+Bahawalpur,1993,cotton,2.1914,False,cotton_1990_2022.pdf
+Bahawalpur,1994,cotton,1.9912,False,cotton_1990_2022.pdf
+Bahawalpur,1995,cotton,2.077,False,cotton_1990_2022.pdf
+Bahawalpur,1996,cotton,1.7256,False,cotton_1990_2022.pdf
+Bahawalpur,1997,cotton,2.1443,False,cotton_1990_2022.pdf
+Bahawalpur,1998,cotton,1.4757,False,cotton_1990_2022.pdf
+Bahawalpur,1999,cotton,2.2587,False,cotton_1990_2022.pdf
+Bahawalpur,2000,cotton,2.1563,False,cotton_1990_2022.pdf
+Bahawalpur,2001,cotton,1.9461,False,cotton_1990_2022.pdf
+Bahawalpur,2002,cotton,1.8437,False,cotton_1990_2022.pdf
+Bahawalpur,2003,cotton,1.8179,False,cotton_1990_2022.pdf
+Bahawalpur,2004,cotton,2.4718,False,cotton_1990_2022.pdf
+Bahawalpur,2005,cotton,1.9405,False,cotton_1990_2022.pdf
+Bahawalpur,2006,cotton,2.2882,False,cotton_1990_2022.pdf
+Bahawalpur,2007,cotton,1.9082,False,cotton_1990_2022.pdf
+Bahawalpur,2008,cotton,2.0982,False,cotton_1990_2022.pdf
+Bahawalpur,2009,cotton,1.6491,False,cotton_1990_2022.pdf
+Bahawalpur,2010,cotton,1.9405,False,cotton_1990_2022.pdf
+Bahawalpur,2011,cotton,2.3067,False,cotton_1990_2022.pdf
+Bahawalpur,2012,cotton,2.0669,False,cotton_1990_2022.pdf
+Bahawalpur,2013,cotton,2.0632,False,cotton_1990_2022.pdf
+Bahawalpur,2014,cotton,2.208,False,cotton_1990_2022.pdf
+Bahawalpur,2015,cotton,1.59,False,cotton_1990_2022.pdf
+Bahawalpur,2016,cotton,2.1065,False,cotton_1990_2022.pdf
+Bahawalpur,2017,cotton,2.018,False,cotton_1990_2022.pdf
+Bahawalpur,2018,cotton,1.7939,False,cotton_1990_2022.pdf
+Bahawalpur,2019,cotton,1.7431,False,cotton_1990_2022.pdf
+Bahawalpur,2020,cotton,1.707,False,cotton_1990_2022.pdf
+Bahawalpur,2021,cotton,1.9205,False,cotton_1990_2022.pdf
+Bahawalpur,2022,cotton,1.0774,False,cotton_2022_2025.pdf
+Bahawalpur,2023,cotton,1.8483,False,cotton_2022_2025.pdf
+Bahawalpur,2024,cotton,1.4431,False,cotton_2022_2025.pdf
+Dera Ghazi Khan,1990,cotton,1.6186,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,1991,cotton,2.4884,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,1992,cotton,1.7109,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,1993,cotton,1.5642,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,1994,cotton,2.1176,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,1995,cotton,2.0503,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,1996,cotton,1.5209,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,1997,cotton,1.7764,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,1998,cotton,1.7524,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,1999,cotton,2.3445,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,2000,cotton,2.1573,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,2001,cotton,2.1527,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,2002,cotton,2.2541,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,2003,cotton,1.9258,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,2004,cotton,2.4496,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,2005,cotton,2.2357,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,2006,cotton,2.339,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,2007,cotton,2.0936,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,2008,cotton,1.7321,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,2009,cotton,1.7385,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,2010,cotton,1.5467,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,2011,cotton,1.9193,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,2012,cotton,1.5956,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,2013,cotton,1.733,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,2014,cotton,2.0696,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,2015,cotton,1.2405,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,2016,cotton,1.6196,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,2017,cotton,2.2108,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,2018,cotton,1.7182,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,2019,cotton,1.5089,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,2020,cotton,1.2701,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,2021,cotton,1.7199,False,cotton_1990_2022.pdf
+Dera Ghazi Khan,2022,cotton,0.5239,False,cotton_2022_2025.pdf
+Dera Ghazi Khan,2023,cotton,1.4036,False,cotton_2022_2025.pdf
+Dera Ghazi Khan,2024,cotton,1.4233,False,cotton_2022_2025.pdf
+Faisalabad,1990,cotton,1.413,False,cotton_1990_2022.pdf
+Faisalabad,1991,cotton,1.9756,False,cotton_1990_2022.pdf
+Faisalabad,1992,cotton,1.3069,False,cotton_1990_2022.pdf
+Faisalabad,1993,cotton,0.3034,False,cotton_1990_2022.pdf
+Faisalabad,1994,cotton,0.9426,False,cotton_1990_2022.pdf
+Faisalabad,1995,cotton,1.1842,False,cotton_1990_2022.pdf
+Faisalabad,1996,cotton,0.8614,False,cotton_1990_2022.pdf
+Faisalabad,1997,cotton,0.9952,False,cotton_1990_2022.pdf
+Faisalabad,1998,cotton,1.0606,False,cotton_1990_2022.pdf
+Faisalabad,1999,cotton,1.5089,False,cotton_1990_2022.pdf
+Faisalabad,2000,cotton,1.1676,False,cotton_1990_2022.pdf
+Faisalabad,2001,cotton,0.866,False,cotton_1990_2022.pdf
+Faisalabad,2002,cotton,1.0514,False,cotton_1990_2022.pdf
+Faisalabad,2003,cotton,1.0376,False,cotton_1990_2022.pdf
+Faisalabad,2004,cotton,1.401,False,cotton_1990_2022.pdf
+Faisalabad,2005,cotton,1.4305,False,cotton_1990_2022.pdf
+Faisalabad,2006,cotton,1.3687,False,cotton_1990_2022.pdf
+Faisalabad,2007,cotton,1.3585,False,cotton_1990_2022.pdf
+Faisalabad,2008,cotton,1.7699,False,cotton_1990_2022.pdf
+Faisalabad,2009,cotton,1.3899,False,cotton_1990_2022.pdf
+Faisalabad,2010,cotton,1.2239,False,cotton_1990_2022.pdf
+Faisalabad,2011,cotton,1.3419,False,cotton_1990_2022.pdf
+Faisalabad,2012,cotton,1.2534,False,cotton_1990_2022.pdf
+Faisalabad,2013,cotton,1.1796,False,cotton_1990_2022.pdf
+Faisalabad,2014,cotton,1.5854,False,cotton_1990_2022.pdf
+Faisalabad,2015,cotton,1.0311,False,cotton_1990_2022.pdf
+Faisalabad,2016,cotton,1.3014,False,cotton_1990_2022.pdf
+Faisalabad,2017,cotton,1.5034,False,cotton_1990_2022.pdf
+Faisalabad,2018,cotton,1.3244,False,cotton_1990_2022.pdf
+Faisalabad,2019,cotton,1.5107,False,cotton_1990_2022.pdf
+Faisalabad,2020,cotton,1.7139,False,cotton_1990_2022.pdf
+Faisalabad,2021,cotton,2.1686,False,cotton_1990_2022.pdf
+Faisalabad,2022,cotton,2.0361,False,cotton_2022_2025.pdf
+Faisalabad,2023,cotton,2.135,False,cotton_2022_2025.pdf
+Faisalabad,2024,cotton,1.9867,False,cotton_2022_2025.pdf
+Gujranwala,1990,cotton,0.6622,False,cotton_1990_2022.pdf
+Gujranwala,1991,cotton,0.7378,False,cotton_1990_2022.pdf
+Gujranwala,1992,cotton,0.7,False,cotton_1990_2022.pdf
+Gujranwala,1993,cotton,0.415,False,cotton_1990_2022.pdf
+Gujranwala,1994,cotton,0.416,False,cotton_1990_2022.pdf
+Gujranwala,1995,cotton,0.403,False,cotton_1990_2022.pdf
+Gujranwala,1996,cotton,0.427,False,cotton_1990_2022.pdf
+Gujranwala,1997,cotton,0.4971,False,cotton_1990_2022.pdf
+Jhang,1990,cotton,1.6518,False,cotton_1990_2022.pdf
+Jhang,1991,cotton,2.3519,False,cotton_1990_2022.pdf
+Jhang,1992,cotton,1.3355,False,cotton_1990_2022.pdf
+Jhang,1993,cotton,0.5432,False,cotton_1990_2022.pdf
+Jhang,1994,cotton,1.0357,False,cotton_1990_2022.pdf
+Jhang,1995,cotton,1.3217,False,cotton_1990_2022.pdf
+Jhang,1996,cotton,0.9343,False,cotton_1990_2022.pdf
+Jhang,1997,cotton,0.8476,False,cotton_1990_2022.pdf
+Jhang,1998,cotton,1.0145,False,cotton_1990_2022.pdf
+Jhang,1999,cotton,1.2064,False,cotton_1990_2022.pdf
+Jhang,2000,cotton,1.1916,False,cotton_1990_2022.pdf
+Jhang,2001,cotton,0.8753,False,cotton_1990_2022.pdf
+Jhang,2002,cotton,1.2719,False,cotton_1990_2022.pdf
+Jhang,2003,cotton,1.0846,False,cotton_1990_2022.pdf
+Jhang,2004,cotton,1.2931,False,cotton_1990_2022.pdf
+Jhang,2005,cotton,1.1898,False,cotton_1990_2022.pdf
+Jhang,2006,cotton,1.3908,False,cotton_1990_2022.pdf
+Jhang,2007,cotton,1.4462,False,cotton_1990_2022.pdf
+Jhang,2008,cotton,1.7874,False,cotton_1990_2022.pdf
+Jhang,2009,cotton,1.0394,False,cotton_1990_2022.pdf
+Jhang,2010,cotton,1.211,False,cotton_1990_2022.pdf
+Jhang,2011,cotton,1.3853,False,cotton_1990_2022.pdf
+Jhang,2012,cotton,1.2156,False,cotton_1990_2022.pdf
+Jhang,2013,cotton,1.2211,False,cotton_1990_2022.pdf
+Jhang,2014,cotton,1.3253,False,cotton_1990_2022.pdf
+Jhang,2015,cotton,0.9998,False,cotton_1990_2022.pdf
+Jhang,2016,cotton,1.2091,False,cotton_1990_2022.pdf
+Jhang,2017,cotton,1.1307,False,cotton_1990_2022.pdf
+Jhang,2018,cotton,1.1077,False,cotton_1990_2022.pdf
+Jhang,2019,cotton,1.3429,False,cotton_1990_2022.pdf
+Jhang,2020,cotton,1.4154,False,cotton_1990_2022.pdf
+Jhang,2021,cotton,1.5696,False,cotton_1990_2022.pdf
+Jhang,2022,cotton,1.1861,False,cotton_2022_2025.pdf
+Jhang,2023,cotton,1.8879,False,cotton_2022_2025.pdf
+Jhang,2024,cotton,1.5815,False,cotton_2022_2025.pdf
+Lahore,1991,cotton,0.5073,False,cotton_1990_2022.pdf
+Lahore,1992,cotton,0.3689,False,cotton_1990_2022.pdf
+Lahore,1995,cotton,0.6816,False,cotton_1990_2022.pdf
+Lahore,1996,cotton,0.4824,False,cotton_1990_2022.pdf
+Multan,1990,cotton,2.4902,False,cotton_1990_2022.pdf
+Multan,1991,cotton,2.7761,False,cotton_1990_2022.pdf
+Multan,1992,cotton,1.6472,False,cotton_1990_2022.pdf
+Multan,1993,cotton,1.6288,False,cotton_1990_2022.pdf
+Multan,1994,cotton,1.6943,False,cotton_1990_2022.pdf
+Multan,1995,cotton,1.982,False,cotton_1990_2022.pdf
+Multan,1996,cotton,0.9915,False,cotton_1990_2022.pdf
+Multan,1997,cotton,1.1612,False,cotton_1990_2022.pdf
+Multan,1998,cotton,1.2682,False,cotton_1990_2022.pdf
+Multan,1999,cotton,2.1158,False,cotton_1990_2022.pdf
+Multan,2000,cotton,1.8381,False,cotton_1990_2022.pdf
+Multan,2001,cotton,1.6878,False,cotton_1990_2022.pdf
+Multan,2002,cotton,1.8363,False,cotton_1990_2022.pdf
+Multan,2003,cotton,1.6814,False,cotton_1990_2022.pdf
+Multan,2004,cotton,2.2596,False,cotton_1990_2022.pdf
+Multan,2005,cotton,2.2098,False,cotton_1990_2022.pdf
+Multan,2006,cotton,2.0945,False,cotton_1990_2022.pdf
+Multan,2007,cotton,1.9304,False,cotton_1990_2022.pdf
+Multan,2008,cotton,1.9267,False,cotton_1990_2022.pdf
+Multan,2009,cotton,1.7146,False,cotton_1990_2022.pdf
+Multan,2010,cotton,1.7505,False,cotton_1990_2022.pdf
+Multan,2011,cotton,2.3251,False,cotton_1990_2022.pdf
+Multan,2012,cotton,2.1978,False,cotton_1990_2022.pdf
+Multan,2013,cotton,2.0936,False,cotton_1990_2022.pdf
+Multan,2014,cotton,2.1859,False,cotton_1990_2022.pdf
+Multan,2015,cotton,1.0376,False,cotton_1990_2022.pdf
+Multan,2016,cotton,1.6832,False,cotton_1990_2022.pdf
+Multan,2017,cotton,1.8981,False,cotton_1990_2022.pdf
+Multan,2018,cotton,1.8188,False,cotton_1990_2022.pdf
+Multan,2019,cotton,1.6924,False,cotton_1990_2022.pdf
+Multan,2020,cotton,1.3522,False,cotton_1990_2022.pdf
+Multan,2021,cotton,2.0945,False,cotton_1990_2022.pdf
+Multan,2022,cotton,0.9291,False,cotton_2022_2025.pdf
+Multan,2023,cotton,1.6803,False,cotton_2022_2025.pdf
+Multan,2024,cotton,1.6507,False,cotton_2022_2025.pdf
+Okara,1990,cotton,1.8649,False,cotton_1990_2022.pdf
+Okara,1991,cotton,2.5539,False,cotton_1990_2022.pdf
+Okara,1992,cotton,1.8142,False,cotton_1990_2022.pdf
+Okara,1993,cotton,1.1021,False,cotton_1990_2022.pdf
+Okara,1994,cotton,1.2147,False,cotton_1990_2022.pdf
+Okara,1995,cotton,1.6325,False,cotton_1990_2022.pdf
+Okara,1996,cotton,1.1815,False,cotton_1990_2022.pdf
+Okara,1997,cotton,1.2387,False,cotton_1990_2022.pdf
+Okara,1998,cotton,1.199,False,cotton_1990_2022.pdf
+Okara,1999,cotton,1.3484,False,cotton_1990_2022.pdf
+Okara,2000,cotton,1.1381,False,cotton_1990_2022.pdf
+Okara,2001,cotton,0.7895,False,cotton_1990_2022.pdf
+Okara,2002,cotton,1.0044,False,cotton_1990_2022.pdf
+Okara,2003,cotton,0.9214,False,cotton_1990_2022.pdf
+Okara,2004,cotton,1.0948,False,cotton_1990_2022.pdf
+Okara,2005,cotton,1.0588,False,cotton_1990_2022.pdf
+Okara,2006,cotton,1.3669,False,cotton_1990_2022.pdf
+Okara,2007,cotton,1.4379,False,cotton_1990_2022.pdf
+Okara,2008,cotton,1.6306,False,cotton_1990_2022.pdf
+Okara,2009,cotton,1.3604,False,cotton_1990_2022.pdf
+Okara,2010,cotton,1.7238,False,cotton_1990_2022.pdf
+Okara,2011,cotton,2.0549,False,cotton_1990_2022.pdf
+Okara,2012,cotton,2.3832,False,cotton_1990_2022.pdf
+Okara,2013,cotton,2.1075,False,cotton_1990_2022.pdf
+Okara,2014,cotton,2.2006,False,cotton_1990_2022.pdf
+Okara,2015,cotton,1.4259,False,cotton_1990_2022.pdf
+Okara,2016,cotton,1.8538,False,cotton_1990_2022.pdf
+Okara,2017,cotton,1.5532,False,cotton_1990_2022.pdf
+Okara,2018,cotton,1.6297,False,cotton_1990_2022.pdf
+Okara,2019,cotton,1.6362,False,cotton_1990_2022.pdf
+Okara,2020,cotton,2.047,False,cotton_1990_2022.pdf
+Okara,2021,cotton,2.6361,False,cotton_1990_2022.pdf
+Okara,2022,cotton,2.0757,False,cotton_2022_2025.pdf
+Okara,2023,cotton,2.3327,False,cotton_2022_2025.pdf
+Okara,2024,cotton,2.1844,False,cotton_2022_2025.pdf
+Rahim Yar Khan,1990,cotton,1.9876,False,cotton_1990_2022.pdf
+Rahim Yar Khan,1991,cotton,2.5751,False,cotton_1990_2022.pdf
+Rahim Yar Khan,1992,cotton,2.1895,False,cotton_1990_2022.pdf
+Rahim Yar Khan,1993,cotton,1.7293,False,cotton_1990_2022.pdf
+Rahim Yar Khan,1994,cotton,1.6389,False,cotton_1990_2022.pdf
+Rahim Yar Khan,1995,cotton,1.911,False,cotton_1990_2022.pdf
+Rahim Yar Khan,1996,cotton,1.9654,False,cotton_1990_2022.pdf
+Rahim Yar Khan,1997,cotton,1.5716,False,cotton_1990_2022.pdf
+Rahim Yar Khan,1998,cotton,1.6601,False,cotton_1990_2022.pdf
+Rahim Yar Khan,1999,cotton,1.7948,False,cotton_1990_2022.pdf
+Rahim Yar Khan,2000,cotton,1.9912,False,cotton_1990_2022.pdf
+Rahim Yar Khan,2001,cotton,1.6159,False,cotton_1990_2022.pdf
+Rahim Yar Khan,2002,cotton,1.7893,False,cotton_1990_2022.pdf
+Rahim Yar Khan,2003,cotton,1.3558,False,cotton_1990_2022.pdf
+Rahim Yar Khan,2004,cotton,2.6719,False,cotton_1990_2022.pdf
+Rahim Yar Khan,2005,cotton,2.1693,False,cotton_1990_2022.pdf
+Rahim Yar Khan,2006,cotton,2.1619,False,cotton_1990_2022.pdf
+Rahim Yar Khan,2007,cotton,1.9442,False,cotton_1990_2022.pdf
+Rahim Yar Khan,2008,cotton,2.2366,False,cotton_1990_2022.pdf
+Rahim Yar Khan,2009,cotton,1.9848,False,cotton_1990_2022.pdf
+Rahim Yar Khan,2010,cotton,1.7035,False,cotton_1990_2022.pdf
+Rahim Yar Khan,2011,cotton,2.2135,False,cotton_1990_2022.pdf
+Rahim Yar Khan,2012,cotton,1.9783,False,cotton_1990_2022.pdf
+Rahim Yar Khan,2013,cotton,2.1213,False,cotton_1990_2022.pdf
+Rahim Yar Khan,2014,cotton,2.2633,False,cotton_1990_2022.pdf
+Rahim Yar Khan,2015,cotton,1.7265,False,cotton_1990_2022.pdf
+Rahim Yar Khan,2016,cotton,2.137,False,cotton_1990_2022.pdf
+Rahim Yar Khan,2017,cotton,1.8649,False,cotton_1990_2022.pdf
+Rahim Yar Khan,2018,cotton,1.9516,False,cotton_1990_2022.pdf
+Rahim Yar Khan,2019,cotton,1.8492,False,cotton_1990_2022.pdf
+Rahim Yar Khan,2020,cotton,1.5449,False,cotton_1990_2022.pdf
+Rahim Yar Khan,2021,cotton,1.962,False,cotton_1990_2022.pdf
+Rahim Yar Khan,2022,cotton,0.9192,False,cotton_2022_2025.pdf
+Rahim Yar Khan,2023,cotton,1.5815,False,cotton_2022_2025.pdf
+Rahim Yar Khan,2024,cotton,1.1268,False,cotton_2022_2025.pdf
+Sahiwal,1990,cotton,1.8391,False,cotton_1990_2022.pdf
+Sahiwal,1991,cotton,2.6009,False,cotton_1990_2022.pdf
+Sahiwal,1992,cotton,1.5006,False,cotton_1990_2022.pdf
+Sahiwal,1993,cotton,0.5755,False,cotton_1990_2022.pdf
+Sahiwal,1994,cotton,1.555,False,cotton_1990_2022.pdf
+Sahiwal,1995,cotton,1.6712,False,cotton_1990_2022.pdf
+Sahiwal,1996,cotton,1.2516,False,cotton_1990_2022.pdf
+Sahiwal,1997,cotton,1.0302,False,cotton_1990_2022.pdf
+Sahiwal,1998,cotton,1.0145,False,cotton_1990_2022.pdf
+Sahiwal,1999,cotton,1.8391,False,cotton_1990_2022.pdf
+Sahiwal,2000,cotton,1.4001,False,cotton_1990_2022.pdf
+Sahiwal,2001,cotton,0.9527,False,cotton_1990_2022.pdf
+Sahiwal,2002,cotton,1.1584,False,cotton_1990_2022.pdf
+Sahiwal,2003,cotton,1.0145,False,cotton_1990_2022.pdf
+Sahiwal,2004,cotton,1.353,False,cotton_1990_2022.pdf
+Sahiwal,2005,cotton,1.3936,False,cotton_1990_2022.pdf
+Sahiwal,2006,cotton,1.4499,False,cotton_1990_2022.pdf
+Sahiwal,2007,cotton,1.3484,False,cotton_1990_2022.pdf
+Sahiwal,2008,cotton,2.0881,False,cotton_1990_2022.pdf
+Sahiwal,2009,cotton,1.3134,False,cotton_1990_2022.pdf
+Sahiwal,2010,cotton,1.7072,False,cotton_1990_2022.pdf
+Sahiwal,2011,cotton,2.2126,False,cotton_1990_2022.pdf
+Sahiwal,2012,cotton,2.2495,False,cotton_1990_2022.pdf
+Sahiwal,2013,cotton,1.9202,False,cotton_1990_2022.pdf
+Sahiwal,2014,cotton,2.0872,False,cotton_1990_2022.pdf
+Sahiwal,2015,cotton,1.0348,False,cotton_1990_2022.pdf
+Sahiwal,2016,cotton,1.5264,False,cotton_1990_2022.pdf
+Sahiwal,2017,cotton,1.484,False,cotton_1990_2022.pdf
+Sahiwal,2018,cotton,1.5781,False,cotton_1990_2022.pdf
+Sahiwal,2019,cotton,1.7459,False,cotton_1990_2022.pdf
+Sahiwal,2020,cotton,2.2674,False,cotton_1990_2022.pdf
+Sahiwal,2021,cotton,1.9917,False,cotton_1990_2022.pdf
+Sahiwal,2022,cotton,1.4629,False,cotton_2022_2025.pdf
+Sahiwal,2023,cotton,2.392,False,cotton_2022_2025.pdf
+Sahiwal,2024,cotton,2.2338,False,cotton_2022_2025.pdf
+Sargodha,1990,cotton,0.8633,False,cotton_1990_2022.pdf
+Sargodha,1991,cotton,1.3253,False,cotton_1990_2022.pdf
+Sargodha,1992,cotton,0.879,False,cotton_1990_2022.pdf
+Sargodha,1993,cotton,0.6631,False,cotton_1990_2022.pdf
+Sargodha,1994,cotton,1.1981,False,cotton_1990_2022.pdf
+Sargodha,1995,cotton,1.1298,False,cotton_1990_2022.pdf
+Sargodha,1996,cotton,1.1178,False,cotton_1990_2022.pdf
+Sargodha,1997,cotton,1.0016,False,cotton_1990_2022.pdf
+Sargodha,1998,cotton,1.0145,False,cotton_1990_2022.pdf
+Sargodha,1999,cotton,1.0274,False,cotton_1990_2022.pdf
+Sargodha,2000,cotton,0.641,False,cotton_1990_2022.pdf
+Sargodha,2001,cotton,0.5442,False,cotton_1990_2022.pdf
+Sargodha,2002,cotton,0.5312,False,cotton_1990_2022.pdf
+Sargodha,2003,cotton,0.5165,False,cotton_1990_2022.pdf
+Sargodha,2004,cotton,0.7757,False,cotton_1990_2022.pdf
+Sargodha,2005,cotton,0.7286,False,cotton_1990_2022.pdf
+Sargodha,2006,cotton,0.8006,False,cotton_1990_2022.pdf
+Sargodha,2007,cotton,0.7259,False,cotton_1990_2022.pdf
+Sargodha,2008,cotton,1.0413,False,cotton_1990_2022.pdf
+Sargodha,2009,cotton,1.1722,False,cotton_1990_2022.pdf
+Sargodha,2010,cotton,1.0118,False,cotton_1990_2022.pdf
+Sargodha,2011,cotton,1.2128,False,cotton_1990_2022.pdf
+Sargodha,2012,cotton,1.151,False,cotton_1990_2022.pdf
+Sargodha,2013,cotton,0.5774,False,cotton_1990_2022.pdf
+Sargodha,2014,cotton,0.8605,False,cotton_1990_2022.pdf
+Sargodha,2015,cotton,0.6262,False,cotton_1990_2022.pdf
+Sargodha,2016,cotton,0.7231,False,cotton_1990_2022.pdf
+Sargodha,2017,cotton,0.8688,False,cotton_1990_2022.pdf
+Sargodha,2018,cotton,0.8236,False,cotton_1990_2022.pdf
+Sargodha,2019,cotton,0.9315,False,cotton_1990_2022.pdf
+Sargodha,2020,cotton,0.771,False,cotton_1990_2022.pdf
+Sargodha,2021,cotton,0.7917,False,cotton_1990_2022.pdf
+Sargodha,2022,cotton,0.8006,False,cotton_2022_2025.pdf
+Sargodha,2023,cotton,0.8105,False,cotton_2022_2025.pdf
+Sargodha,2024,cotton,1.107,False,cotton_2022_2025.pdf
+Sialkot,1990,cotton,0.3818,False,cotton_1990_2022.pdf
+Sialkot,1991,cotton,0.511,False,cotton_1990_2022.pdf
+Bahawalnagar,1990,maize,1.3927,False,maize_1990_2022.pdf
+Bahawalnagar,1991,maize,1.3189,False,maize_1990_2022.pdf
+Bahawalnagar,1992,maize,1.4111,False,maize_1990_2022.pdf
+Bahawalnagar,1993,maize,1.4296,False,maize_1990_2022.pdf
+Bahawalnagar,1994,maize,1.4296,False,maize_1990_2022.pdf
+Bahawalnagar,1995,maize,1.78,False,maize_1990_2022.pdf
+Bahawalnagar,1996,maize,1.8354,False,maize_1990_2022.pdf
+Bahawalnagar,1997,maize,1.9184,False,maize_1990_2022.pdf
+Bahawalnagar,1998,maize,1.5402,False,maize_1990_2022.pdf
+Bahawalnagar,1999,maize,1.4665,False,maize_1990_2022.pdf
+Bahawalnagar,2000,maize,1.531,False,maize_1990_2022.pdf
+Bahawalnagar,2001,maize,1.4941,False,maize_1990_2022.pdf
+Bahawalnagar,2002,maize,1.5679,False,maize_1990_2022.pdf
+Bahawalnagar,2003,maize,1.614,False,maize_1990_2022.pdf
+Bahawalnagar,2004,maize,3.0528,False,maize_1990_2022.pdf
+Bahawalnagar,2005,maize,5.2202,False,maize_1990_2022.pdf
+Bahawalnagar,2006,maize,4.9159,False,maize_1990_2022.pdf
+Bahawalnagar,2007,maize,5.3217,False,maize_1990_2022.pdf
+Bahawalnagar,2008,maize,5.211,False,maize_1990_2022.pdf
+Bahawalnagar,2009,maize,5.2202,False,maize_1990_2022.pdf
+Bahawalnagar,2010,maize,5.6814,False,maize_1990_2022.pdf
+Bahawalnagar,2011,maize,6.1056,False,maize_1990_2022.pdf
+Bahawalnagar,2012,maize,5.9119,False,maize_1990_2022.pdf
+Bahawalnagar,2013,maize,6.0042,False,maize_1990_2022.pdf
+Bahawalnagar,2014,maize,7.6551,False,maize_1990_2022.pdf
+Bahawalnagar,2015,maize,7.9871,False,maize_1990_2022.pdf
+Bahawalnagar,2016,maize,6.9818,False,maize_1990_2022.pdf
+Bahawalnagar,2017,maize,8.3284,False,maize_1990_2022.pdf
+Bahawalnagar,2018,maize,7.36,False,maize_1990_2022.pdf
+Bahawalnagar,2019,maize,6.9634,False,maize_1990_2022.pdf
+Bahawalnagar,2020,maize,7.3637,False,maize_1990_2022.pdf
+Bahawalnagar,2021,maize,7.6108,False,maize_1990_2022.pdf
+Bahawalnagar,2022,maize,9.39,False,maize_2022_2025.pdf
+Bahawalnagar,2023,maize,8.4016,False,maize_2022_2025.pdf
+Bahawalnagar,2024,maize,8.2039,False,maize_2022_2025.pdf
+Bahawalpur,1990,maize,1.3742,False,maize_1990_2022.pdf
+Bahawalpur,1991,maize,1.3189,False,maize_1990_2022.pdf
+Bahawalpur,1992,maize,1.2912,False,maize_1990_2022.pdf
+Bahawalpur,1993,maize,1.3281,False,maize_1990_2022.pdf
+Bahawalpur,1994,maize,1.2912,False,maize_1990_2022.pdf
+Bahawalpur,1995,maize,1.614,False,maize_1990_2022.pdf
+Bahawalpur,1996,maize,1.6786,False,maize_1990_2022.pdf
+Bahawalpur,1997,maize,1.697,False,maize_1990_2022.pdf
+Bahawalpur,1998,maize,1.7339,False,maize_1990_2022.pdf
+Bahawalpur,1999,maize,1.3742,False,maize_1990_2022.pdf
+Bahawalpur,2000,maize,1.365,False,maize_1990_2022.pdf
+Bahawalpur,2001,maize,1.4849,False,maize_1990_2022.pdf
+Bahawalpur,2002,maize,1.4849,False,maize_1990_2022.pdf
+Bahawalpur,2003,maize,1.4941,False,maize_1990_2022.pdf
+Bahawalpur,2004,maize,1.531,False,maize_1990_2022.pdf
+Bahawalpur,2005,maize,1.6694,False,maize_1990_2022.pdf
+Bahawalpur,2006,maize,1.6232,False,maize_1990_2022.pdf
+Bahawalpur,2007,maize,1.6048,False,maize_1990_2022.pdf
+Bahawalpur,2008,maize,1.6048,False,maize_1990_2022.pdf
+Bahawalpur,2009,maize,1.6048,False,maize_1990_2022.pdf
+Bahawalpur,2010,maize,1.6048,False,maize_1990_2022.pdf
+Bahawalpur,2011,maize,2.4718,False,maize_1990_2022.pdf
+Bahawalpur,2012,maize,4.9435,False,maize_1990_2022.pdf
+Bahawalpur,2013,maize,4.9896,False,maize_1990_2022.pdf
+Bahawalpur,2014,maize,8.0517,False,maize_1990_2022.pdf
+Bahawalpur,2015,maize,7.1109,False,maize_1990_2022.pdf
+Bahawalpur,2016,maize,6.991,False,maize_1990_2022.pdf
+Bahawalpur,2017,maize,7.2954,False,maize_1990_2022.pdf
+Bahawalpur,2018,maize,6.825,False,maize_1990_2022.pdf
+Bahawalpur,2019,maize,7.858,False,maize_1990_2022.pdf
+Bahawalpur,2020,maize,7.0771,False,maize_1990_2022.pdf
+Bahawalpur,2021,maize,6.2666,False,maize_1990_2022.pdf
+Bahawalpur,2022,maize,7.2155,False,maize_2022_2025.pdf
+Bahawalpur,2023,maize,6.919,False,maize_2022_2025.pdf
+Bahawalpur,2024,maize,6.4247,False,maize_2022_2025.pdf
+Dera Ghazi Khan,1990,maize,1.3004,False,maize_1990_2022.pdf
+Dera Ghazi Khan,1991,maize,1.4111,False,maize_1990_2022.pdf
+Dera Ghazi Khan,1992,maize,1.6878,False,maize_1990_2022.pdf
+Dera Ghazi Khan,1993,maize,1.4111,False,maize_1990_2022.pdf
+Dera Ghazi Khan,1994,maize,1.4019,False,maize_1990_2022.pdf
+Dera Ghazi Khan,1995,maize,1.7893,False,maize_1990_2022.pdf
+Dera Ghazi Khan,1996,maize,1.9553,False,maize_1990_2022.pdf
+Dera Ghazi Khan,1997,maize,1.9737,False,maize_1990_2022.pdf
+Dera Ghazi Khan,1998,maize,1.5402,False,maize_1990_2022.pdf
+Dera Ghazi Khan,1999,maize,1.4665,False,maize_1990_2022.pdf
+Dera Ghazi Khan,2000,maize,1.4849,False,maize_1990_2022.pdf
+Dera Ghazi Khan,2001,maize,1.4388,False,maize_1990_2022.pdf
+Dera Ghazi Khan,2002,maize,1.4111,False,maize_1990_2022.pdf
+Dera Ghazi Khan,2003,maize,1.4665,False,maize_1990_2022.pdf
+Dera Ghazi Khan,2004,maize,1.5126,False,maize_1990_2022.pdf
+Dera Ghazi Khan,2005,maize,1.7155,False,maize_1990_2022.pdf
+Dera Ghazi Khan,2006,maize,1.7063,False,maize_1990_2022.pdf
+Dera Ghazi Khan,2007,maize,1.7985,False,maize_1990_2022.pdf
+Dera Ghazi Khan,2008,maize,1.8538,False,maize_1990_2022.pdf
+Dera Ghazi Khan,2009,maize,1.8169,False,maize_1990_2022.pdf
+Dera Ghazi Khan,2010,maize,1.7616,False,maize_1990_2022.pdf
+Dera Ghazi Khan,2011,maize,1.7616,False,maize_1990_2022.pdf
+Dera Ghazi Khan,2012,maize,1.4665,False,maize_1990_2022.pdf
+Dera Ghazi Khan,2013,maize,1.7155,False,maize_1990_2022.pdf
+Dera Ghazi Khan,2014,maize,1.6786,False,maize_1990_2022.pdf
+Dera Ghazi Khan,2015,maize,1.6601,False,maize_1990_2022.pdf
+Dera Ghazi Khan,2016,maize,1.5771,False,maize_1990_2022.pdf
+Dera Ghazi Khan,2017,maize,1.5864,False,maize_1990_2022.pdf
+Dera Ghazi Khan,2018,maize,1.7155,False,maize_1990_2022.pdf
+Dera Ghazi Khan,2019,maize,4.6023,False,maize_1990_2022.pdf
+Dera Ghazi Khan,2020,maize,4.9421,False,maize_1990_2022.pdf
+Dera Ghazi Khan,2021,maize,4.9421,False,maize_1990_2022.pdf
+Dera Ghazi Khan,2022,maize,9.6865,False,maize_2022_2025.pdf
+Dera Ghazi Khan,2023,maize,5.2386,False,maize_2022_2025.pdf
+Dera Ghazi Khan,2024,maize,4.9421,False,maize_2022_2025.pdf
+Faisalabad,1990,maize,1.5218,False,maize_1990_2022.pdf
+Faisalabad,1991,maize,1.5218,False,maize_1990_2022.pdf
+Faisalabad,1992,maize,1.4757,False,maize_1990_2022.pdf
+Faisalabad,1993,maize,1.5218,False,maize_1990_2022.pdf
+Faisalabad,1994,maize,1.5218,False,maize_1990_2022.pdf
+Faisalabad,1995,maize,1.9276,False,maize_1990_2022.pdf
+Faisalabad,1996,maize,2.0198,False,maize_1990_2022.pdf
+Faisalabad,1997,maize,1.8169,False,maize_1990_2022.pdf
+Faisalabad,1998,maize,1.614,False,maize_1990_2022.pdf
+Faisalabad,1999,maize,1.9461,False,maize_1990_2022.pdf
+Faisalabad,2000,maize,1.9368,False,maize_1990_2022.pdf
+Faisalabad,2001,maize,2.0106,False,maize_1990_2022.pdf
+Faisalabad,2002,maize,2.232,False,maize_1990_2022.pdf
+Faisalabad,2003,maize,2.3058,False,maize_1990_2022.pdf
+Faisalabad,2004,maize,2.9329,False,maize_1990_2022.pdf
+Faisalabad,2005,maize,4.1135,False,maize_1990_2022.pdf
+Faisalabad,2006,maize,4.0212,False,maize_1990_2022.pdf
+Faisalabad,2007,maize,5.3493,False,maize_1990_2022.pdf
+Faisalabad,2008,maize,4.6576,False,maize_1990_2022.pdf
+Faisalabad,2009,maize,4.6761,False,maize_1990_2022.pdf
+Faisalabad,2010,maize,4.9712,False,maize_1990_2022.pdf
+Faisalabad,2011,maize,5.2387,False,maize_1990_2022.pdf
+Faisalabad,2012,maize,5.6076,False,maize_1990_2022.pdf
+Faisalabad,2013,maize,5.5707,False,maize_1990_2022.pdf
+Faisalabad,2014,maize,6.0318,False,maize_1990_2022.pdf
+Faisalabad,2015,maize,5.9027,False,maize_1990_2022.pdf
+Faisalabad,2016,maize,6.1702,False,maize_1990_2022.pdf
+Faisalabad,2017,maize,6.1056,False,maize_1990_2022.pdf
+Faisalabad,2018,maize,6.5576,False,maize_1990_2022.pdf
+Faisalabad,2019,maize,6.4284,False,maize_1990_2022.pdf
+Faisalabad,2020,maize,7.9766,False,maize_1990_2022.pdf
+Faisalabad,2021,maize,7.3539,False,maize_1990_2022.pdf
+Faisalabad,2022,maize,8.3027,False,maize_2022_2025.pdf
+Faisalabad,2023,maize,7.0178,False,maize_2022_2025.pdf
+Faisalabad,2024,maize,7.0178,False,maize_2022_2025.pdf
+Gujranwala,1990,maize,1.2082,False,maize_1990_2022.pdf
+Gujranwala,1991,maize,1.2267,False,maize_1990_2022.pdf
+Gujranwala,1992,maize,1.1898,False,maize_1990_2022.pdf
+Gujranwala,1993,maize,1.1898,False,maize_1990_2022.pdf
+Gujranwala,1994,maize,1.199,False,maize_1990_2022.pdf
+Gujranwala,1995,maize,1.4665,False,maize_1990_2022.pdf
+Gujranwala,1996,maize,1.531,False,maize_1990_2022.pdf
+Gujranwala,1997,maize,1.6325,False,maize_1990_2022.pdf
+Gujranwala,1998,maize,1.365,False,maize_1990_2022.pdf
+Gujranwala,1999,maize,1.3373,False,maize_1990_2022.pdf
+Gujranwala,2000,maize,1.2359,False,maize_1990_2022.pdf
+Gujranwala,2001,maize,1.2912,False,maize_1990_2022.pdf
+Gujranwala,2002,maize,1.4019,False,maize_1990_2022.pdf
+Gujranwala,2003,maize,1.3373,False,maize_1990_2022.pdf
+Gujranwala,2004,maize,1.3281,False,maize_1990_2022.pdf
+Gujranwala,2005,maize,1.5126,False,maize_1990_2022.pdf
+Gujranwala,2006,maize,1.4849,False,maize_1990_2022.pdf
+Gujranwala,2007,maize,3.1174,False,maize_1990_2022.pdf
+Gujranwala,2008,maize,3.8368,False,maize_1990_2022.pdf
+Gujranwala,2009,maize,4.0397,False,maize_1990_2022.pdf
+Gujranwala,2010,maize,4.3256,False,maize_1990_2022.pdf
+Gujranwala,2011,maize,4.3533,False,maize_1990_2022.pdf
+Gujranwala,2012,maize,3.929,False,maize_1990_2022.pdf
+Gujranwala,2013,maize,3.5693,False,maize_1990_2022.pdf
+Gujranwala,2014,maize,3.2004,False,maize_1990_2022.pdf
+Gujranwala,2015,maize,3.7445,False,maize_1990_2022.pdf
+Gujranwala,2016,maize,3.6708,False,maize_1990_2022.pdf
+Gujranwala,2017,maize,3.0436,False,maize_1990_2022.pdf
+Gujranwala,2018,maize,3.1358,False,maize_1990_2022.pdf
+Gujranwala,2019,maize,7.8765,False,maize_1990_2022.pdf
+Gujranwala,2020,maize,9.8842,False,maize_1990_2022.pdf
+Gujranwala,2021,maize,9.6173,False,maize_1990_2022.pdf
+Gujranwala,2022,maize,9.1923,False,maize_2022_2025.pdf
+Jhang,1990,maize,1.4111,False,maize_1990_2022.pdf
+Jhang,1991,maize,1.4757,False,maize_1990_2022.pdf
+Jhang,1992,maize,1.3835,False,maize_1990_2022.pdf
+Jhang,1993,maize,1.4757,False,maize_1990_2022.pdf
+Jhang,1994,maize,1.4296,False,maize_1990_2022.pdf
+Jhang,1995,maize,1.8354,False,maize_1990_2022.pdf
+Jhang,1996,maize,2.0014,False,maize_1990_2022.pdf
+Jhang,1997,maize,2.1305,False,maize_1990_2022.pdf
+Jhang,1998,maize,2.0014,False,maize_1990_2022.pdf
+Jhang,1999,maize,2.232,False,maize_1990_2022.pdf
+Jhang,2000,maize,2.0291,False,maize_1990_2022.pdf
+Jhang,2001,maize,2.0198,False,maize_1990_2022.pdf
+Jhang,2002,maize,2.4441,False,maize_1990_2022.pdf
+Jhang,2003,maize,2.5363,False,maize_1990_2022.pdf
+Jhang,2004,maize,4.7775,False,maize_1990_2022.pdf
+Jhang,2005,maize,4.9804,False,maize_1990_2022.pdf
+Jhang,2006,maize,5.8013,False,maize_1990_2022.pdf
+Jhang,2007,maize,6.1241,False,maize_1990_2022.pdf
+Jhang,2008,maize,5.9119,False,maize_1990_2022.pdf
+Jhang,2009,maize,6.0872,False,maize_1990_2022.pdf
+Jhang,2010,maize,6.4469,False,maize_1990_2022.pdf
+Jhang,2011,maize,6.1979,False,maize_1990_2022.pdf
+Jhang,2012,maize,6.2348,False,maize_1990_2022.pdf
+Jhang,2013,maize,5.9581,False,maize_1990_2022.pdf
+Jhang,2014,maize,4.5193,False,maize_1990_2022.pdf
+Jhang,2015,maize,5.8843,False,maize_1990_2022.pdf
+Jhang,2016,maize,5.4785,False,maize_1990_2022.pdf
+Jhang,2017,maize,5.0265,False,maize_1990_2022.pdf
+Jhang,2018,maize,5.4324,False,maize_1990_2022.pdf
+Jhang,2019,maize,8.9279,False,maize_1990_2022.pdf
+Jhang,2020,maize,10.9814,False,maize_1990_2022.pdf
+Jhang,2022,maize,9.6865,False,maize_2022_2025.pdf
+Jhang,2023,maize,5.4363,False,maize_2022_2025.pdf
+Jhang,2024,maize,6.5236,False,maize_2022_2025.pdf
+Lahore,1990,maize,1.365,False,maize_1990_2022.pdf
+Lahore,1991,maize,1.2636,False,maize_1990_2022.pdf
+Lahore,1992,maize,1.531,False,maize_1990_2022.pdf
+Lahore,1993,maize,1.5587,False,maize_1990_2022.pdf
+Lahore,1994,maize,1.4849,False,maize_1990_2022.pdf
+Lahore,1995,maize,1.8446,False,maize_1990_2022.pdf
+Lahore,1996,maize,1.8538,False,maize_1990_2022.pdf
+Lahore,1997,maize,2.0198,False,maize_1990_2022.pdf
+Lahore,1998,maize,1.5034,False,maize_1990_2022.pdf
+Lahore,1999,maize,1.5771,False,maize_1990_2022.pdf
+Lahore,2000,maize,1.6232,False,maize_1990_2022.pdf
+Lahore,2001,maize,1.5495,False,maize_1990_2022.pdf
+Lahore,2002,maize,1.5034,False,maize_1990_2022.pdf
+Lahore,2003,maize,1.5126,False,maize_1990_2022.pdf
+Lahore,2004,maize,4.6115,False,maize_1990_2022.pdf
+Lahore,2005,maize,4.5377,False,maize_1990_2022.pdf
+Lahore,2006,maize,4.6115,False,maize_1990_2022.pdf
+Lahore,2007,maize,4.1411,False,maize_1990_2022.pdf
+Lahore,2008,maize,3.8275,False,maize_1990_2022.pdf
+Lahore,2009,maize,4.1872,False,maize_1990_2022.pdf
+Lahore,2010,maize,4.178,False,maize_1990_2022.pdf
+Lahore,2011,maize,4.2887,False,maize_1990_2022.pdf
+Lahore,2012,maize,4.344,False,maize_1990_2022.pdf
+Lahore,2013,maize,1.7893,False,maize_1990_2022.pdf
+Lahore,2014,maize,1.7708,False,maize_1990_2022.pdf
+Lahore,2015,maize,1.8077,False,maize_1990_2022.pdf
+Lahore,2016,maize,2.4349,False,maize_1990_2022.pdf
+Lahore,2017,maize,5.8566,False,maize_1990_2022.pdf
+Lahore,2018,maize,5.3032,False,maize_1990_2022.pdf
+Lahore,2019,maize,5.8474,False,maize_1990_2022.pdf
+Lahore,2020,maize,8.8167,False,maize_1990_2022.pdf
+Lahore,2021,maize,4.2206,False,maize_1990_2022.pdf
+Lahore,2022,maize,5.0409,False,maize_2022_2025.pdf
+Lahore,2023,maize,5.7328,False,maize_2022_2025.pdf
+Lahore,2024,maize,5.5352,False,maize_2022_2025.pdf
+Multan,1990,maize,1.4111,False,maize_1990_2022.pdf
+Multan,1991,maize,1.3927,False,maize_1990_2022.pdf
+Multan,1992,maize,1.3742,False,maize_1990_2022.pdf
+Multan,1993,maize,1.4757,False,maize_1990_2022.pdf
+Multan,1994,maize,1.4203,False,maize_1990_2022.pdf
+Multan,1995,maize,1.78,False,maize_1990_2022.pdf
+Multan,1996,maize,1.8262,False,maize_1990_2022.pdf
+Multan,1997,maize,1.9184,False,maize_1990_2022.pdf
+Multan,1998,maize,1.9737,False,maize_1990_2022.pdf
+Multan,1999,maize,1.9737,False,maize_1990_2022.pdf
+Multan,2000,maize,1.8999,False,maize_1990_2022.pdf
+Multan,2001,maize,1.9368,False,maize_1990_2022.pdf
+Multan,2002,maize,2.0198,False,maize_1990_2022.pdf
+Multan,2003,maize,2.0567,False,maize_1990_2022.pdf
+Multan,2004,maize,2.1859,False,maize_1990_2022.pdf
+Multan,2005,maize,2.3795,False,maize_1990_2022.pdf
+Multan,2006,maize,2.315,False,maize_1990_2022.pdf
+Multan,2007,maize,2.5087,False,maize_1990_2022.pdf
+Multan,2008,maize,2.3519,False,maize_1990_2022.pdf
+Multan,2009,maize,2.2689,False,maize_1990_2022.pdf
+Multan,2010,maize,2.3519,False,maize_1990_2022.pdf
+Multan,2011,maize,2.7577,False,maize_1990_2022.pdf
+Multan,2012,maize,4.1135,False,maize_1990_2022.pdf
+Multan,2013,maize,4.0673,False,maize_1990_2022.pdf
+Multan,2014,maize,4.2703,False,maize_1990_2022.pdf
+Multan,2015,maize,4.3902,False,maize_1990_2022.pdf
+Multan,2016,maize,4.3256,False,maize_1990_2022.pdf
+Multan,2017,maize,5.626,False,maize_1990_2022.pdf
+Multan,2018,maize,5.9396,False,maize_1990_2022.pdf
+Multan,2019,maize,5.8105,False,maize_1990_2022.pdf
+Multan,2020,maize,7.2847,False,maize_1990_2022.pdf
+Multan,2021,maize,6.2666,False,maize_1990_2022.pdf
+Multan,2022,maize,7.1166,False,maize_2022_2025.pdf
+Multan,2023,maize,6.6224,False,maize_2022_2025.pdf
+Multan,2024,maize,6.2271,False,maize_2022_2025.pdf
+Okara,1990,maize,1.5679,False,maize_1990_2022.pdf
+Okara,1991,maize,1.6048,False,maize_1990_2022.pdf
+Okara,1992,maize,1.5771,False,maize_1990_2022.pdf
+Okara,1993,maize,1.6232,False,maize_1990_2022.pdf
+Okara,1994,maize,1.6694,False,maize_1990_2022.pdf
+Okara,1995,maize,2.1121,False,maize_1990_2022.pdf
+Okara,1996,maize,2.2689,False,maize_1990_2022.pdf
+Okara,1997,maize,2.1305,False,maize_1990_2022.pdf
+Okara,1998,maize,3.2649,False,maize_1990_2022.pdf
+Okara,1999,maize,3.0159,False,maize_1990_2022.pdf
+Okara,2000,maize,2.9052,False,maize_1990_2022.pdf
+Okara,2001,maize,2.6378,False,maize_1990_2022.pdf
+Okara,2002,maize,2.979,False,maize_1990_2022.pdf
+Okara,2003,maize,3.5232,False,maize_1990_2022.pdf
+Okara,2004,maize,5.4877,False,maize_1990_2022.pdf
+Okara,2005,maize,5.1649,False,maize_1990_2022.pdf
+Okara,2006,maize,4.5193,False,maize_1990_2022.pdf
+Okara,2007,maize,6.3915,False,maize_1990_2022.pdf
+Okara,2008,maize,6.0872,False,maize_1990_2022.pdf
+Okara,2009,maize,6.2071,False,maize_1990_2022.pdf
+Okara,2010,maize,6.7512,False,maize_1990_2022.pdf
+Okara,2011,maize,7.1478,False,maize_1990_2022.pdf
+Okara,2012,maize,6.5207,False,maize_1990_2022.pdf
+Okara,2013,maize,6.7236,False,maize_1990_2022.pdf
+Okara,2014,maize,7.0833,False,maize_1990_2022.pdf
+Okara,2015,maize,7.7289,False,maize_1990_2022.pdf
+Okara,2016,maize,7.3046,False,maize_1990_2022.pdf
+Okara,2017,maize,7.5905,False,maize_1990_2022.pdf
+Okara,2018,maize,7.5813,False,maize_1990_2022.pdf
+Okara,2019,maize,8.5866,False,maize_1990_2022.pdf
+Okara,2020,maize,9.5383,False,maize_1990_2022.pdf
+Okara,2021,maize,7.7591,False,maize_1990_2022.pdf
+Okara,2022,maize,8.0062,False,maize_2022_2025.pdf
+Okara,2023,maize,8.5004,False,maize_2022_2025.pdf
+Okara,2024,maize,8.5993,False,maize_2022_2025.pdf
+Rahim Yar Khan,1990,maize,1.6786,False,maize_1990_2022.pdf
+Rahim Yar Khan,1991,maize,1.5587,False,maize_1990_2022.pdf
+Rahim Yar Khan,1992,maize,1.3004,False,maize_1990_2022.pdf
+Rahim Yar Khan,1993,maize,1.3281,False,maize_1990_2022.pdf
+Rahim Yar Khan,1994,maize,1.2728,False,maize_1990_2022.pdf
+Rahim Yar Khan,1995,maize,1.9092,False,maize_1990_2022.pdf
+Rahim Yar Khan,1996,maize,2.0014,False,maize_1990_2022.pdf
+Rahim Yar Khan,1997,maize,2.1121,False,maize_1990_2022.pdf
+Rahim Yar Khan,1998,maize,1.8538,False,maize_1990_2022.pdf
+Rahim Yar Khan,1999,maize,1.6694,False,maize_1990_2022.pdf
+Rahim Yar Khan,2000,maize,1.5034,False,maize_1990_2022.pdf
+Rahim Yar Khan,2001,maize,1.4849,False,maize_1990_2022.pdf
+Rahim Yar Khan,2002,maize,1.4665,False,maize_1990_2022.pdf
+Rahim Yar Khan,2003,maize,1.4757,False,maize_1990_2022.pdf
+Rahim Yar Khan,2004,maize,1.4203,False,maize_1990_2022.pdf
+Rahim Yar Khan,2005,maize,1.6232,False,maize_1990_2022.pdf
+Rahim Yar Khan,2006,maize,1.6601,False,maize_1990_2022.pdf
+Rahim Yar Khan,2007,maize,1.7247,False,maize_1990_2022.pdf
+Rahim Yar Khan,2008,maize,1.7063,False,maize_1990_2022.pdf
+Rahim Yar Khan,2009,maize,1.7063,False,maize_1990_2022.pdf
+Rahim Yar Khan,2010,maize,1.697,False,maize_1990_2022.pdf
+Rahim Yar Khan,2011,maize,2.3703,False,maize_1990_2022.pdf
+Rahim Yar Khan,2012,maize,2.6378,False,maize_1990_2022.pdf
+Rahim Yar Khan,2013,maize,3.2649,False,maize_1990_2022.pdf
+Rahim Yar Khan,2014,maize,4.0489,False,maize_1990_2022.pdf
+Rahim Yar Khan,2015,maize,4.6576,False,maize_1990_2022.pdf
+Rahim Yar Khan,2016,maize,4.4455,False,maize_1990_2022.pdf
+Rahim Yar Khan,2017,maize,4.6023,False,maize_1990_2022.pdf
+Rahim Yar Khan,2018,maize,4.5285,False,maize_1990_2022.pdf
+Rahim Yar Khan,2019,maize,4.1688,False,maize_1990_2022.pdf
+Rahim Yar Khan,2020,maize,6.7213,False,maize_1990_2022.pdf
+Rahim Yar Khan,2021,maize,6.6224,False,maize_1990_2022.pdf
+Rahim Yar Khan,2022,maize,8.8958,False,maize_2022_2025.pdf
+Rahim Yar Khan,2023,maize,6.5236,False,maize_2022_2025.pdf
+Rahim Yar Khan,2024,maize,6.3259,False,maize_2022_2025.pdf
+Rawalpindi,1990,maize,0.8762,False,maize_1990_2022.pdf
+Rawalpindi,1991,maize,0.9592,False,maize_1990_2022.pdf
+Rawalpindi,1992,maize,0.8577,False,maize_1990_2022.pdf
+Rawalpindi,1993,maize,0.8208,False,maize_1990_2022.pdf
+Rawalpindi,1994,maize,0.8946,False,maize_1990_2022.pdf
+Rawalpindi,1995,maize,1.1252,False,maize_1990_2022.pdf
+Rawalpindi,1996,maize,1.2359,False,maize_1990_2022.pdf
+Rawalpindi,1997,maize,1.3004,False,maize_1990_2022.pdf
+Rawalpindi,1998,maize,1.0238,False,maize_1990_2022.pdf
+Rawalpindi,1999,maize,1.0053,False,maize_1990_2022.pdf
+Rawalpindi,2000,maize,1.0145,False,maize_1990_2022.pdf
+Rawalpindi,2001,maize,1.033,False,maize_1990_2022.pdf
+Rawalpindi,2002,maize,1.0699,False,maize_1990_2022.pdf
+Rawalpindi,2003,maize,0.9869,False,maize_1990_2022.pdf
+Rawalpindi,2004,maize,1.0422,False,maize_1990_2022.pdf
+Rawalpindi,2005,maize,1.1068,False,maize_1990_2022.pdf
+Rawalpindi,2006,maize,1.0791,False,maize_1990_2022.pdf
+Rawalpindi,2007,maize,1.0053,False,maize_1990_2022.pdf
+Rawalpindi,2008,maize,0.8946,False,maize_1990_2022.pdf
+Rawalpindi,2009,maize,0.7102,False,maize_1990_2022.pdf
+Rawalpindi,2010,maize,1.0145,False,maize_1990_2022.pdf
+Rawalpindi,2011,maize,1.0053,False,maize_1990_2022.pdf
+Rawalpindi,2012,maize,0.95,False,maize_1990_2022.pdf
+Rawalpindi,2013,maize,1.6232,False,maize_1990_2022.pdf
+Rawalpindi,2014,maize,1.1805,False,maize_1990_2022.pdf
+Rawalpindi,2015,maize,1.2082,False,maize_1990_2022.pdf
+Rawalpindi,2016,maize,1.1529,False,maize_1990_2022.pdf
+Rawalpindi,2017,maize,1.1621,False,maize_1990_2022.pdf
+Rawalpindi,2018,maize,1.2451,False,maize_1990_2022.pdf
+Rawalpindi,2019,maize,1.2912,False,maize_1990_2022.pdf
+Rawalpindi,2020,maize,2.7775,False,maize_1990_2022.pdf
+Rawalpindi,2021,maize,2.7775,False,maize_1990_2022.pdf
+Rawalpindi,2023,maize,2.9653,False,maize_2022_2025.pdf
+Rawalpindi,2024,maize,2.3722,False,maize_2022_2025.pdf
+Sahiwal,1990,maize,1.5218,False,maize_1990_2022.pdf
+Sahiwal,1991,maize,1.5034,False,maize_1990_2022.pdf
+Sahiwal,1992,maize,1.5126,False,maize_1990_2022.pdf
+Sahiwal,1993,maize,1.5679,False,maize_1990_2022.pdf
+Sahiwal,1994,maize,1.614,False,maize_1990_2022.pdf
+Sahiwal,1995,maize,2.1028,False,maize_1990_2022.pdf
+Sahiwal,1996,maize,2.1397,False,maize_1990_2022.pdf
+Sahiwal,1997,maize,1.8907,False,maize_1990_2022.pdf
+Sahiwal,1998,maize,2.7485,False,maize_1990_2022.pdf
+Sahiwal,1999,maize,2.5179,False,maize_1990_2022.pdf
+Sahiwal,2000,maize,2.5456,False,maize_1990_2022.pdf
+Sahiwal,2001,maize,2.7023,False,maize_1990_2022.pdf
+Sahiwal,2002,maize,2.9883,False,maize_1990_2022.pdf
+Sahiwal,2003,maize,3.9843,False,maize_1990_2022.pdf
+Sahiwal,2004,maize,6.4008,False,maize_1990_2022.pdf
+Sahiwal,2005,maize,6.1886,False,maize_1990_2022.pdf
+Sahiwal,2006,maize,6.5852,False,maize_1990_2022.pdf
+Sahiwal,2007,maize,7.0648,False,maize_1990_2022.pdf
+Sahiwal,2008,maize,6.5022,False,maize_1990_2022.pdf
+Sahiwal,2009,maize,6.493,False,maize_1990_2022.pdf
+Sahiwal,2010,maize,7.3138,False,maize_1990_2022.pdf
+Sahiwal,2011,maize,7.2862,False,maize_1990_2022.pdf
+Sahiwal,2012,maize,7.0095,False,maize_1990_2022.pdf
+Sahiwal,2013,maize,6.9634,False,maize_1990_2022.pdf
+Sahiwal,2014,maize,7.2677,False,maize_1990_2022.pdf
+Sahiwal,2015,maize,6.9173,False,maize_1990_2022.pdf
+Sahiwal,2016,maize,6.8527,False,maize_1990_2022.pdf
+Sahiwal,2017,maize,7.3415,False,maize_1990_2022.pdf
+Sahiwal,2018,maize,7.3507,False,maize_1990_2022.pdf
+Sahiwal,2019,maize,7.858,False,maize_1990_2022.pdf
+Sahiwal,2020,maize,7.9271,False,maize_1990_2022.pdf
+Sahiwal,2021,maize,7.2748,False,maize_1990_2022.pdf
+Sahiwal,2022,maize,8.4016,False,maize_2022_2025.pdf
+Sahiwal,2023,maize,7.9074,False,maize_2022_2025.pdf
+Sahiwal,2024,maize,7.6108,False,maize_2022_2025.pdf
+Sargodha,1990,maize,1.4111,False,maize_1990_2022.pdf
+Sargodha,1991,maize,1.5218,False,maize_1990_2022.pdf
+Sargodha,1992,maize,0.9223,False,maize_1990_2022.pdf
+Sargodha,1993,maize,1.1068,False,maize_1990_2022.pdf
+Sargodha,1994,maize,1.2912,False,maize_1990_2022.pdf
+Sargodha,1995,maize,1.6325,False,maize_1990_2022.pdf
+Sargodha,1996,maize,1.6601,False,maize_1990_2022.pdf
+Sargodha,1997,maize,1.4388,False,maize_1990_2022.pdf
+Sargodha,1998,maize,1.3281,False,maize_1990_2022.pdf
+Sargodha,1999,maize,1.6601,False,maize_1990_2022.pdf
+Sargodha,2000,maize,1.6601,False,maize_1990_2022.pdf
+Sargodha,2001,maize,1.3927,False,maize_1990_2022.pdf
+Sargodha,2002,maize,1.4849,False,maize_1990_2022.pdf
+Sargodha,2003,maize,1.4849,False,maize_1990_2022.pdf
+Sargodha,2004,maize,1.4941,False,maize_1990_2022.pdf
+Sargodha,2005,maize,1.4941,False,maize_1990_2022.pdf
+Sargodha,2006,maize,2.7669,False,maize_1990_2022.pdf
+Sargodha,2007,maize,3.0067,False,maize_1990_2022.pdf
+Sargodha,2008,maize,3.1543,False,maize_1990_2022.pdf
+Sargodha,2009,maize,3.2742,False,maize_1990_2022.pdf
+Sargodha,2010,maize,3.4125,False,maize_1990_2022.pdf
+Sargodha,2011,maize,3.3941,False,maize_1990_2022.pdf
+Sargodha,2012,maize,3.3756,False,maize_1990_2022.pdf
+Sargodha,2013,maize,3.3018,False,maize_1990_2022.pdf
+Sargodha,2014,maize,3.2557,False,maize_1990_2022.pdf
+Sargodha,2015,maize,3.0805,False,maize_1990_2022.pdf
+Sargodha,2016,maize,2.9975,False,maize_1990_2022.pdf
+Sargodha,2017,maize,3.1543,False,maize_1990_2022.pdf
+Sargodha,2018,maize,3.3295,False,maize_1990_2022.pdf
+Sargodha,2019,maize,5.7644,False,maize_1990_2022.pdf
+Sargodha,2020,maize,7.2056,False,maize_1990_2022.pdf
+Sargodha,2021,maize,6.7213,False,maize_1990_2022.pdf
+Sargodha,2022,maize,8.4016,False,maize_2022_2025.pdf
+Sargodha,2023,maize,9.7854,False,maize_2022_2025.pdf
+Sargodha,2024,maize,5.9305,False,maize_2022_2025.pdf
+Sialkot,1990,maize,0.6825,False,maize_1990_2022.pdf
+Sialkot,1991,maize,0.6825,False,maize_1990_2022.pdf
+Sialkot,1992,maize,0.2951,False,maize_1990_2022.pdf
+Sialkot,1993,maize,0.7378,False,maize_1990_2022.pdf
+Sialkot,1994,maize,0.9131,False,maize_1990_2022.pdf
+Sialkot,1995,maize,1.1805,False,maize_1990_2022.pdf
+Sialkot,1996,maize,1.0975,False,maize_1990_2022.pdf
+Sialkot,1997,maize,1.0514,False,maize_1990_2022.pdf
+Sialkot,1998,maize,1.3004,False,maize_1990_2022.pdf
+Sialkot,1999,maize,1.6232,False,maize_1990_2022.pdf
+Sialkot,2000,maize,1.5771,False,maize_1990_2022.pdf
+Sialkot,2001,maize,1.3189,False,maize_1990_2022.pdf
+Sialkot,2002,maize,1.5402,False,maize_1990_2022.pdf
+Sialkot,2003,maize,1.5218,False,maize_1990_2022.pdf
+Sialkot,2004,maize,1.6325,False,maize_1990_2022.pdf
+Sialkot,2005,maize,3.0344,False,maize_1990_2022.pdf
+Sialkot,2006,maize,2.9975,False,maize_1990_2022.pdf
+Sialkot,2007,maize,4.7867,False,maize_1990_2022.pdf
+Sialkot,2008,maize,5.8751,False,maize_1990_2022.pdf
+Sialkot,2009,maize,5.6076,False,maize_1990_2022.pdf
+Sialkot,2010,maize,5.3586,False,maize_1990_2022.pdf
+Sialkot,2011,maize,5.8289,False,maize_1990_2022.pdf
+Sialkot,2012,maize,5.9396,False,maize_1990_2022.pdf
+Sialkot,2013,maize,5.6537,False,maize_1990_2022.pdf
+Sialkot,2014,maize,5.4139,False,maize_1990_2022.pdf
+Sialkot,2015,maize,4.4547,False,maize_1990_2022.pdf
+Sialkot,2016,maize,6.1979,False,maize_1990_2022.pdf
+Sialkot,2017,maize,5.4324,False,maize_1990_2022.pdf
+Sialkot,2018,maize,5.2387,False,maize_1990_2022.pdf
+Sialkot,2019,maize,9.1216,False,maize_1990_2022.pdf
+Sialkot,2020,maize,12.632,False,maize_1990_2022.pdf
+Sialkot,2021,maize,9.9929,False,maize_1990_2022.pdf
+Sialkot,2022,maize,12.2564,False,maize_2022_2025.pdf
+Sialkot,2023,maize,13.3437,False,maize_2022_2025.pdf
+Sialkot,2024,maize,11.3668,False,maize_2022_2025.pdf
+Bahawalnagar,1985,rice,1.2048,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,1986,rice,1.2048,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,1987,rice,1.4818,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,1988,rice,1.1217,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,1989,rice,1.3156,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,1990,rice,1.3987,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,1991,rice,1.3987,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,1992,rice,1.4402,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,1993,rice,1.5649,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,1994,rice,1.828,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,1995,rice,1.9665,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,1996,rice,1.551,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,1997,rice,1.5649,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,1998,rice,1.5787,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,1999,rice,1.6203,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,2000,rice,1.9249,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,2001,rice,1.7864,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,2002,rice,2.3265,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,2003,rice,2.2711,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,2004,rice,2.2573,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,2006,rice,2.6727,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,2007,rice,2.465,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,2008,rice,2.4927,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,2009,rice,2.8805,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,2010,rice,2.8112,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,2011,rice,2.5896,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,2012,rice,2.9082,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,2013,rice,2.8112,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,2014,rice,3.0466,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,2015,rice,2.8251,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,2016,rice,2.9774,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,2017,rice,3.199,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,2018,rice,3.5036,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,2019,rice,3.1297,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,2020,rice,3.6658,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,2021,rice,3.458,False,rice_basmati_1985_2022.pdf
+Bahawalnagar,2022,rice,3.3393,False,rice_basmati_2022_2025.pdf
+Bahawalnagar,2023,rice,3.74,False,rice_basmati_2022_2025.pdf
+Bahawalnagar,2024,rice,3.5322,False,rice_basmati_2022_2025.pdf
+Bahawalpur,1985,rice,1.6757,False,rice_basmati_1985_2022.pdf
+Bahawalpur,1986,rice,2.105,False,rice_basmati_1985_2022.pdf
+Bahawalpur,1987,rice,2.0911,False,rice_basmati_1985_2022.pdf
+Bahawalpur,1988,rice,2.008,False,rice_basmati_1985_2022.pdf
+Bahawalpur,1989,rice,2.0911,False,rice_basmati_1985_2022.pdf
+Bahawalpur,1990,rice,1.9942,False,rice_basmati_1985_2022.pdf
+Bahawalpur,1991,rice,2.0634,False,rice_basmati_1985_2022.pdf
+Bahawalpur,1992,rice,2.0496,False,rice_basmati_1985_2022.pdf
+Bahawalpur,1993,rice,1.9388,False,rice_basmati_1985_2022.pdf
+Bahawalpur,1994,rice,2.0496,False,rice_basmati_1985_2022.pdf
+Bahawalpur,1995,rice,1.9942,False,rice_basmati_1985_2022.pdf
+Bahawalpur,1996,rice,1.5649,False,rice_basmati_1985_2022.pdf
+Bahawalpur,1997,rice,2.105,False,rice_basmati_1985_2022.pdf
+Bahawalpur,1998,rice,1.8695,False,rice_basmati_1985_2022.pdf
+Bahawalpur,1999,rice,2.2573,False,rice_basmati_1985_2022.pdf
+Bahawalpur,2000,rice,2.1603,False,rice_basmati_1985_2022.pdf
+Bahawalpur,2001,rice,2.105,False,rice_basmati_1985_2022.pdf
+Bahawalpur,2002,rice,2.1742,False,rice_basmati_1985_2022.pdf
+Bahawalpur,2003,rice,2.1326,False,rice_basmati_1985_2022.pdf
+Bahawalpur,2004,rice,2.1326,False,rice_basmati_1985_2022.pdf
+Bahawalpur,2005,rice,2.2296,False,rice_basmati_1985_2022.pdf
+Bahawalpur,2006,rice,2.3265,False,rice_basmati_1985_2022.pdf
+Bahawalpur,2007,rice,1.9526,False,rice_basmati_1985_2022.pdf
+Bahawalpur,2008,rice,2.3404,False,rice_basmati_1985_2022.pdf
+Bahawalpur,2009,rice,2.188,False,rice_basmati_1985_2022.pdf
+Bahawalpur,2010,rice,2.5204,False,rice_basmati_1985_2022.pdf
+Bahawalpur,2011,rice,2.2711,False,rice_basmati_1985_2022.pdf
+Bahawalpur,2012,rice,2.1188,False,rice_basmati_1985_2022.pdf
+Bahawalpur,2013,rice,1.8695,False,rice_basmati_1985_2022.pdf
+Bahawalpur,2014,rice,2.7697,False,rice_basmati_1985_2022.pdf
+Bahawalpur,2015,rice,2.9497,False,rice_basmati_1985_2022.pdf
+Bahawalpur,2016,rice,2.7697,False,rice_basmati_1985_2022.pdf
+Bahawalpur,2017,rice,2.8943,False,rice_basmati_1985_2022.pdf
+Bahawalpur,2018,rice,2.7558,False,rice_basmati_1985_2022.pdf
+Bahawalpur,2019,rice,2.6866,False,rice_basmati_1985_2022.pdf
+Bahawalpur,2020,rice,2.8495,False,rice_basmati_1985_2022.pdf
+Bahawalpur,2021,rice,2.9237,False,rice_basmati_1985_2022.pdf
+Bahawalpur,2022,rice,3.1018,False,rice_basmati_2022_2025.pdf
+Bahawalpur,2023,rice,3.2502,False,rice_basmati_2022_2025.pdf
+Bahawalpur,2024,rice,2.8347,False,rice_basmati_2022_2025.pdf
+Dera Ghazi Khan,2004,rice,2.3404,False,rice_basmati_1985_2022.pdf
+Dera Ghazi Khan,2014,rice,3.0328,False,rice_basmati_1985_2022.pdf
+Dera Ghazi Khan,2015,rice,2.7281,False,rice_basmati_1985_2022.pdf
+Dera Ghazi Khan,2017,rice,3.656,False,rice_basmati_1985_2022.pdf
+Dera Ghazi Khan,2018,rice,3.199,False,rice_basmati_1985_2022.pdf
+Dera Ghazi Khan,2019,rice,3.1159,False,rice_basmati_1985_2022.pdf
+Dera Ghazi Khan,2020,rice,3.1315,False,rice_basmati_1985_2022.pdf
+Dera Ghazi Khan,2021,rice,3.5322,False,rice_basmati_1985_2022.pdf
+Dera Ghazi Khan,2022,rice,3.9774,False,rice_basmati_2022_2025.pdf
+Dera Ghazi Khan,2023,rice,3.6509,False,rice_basmati_2022_2025.pdf
+Dera Ghazi Khan,2024,rice,2.9682,False,rice_basmati_2022_2025.pdf
+Faisalabad,1985,rice,1.4956,False,rice_basmati_1985_2022.pdf
+Faisalabad,1986,rice,1.3987,False,rice_basmati_1985_2022.pdf
+Faisalabad,1987,rice,1.6203,False,rice_basmati_1985_2022.pdf
+Faisalabad,1988,rice,1.731,False,rice_basmati_1985_2022.pdf
+Faisalabad,1989,rice,1.828,False,rice_basmati_1985_2022.pdf
+Faisalabad,1990,rice,1.6757,False,rice_basmati_1985_2022.pdf
+Faisalabad,1991,rice,1.7449,False,rice_basmati_1985_2022.pdf
+Faisalabad,1992,rice,1.7172,False,rice_basmati_1985_2022.pdf
+Faisalabad,1993,rice,1.7033,False,rice_basmati_1985_2022.pdf
+Faisalabad,1994,rice,1.6757,False,rice_basmati_1985_2022.pdf
+Faisalabad,1995,rice,1.6895,False,rice_basmati_1985_2022.pdf
+Faisalabad,1996,rice,1.8141,False,rice_basmati_1985_2022.pdf
+Faisalabad,1997,rice,2.008,False,rice_basmati_1985_2022.pdf
+Faisalabad,1998,rice,1.9665,False,rice_basmati_1985_2022.pdf
+Faisalabad,1999,rice,1.8972,False,rice_basmati_1985_2022.pdf
+Faisalabad,2000,rice,2.1465,False,rice_basmati_1985_2022.pdf
+Faisalabad,2001,rice,1.8557,False,rice_basmati_1985_2022.pdf
+Faisalabad,2002,rice,2.285,False,rice_basmati_1985_2022.pdf
+Faisalabad,2003,rice,1.9526,False,rice_basmati_1985_2022.pdf
+Faisalabad,2004,rice,2.0357,False,rice_basmati_1985_2022.pdf
+Faisalabad,2005,rice,2.2573,False,rice_basmati_1985_2022.pdf
+Faisalabad,2006,rice,2.1326,False,rice_basmati_1985_2022.pdf
+Faisalabad,2007,rice,2.3542,False,rice_basmati_1985_2022.pdf
+Faisalabad,2008,rice,2.2988,False,rice_basmati_1985_2022.pdf
+Faisalabad,2009,rice,2.2711,False,rice_basmati_1985_2022.pdf
+Faisalabad,2010,rice,2.6312,False,rice_basmati_1985_2022.pdf
+Faisalabad,2011,rice,2.2988,False,rice_basmati_1985_2022.pdf
+Faisalabad,2012,rice,2.1603,False,rice_basmati_1985_2022.pdf
+Faisalabad,2013,rice,2.2988,False,rice_basmati_1985_2022.pdf
+Faisalabad,2014,rice,2.6312,False,rice_basmati_1985_2022.pdf
+Faisalabad,2015,rice,2.6035,False,rice_basmati_1985_2022.pdf
+Faisalabad,2016,rice,2.7974,False,rice_basmati_1985_2022.pdf
+Faisalabad,2017,rice,2.8389,False,rice_basmati_1985_2022.pdf
+Faisalabad,2018,rice,2.9082,False,rice_basmati_1985_2022.pdf
+Faisalabad,2019,rice,3.0605,False,rice_basmati_1985_2022.pdf
+Faisalabad,2020,rice,3.4135,False,rice_basmati_1985_2022.pdf
+Faisalabad,2021,rice,3.1612,False,rice_basmati_1985_2022.pdf
+Faisalabad,2022,rice,3.3541,False,rice_basmati_2022_2025.pdf
+Faisalabad,2023,rice,3.5619,False,rice_basmati_2022_2025.pdf
+Faisalabad,2024,rice,3.2057,False,rice_basmati_2022_2025.pdf
+Gujranwala,1985,rice,1.5649,False,rice_basmati_1985_2022.pdf
+Gujranwala,1986,rice,1.5233,False,rice_basmati_1985_2022.pdf
+Gujranwala,1987,rice,1.731,False,rice_basmati_1985_2022.pdf
+Gujranwala,1988,rice,1.6895,False,rice_basmati_1985_2022.pdf
+Gujranwala,1989,rice,1.6203,False,rice_basmati_1985_2022.pdf
+Gujranwala,1990,rice,1.5926,False,rice_basmati_1985_2022.pdf
+Gujranwala,1991,rice,1.5926,False,rice_basmati_1985_2022.pdf
+Gujranwala,1992,rice,1.5095,False,rice_basmati_1985_2022.pdf
+Gujranwala,1993,rice,1.6757,False,rice_basmati_1985_2022.pdf
+Gujranwala,1994,rice,1.7033,False,rice_basmati_1985_2022.pdf
+Gujranwala,1995,rice,1.8972,False,rice_basmati_1985_2022.pdf
+Gujranwala,1996,rice,2.1326,False,rice_basmati_1985_2022.pdf
+Gujranwala,1997,rice,1.9665,False,rice_basmati_1985_2022.pdf
+Gujranwala,1998,rice,2.2711,False,rice_basmati_1985_2022.pdf
+Gujranwala,1999,rice,2.3127,False,rice_basmati_1985_2022.pdf
+Gujranwala,2000,rice,2.3542,False,rice_basmati_1985_2022.pdf
+Gujranwala,2001,rice,2.5343,False,rice_basmati_1985_2022.pdf
+Gujranwala,2002,rice,2.7558,False,rice_basmati_1985_2022.pdf
+Gujranwala,2003,rice,2.7558,False,rice_basmati_1985_2022.pdf
+Gujranwala,2004,rice,2.6312,False,rice_basmati_1985_2022.pdf
+Gujranwala,2005,rice,2.8805,False,rice_basmati_1985_2022.pdf
+Gujranwala,2006,rice,2.6035,False,rice_basmati_1985_2022.pdf
+Gujranwala,2007,rice,2.6866,False,rice_basmati_1985_2022.pdf
+Gujranwala,2008,rice,2.6173,False,rice_basmati_1985_2022.pdf
+Gujranwala,2009,rice,3.0189,False,rice_basmati_1985_2022.pdf
+Gujranwala,2010,rice,2.7835,False,rice_basmati_1985_2022.pdf
+Gujranwala,2011,rice,2.6589,False,rice_basmati_1985_2022.pdf
+Gujranwala,2012,rice,2.9082,False,rice_basmati_1985_2022.pdf
+Gujranwala,2013,rice,2.4789,False,rice_basmati_1985_2022.pdf
+Gujranwala,2014,rice,2.3819,False,rice_basmati_1985_2022.pdf
+Gujranwala,2015,rice,2.7004,False,rice_basmati_1985_2022.pdf
+Gujranwala,2016,rice,2.7143,False,rice_basmati_1985_2022.pdf
+Gujranwala,2017,rice,3.1574,False,rice_basmati_1985_2022.pdf
+Gujranwala,2018,rice,2.8389,False,rice_basmati_1985_2022.pdf
+Gujranwala,2019,rice,2.8251,False,rice_basmati_1985_2022.pdf
+Gujranwala,2020,rice,2.8198,False,rice_basmati_1985_2022.pdf
+Gujranwala,2021,rice,2.5824,False,rice_basmati_1985_2022.pdf
+Gujranwala,2022,rice,2.9979,False,rice_basmati_2022_2025.pdf
+Gujranwala,2023,rice,2.8495,False,rice_basmati_2022_2025.pdf
+Gujranwala,2024,rice,2.8198,False,rice_basmati_2022_2025.pdf
+Jhang,1985,rice,1.551,False,rice_basmati_1985_2022.pdf
+Jhang,1986,rice,1.5233,False,rice_basmati_1985_2022.pdf
+Jhang,1987,rice,1.7449,False,rice_basmati_1985_2022.pdf
+Jhang,1988,rice,1.6895,False,rice_basmati_1985_2022.pdf
+Jhang,1989,rice,1.7587,False,rice_basmati_1985_2022.pdf
+Jhang,1990,rice,1.731,False,rice_basmati_1985_2022.pdf
+Jhang,1991,rice,1.5649,False,rice_basmati_1985_2022.pdf
+Jhang,1992,rice,1.6618,False,rice_basmati_1985_2022.pdf
+Jhang,1993,rice,1.8003,False,rice_basmati_1985_2022.pdf
+Jhang,1994,rice,1.7587,False,rice_basmati_1985_2022.pdf
+Jhang,1995,rice,1.8834,False,rice_basmati_1985_2022.pdf
+Jhang,1996,rice,1.7449,False,rice_basmati_1985_2022.pdf
+Jhang,1997,rice,1.731,False,rice_basmati_1985_2022.pdf
+Jhang,1998,rice,1.828,False,rice_basmati_1985_2022.pdf
+Jhang,1999,rice,1.9942,False,rice_basmati_1985_2022.pdf
+Jhang,2000,rice,2.188,False,rice_basmati_1985_2022.pdf
+Jhang,2001,rice,2.1465,False,rice_basmati_1985_2022.pdf
+Jhang,2002,rice,2.2296,False,rice_basmati_1985_2022.pdf
+Jhang,2003,rice,2.2988,False,rice_basmati_1985_2022.pdf
+Jhang,2004,rice,2.4512,False,rice_basmati_1985_2022.pdf
+Jhang,2005,rice,2.4512,False,rice_basmati_1985_2022.pdf
+Jhang,2006,rice,2.465,False,rice_basmati_1985_2022.pdf
+Jhang,2007,rice,2.6589,False,rice_basmati_1985_2022.pdf
+Jhang,2008,rice,2.6035,False,rice_basmati_1985_2022.pdf
+Jhang,2009,rice,2.4927,False,rice_basmati_1985_2022.pdf
+Jhang,2010,rice,2.6035,False,rice_basmati_1985_2022.pdf
+Jhang,2011,rice,2.4235,False,rice_basmati_1985_2022.pdf
+Jhang,2012,rice,2.3404,False,rice_basmati_1985_2022.pdf
+Jhang,2013,rice,2.6035,False,rice_basmati_1985_2022.pdf
+Jhang,2014,rice,2.6312,False,rice_basmati_1985_2022.pdf
+Jhang,2015,rice,2.6312,False,rice_basmati_1985_2022.pdf
+Jhang,2016,rice,2.8666,False,rice_basmati_1985_2022.pdf
+Jhang,2017,rice,3.0743,False,rice_basmati_1985_2022.pdf
+Jhang,2018,rice,3.4205,False,rice_basmati_1985_2022.pdf
+Jhang,2019,rice,3.0466,False,rice_basmati_1985_2022.pdf
+Jhang,2020,rice,3.3393,False,rice_basmati_1985_2022.pdf
+Jhang,2021,rice,3.5619,False,rice_basmati_1985_2022.pdf
+Jhang,2022,rice,3.4432,False,rice_basmati_2022_2025.pdf
+Jhang,2023,rice,3.5767,False,rice_basmati_2022_2025.pdf
+Jhang,2024,rice,3.2947,False,rice_basmati_2022_2025.pdf
+Lahore,1985,rice,1.8972,False,rice_basmati_1985_2022.pdf
+Lahore,1986,rice,1.828,False,rice_basmati_1985_2022.pdf
+Lahore,1987,rice,1.828,False,rice_basmati_1985_2022.pdf
+Lahore,1988,rice,1.7449,False,rice_basmati_1985_2022.pdf
+Lahore,1989,rice,1.6618,False,rice_basmati_1985_2022.pdf
+Lahore,1990,rice,1.6757,False,rice_basmati_1985_2022.pdf
+Lahore,1991,rice,1.4679,False,rice_basmati_1985_2022.pdf
+Lahore,1992,rice,1.6895,False,rice_basmati_1985_2022.pdf
+Lahore,1993,rice,1.7587,False,rice_basmati_1985_2022.pdf
+Lahore,1994,rice,1.5926,False,rice_basmati_1985_2022.pdf
+Lahore,1995,rice,1.5787,False,rice_basmati_1985_2022.pdf
+Lahore,1996,rice,1.5649,False,rice_basmati_1985_2022.pdf
+Lahore,1997,rice,1.731,False,rice_basmati_1985_2022.pdf
+Lahore,1998,rice,1.9803,False,rice_basmati_1985_2022.pdf
+Lahore,1999,rice,2.0496,False,rice_basmati_1985_2022.pdf
+Lahore,2000,rice,2.2573,False,rice_basmati_1985_2022.pdf
+Lahore,2001,rice,1.9942,False,rice_basmati_1985_2022.pdf
+Lahore,2002,rice,2.5758,False,rice_basmati_1985_2022.pdf
+Lahore,2003,rice,2.3404,False,rice_basmati_1985_2022.pdf
+Lahore,2004,rice,2.4373,False,rice_basmati_1985_2022.pdf
+Lahore,2005,rice,2.3542,False,rice_basmati_1985_2022.pdf
+Lahore,2006,rice,2.2988,False,rice_basmati_1985_2022.pdf
+Lahore,2007,rice,2.5619,False,rice_basmati_1985_2022.pdf
+Lahore,2008,rice,2.5066,False,rice_basmati_1985_2022.pdf
+Lahore,2009,rice,2.5481,False,rice_basmati_1985_2022.pdf
+Lahore,2010,rice,2.5066,False,rice_basmati_1985_2022.pdf
+Lahore,2011,rice,2.4096,False,rice_basmati_1985_2022.pdf
+Lahore,2012,rice,2.7004,False,rice_basmati_1985_2022.pdf
+Lahore,2013,rice,2.4373,False,rice_basmati_1985_2022.pdf
+Lahore,2014,rice,2.6727,False,rice_basmati_1985_2022.pdf
+Lahore,2015,rice,2.6312,False,rice_basmati_1985_2022.pdf
+Lahore,2016,rice,2.5343,False,rice_basmati_1985_2022.pdf
+Lahore,2017,rice,2.7143,False,rice_basmati_1985_2022.pdf
+Lahore,2018,rice,2.6727,False,rice_basmati_1985_2022.pdf
+Lahore,2019,rice,3.1159,False,rice_basmati_1985_2022.pdf
+Lahore,2020,rice,3.3541,False,rice_basmati_1985_2022.pdf
+Lahore,2021,rice,2.7753,False,rice_basmati_1985_2022.pdf
+Lahore,2022,rice,2.9979,False,rice_basmati_2022_2025.pdf
+Lahore,2023,rice,3.0128,False,rice_basmati_2022_2025.pdf
+Lahore,2024,rice,2.8643,False,rice_basmati_2022_2025.pdf
+Multan,1985,rice,1.2879,False,rice_basmati_1985_2022.pdf
+Multan,1986,rice,1.9388,False,rice_basmati_1985_2022.pdf
+Multan,1987,rice,1.9388,False,rice_basmati_1985_2022.pdf
+Multan,1988,rice,1.828,False,rice_basmati_1985_2022.pdf
+Multan,1989,rice,2.0219,False,rice_basmati_1985_2022.pdf
+Multan,1990,rice,1.8695,False,rice_basmati_1985_2022.pdf
+Multan,1991,rice,1.9111,False,rice_basmati_1985_2022.pdf
+Multan,1992,rice,1.9249,False,rice_basmati_1985_2022.pdf
+Multan,1993,rice,1.9111,False,rice_basmati_1985_2022.pdf
+Multan,1994,rice,2.0773,False,rice_basmati_1985_2022.pdf
+Multan,1995,rice,2.1188,False,rice_basmati_1985_2022.pdf
+Multan,1996,rice,1.2602,False,rice_basmati_1985_2022.pdf
+Multan,1997,rice,1.6064,False,rice_basmati_1985_2022.pdf
+Multan,1998,rice,1.6757,False,rice_basmati_1985_2022.pdf
+Multan,1999,rice,2.1188,False,rice_basmati_1985_2022.pdf
+Multan,2000,rice,2.2019,False,rice_basmati_1985_2022.pdf
+Multan,2001,rice,1.8141,False,rice_basmati_1985_2022.pdf
+Multan,2002,rice,2.0496,False,rice_basmati_1985_2022.pdf
+Multan,2003,rice,2.008,False,rice_basmati_1985_2022.pdf
+Multan,2004,rice,2.1188,False,rice_basmati_1985_2022.pdf
+Multan,2005,rice,2.2711,False,rice_basmati_1985_2022.pdf
+Multan,2006,rice,2.008,False,rice_basmati_1985_2022.pdf
+Multan,2007,rice,2.6312,False,rice_basmati_1985_2022.pdf
+Multan,2008,rice,2.3958,False,rice_basmati_1985_2022.pdf
+Multan,2009,rice,2.2434,False,rice_basmati_1985_2022.pdf
+Multan,2010,rice,2.2988,False,rice_basmati_1985_2022.pdf
+Multan,2011,rice,2.3127,False,rice_basmati_1985_2022.pdf
+Multan,2012,rice,2.3819,False,rice_basmati_1985_2022.pdf
+Multan,2013,rice,2.2988,False,rice_basmati_1985_2022.pdf
+Multan,2014,rice,2.8528,False,rice_basmati_1985_2022.pdf
+Multan,2015,rice,2.6727,False,rice_basmati_1985_2022.pdf
+Multan,2016,rice,2.7004,False,rice_basmati_1985_2022.pdf
+Multan,2017,rice,3.0743,False,rice_basmati_1985_2022.pdf
+Multan,2018,rice,3.0328,False,rice_basmati_1985_2022.pdf
+Multan,2019,rice,2.742,False,rice_basmati_1985_2022.pdf
+Multan,2020,rice,3.1166,False,rice_basmati_1985_2022.pdf
+Multan,2021,rice,2.8643,False,rice_basmati_1985_2022.pdf
+Multan,2022,rice,3.1612,False,rice_basmati_2022_2025.pdf
+Multan,2023,rice,3.5619,False,rice_basmati_2022_2025.pdf
+Multan,2024,rice,3.3393,False,rice_basmati_2022_2025.pdf
+Okara,1985,rice,2.008,False,rice_basmati_1985_2022.pdf
+Okara,1986,rice,1.8695,False,rice_basmati_1985_2022.pdf
+Okara,1987,rice,1.9388,False,rice_basmati_1985_2022.pdf
+Okara,1988,rice,1.9111,False,rice_basmati_1985_2022.pdf
+Okara,1989,rice,1.8557,False,rice_basmati_1985_2022.pdf
+Okara,1990,rice,1.7864,False,rice_basmati_1985_2022.pdf
+Okara,1991,rice,1.6618,False,rice_basmati_1985_2022.pdf
+Okara,1992,rice,2.0357,False,rice_basmati_1985_2022.pdf
+Okara,1993,rice,2.008,False,rice_basmati_1985_2022.pdf
+Okara,1994,rice,1.9803,False,rice_basmati_1985_2022.pdf
+Okara,1995,rice,2.2019,False,rice_basmati_1985_2022.pdf
+Okara,1996,rice,2.285,False,rice_basmati_1985_2022.pdf
+Okara,1997,rice,2.2019,False,rice_basmati_1985_2022.pdf
+Okara,1998,rice,2.1188,False,rice_basmati_1985_2022.pdf
+Okara,1999,rice,2.3404,False,rice_basmati_1985_2022.pdf
+Okara,2000,rice,2.2296,False,rice_basmati_1985_2022.pdf
+Okara,2001,rice,2.4373,False,rice_basmati_1985_2022.pdf
+Okara,2002,rice,2.6173,False,rice_basmati_1985_2022.pdf
+Okara,2003,rice,2.4235,False,rice_basmati_1985_2022.pdf
+Okara,2004,rice,2.5066,False,rice_basmati_1985_2022.pdf
+Okara,2005,rice,2.7697,False,rice_basmati_1985_2022.pdf
+Okara,2006,rice,2.7974,False,rice_basmati_1985_2022.pdf
+Okara,2007,rice,2.7143,False,rice_basmati_1985_2022.pdf
+Okara,2008,rice,2.5619,False,rice_basmati_1985_2022.pdf
+Okara,2009,rice,2.7558,False,rice_basmati_1985_2022.pdf
+Okara,2010,rice,2.8528,False,rice_basmati_1985_2022.pdf
+Okara,2011,rice,2.7835,False,rice_basmati_1985_2022.pdf
+Okara,2012,rice,2.5896,False,rice_basmati_1985_2022.pdf
+Okara,2013,rice,2.6589,False,rice_basmati_1985_2022.pdf
+Okara,2014,rice,2.9497,False,rice_basmati_1985_2022.pdf
+Okara,2015,rice,2.8943,False,rice_basmati_1985_2022.pdf
+Okara,2016,rice,2.9497,False,rice_basmati_1985_2022.pdf
+Okara,2017,rice,3.0605,False,rice_basmati_1985_2022.pdf
+Okara,2018,rice,3.1574,False,rice_basmati_1985_2022.pdf
+Okara,2019,rice,2.9635,False,rice_basmati_1985_2022.pdf
+Okara,2020,rice,3.5174,False,rice_basmati_1985_2022.pdf
+Okara,2021,rice,3.5174,False,rice_basmati_1985_2022.pdf
+Okara,2022,rice,3.6954,False,rice_basmati_2022_2025.pdf
+Okara,2023,rice,3.7993,False,rice_basmati_2022_2025.pdf
+Okara,2024,rice,3.547,False,rice_basmati_2022_2025.pdf
+Rahim Yar Khan,1985,rice,1.4679,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,1986,rice,1.5787,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,1987,rice,1.551,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,1988,rice,1.6341,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,1990,rice,1.5926,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,1991,rice,1.6064,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,1992,rice,1.6203,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,1993,rice,1.6341,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,1994,rice,1.7033,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,1995,rice,1.7033,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,1996,rice,1.5372,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,1997,rice,2.1603,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,1998,rice,1.9249,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,1999,rice,2.2711,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,2000,rice,2.0634,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,2001,rice,1.6341,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,2002,rice,2.8666,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,2003,rice,2.2019,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,2004,rice,2.1603,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,2005,rice,0.3324,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,2006,rice,2.2988,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,2007,rice,2.4927,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,2008,rice,2.7558,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,2009,rice,2.4512,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,2010,rice,2.2573,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,2011,rice,2.3958,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,2012,rice,2.2988,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,2013,rice,2.5896,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,2014,rice,2.9635,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,2015,rice,2.7143,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,2016,rice,2.7143,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,2017,rice,2.7558,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,2018,rice,2.9082,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,2019,rice,2.8666,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,2020,rice,2.9089,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,2021,rice,2.9534,False,rice_basmati_1985_2022.pdf
+Rahim Yar Khan,2022,rice,2.9682,False,rice_basmati_2022_2025.pdf
+Rahim Yar Khan,2023,rice,3.3541,False,rice_basmati_2022_2025.pdf
+Rahim Yar Khan,2024,rice,2.894,False,rice_basmati_2022_2025.pdf
+Sahiwal,1985,rice,2.0773,False,rice_basmati_1985_2022.pdf
+Sahiwal,1986,rice,2.0219,False,rice_basmati_1985_2022.pdf
+Sahiwal,1987,rice,2.0357,False,rice_basmati_1985_2022.pdf
+Sahiwal,1988,rice,1.731,False,rice_basmati_1985_2022.pdf
+Sahiwal,1989,rice,2.0219,False,rice_basmati_1985_2022.pdf
+Sahiwal,1990,rice,1.7172,False,rice_basmati_1985_2022.pdf
+Sahiwal,1991,rice,2.0219,False,rice_basmati_1985_2022.pdf
+Sahiwal,1992,rice,2.3127,False,rice_basmati_1985_2022.pdf
+Sahiwal,1993,rice,2.1742,False,rice_basmati_1985_2022.pdf
+Sahiwal,1994,rice,2.2711,False,rice_basmati_1985_2022.pdf
+Sahiwal,1995,rice,2.1603,False,rice_basmati_1985_2022.pdf
+Sahiwal,1996,rice,1.274,False,rice_basmati_1985_2022.pdf
+Sahiwal,1997,rice,1.6757,False,rice_basmati_1985_2022.pdf
+Sahiwal,1998,rice,1.8141,False,rice_basmati_1985_2022.pdf
+Sahiwal,1999,rice,2.285,False,rice_basmati_1985_2022.pdf
+Sahiwal,2000,rice,2.3404,False,rice_basmati_1985_2022.pdf
+Sahiwal,2001,rice,2.3958,False,rice_basmati_1985_2022.pdf
+Sahiwal,2002,rice,2.3127,False,rice_basmati_1985_2022.pdf
+Sahiwal,2003,rice,2.3958,False,rice_basmati_1985_2022.pdf
+Sahiwal,2004,rice,2.1326,False,rice_basmati_1985_2022.pdf
+Sahiwal,2005,rice,2.4373,False,rice_basmati_1985_2022.pdf
+Sahiwal,2006,rice,2.8805,False,rice_basmati_1985_2022.pdf
+Sahiwal,2007,rice,2.7004,False,rice_basmati_1985_2022.pdf
+Sahiwal,2008,rice,2.6312,False,rice_basmati_1985_2022.pdf
+Sahiwal,2009,rice,2.5343,False,rice_basmati_1985_2022.pdf
+Sahiwal,2010,rice,3.0189,False,rice_basmati_1985_2022.pdf
+Sahiwal,2011,rice,2.3958,False,rice_basmati_1985_2022.pdf
+Sahiwal,2012,rice,2.7974,False,rice_basmati_1985_2022.pdf
+Sahiwal,2013,rice,2.5066,False,rice_basmati_1985_2022.pdf
+Sahiwal,2014,rice,2.9635,False,rice_basmati_1985_2022.pdf
+Sahiwal,2015,rice,2.6727,False,rice_basmati_1985_2022.pdf
+Sahiwal,2016,rice,3.1159,False,rice_basmati_1985_2022.pdf
+Sahiwal,2017,rice,3.1297,False,rice_basmati_1985_2022.pdf
+Sahiwal,2018,rice,3.3375,False,rice_basmati_1985_2022.pdf
+Sahiwal,2019,rice,2.9359,False,rice_basmati_1985_2022.pdf
+Sahiwal,2020,rice,3.2947,False,rice_basmati_1985_2022.pdf
+Sahiwal,2021,rice,3.547,False,rice_basmati_1985_2022.pdf
+Sahiwal,2022,rice,4.0813,False,rice_basmati_2022_2025.pdf
+Sahiwal,2023,rice,4.2446,False,rice_basmati_2022_2025.pdf
+Sahiwal,2024,rice,3.9329,False,rice_basmati_2022_2025.pdf
+Sargodha,1985,rice,1.6618,False,rice_basmati_1985_2022.pdf
+Sargodha,1986,rice,1.6064,False,rice_basmati_1985_2022.pdf
+Sargodha,1987,rice,1.5095,False,rice_basmati_1985_2022.pdf
+Sargodha,1988,rice,1.7449,False,rice_basmati_1985_2022.pdf
+Sargodha,1989,rice,1.6757,False,rice_basmati_1985_2022.pdf
+Sargodha,1990,rice,1.6341,False,rice_basmati_1985_2022.pdf
+Sargodha,1991,rice,1.6341,False,rice_basmati_1985_2022.pdf
+Sargodha,1992,rice,1.6203,False,rice_basmati_1985_2022.pdf
+Sargodha,1993,rice,1.7726,False,rice_basmati_1985_2022.pdf
+Sargodha,1994,rice,1.8557,False,rice_basmati_1985_2022.pdf
+Sargodha,1995,rice,1.9665,False,rice_basmati_1985_2022.pdf
+Sargodha,1996,rice,1.7726,False,rice_basmati_1985_2022.pdf
+Sargodha,1997,rice,1.6341,False,rice_basmati_1985_2022.pdf
+Sargodha,1998,rice,1.8834,False,rice_basmati_1985_2022.pdf
+Sargodha,1999,rice,2.0496,False,rice_basmati_1985_2022.pdf
+Sargodha,2000,rice,1.7864,False,rice_basmati_1985_2022.pdf
+Sargodha,2001,rice,1.8972,False,rice_basmati_1985_2022.pdf
+Sargodha,2002,rice,1.9526,False,rice_basmati_1985_2022.pdf
+Sargodha,2003,rice,1.8834,False,rice_basmati_1985_2022.pdf
+Sargodha,2004,rice,2.3542,False,rice_basmati_1985_2022.pdf
+Sargodha,2005,rice,2.3542,False,rice_basmati_1985_2022.pdf
+Sargodha,2006,rice,2.4235,False,rice_basmati_1985_2022.pdf
+Sargodha,2007,rice,2.9359,False,rice_basmati_1985_2022.pdf
+Sargodha,2008,rice,2.4512,False,rice_basmati_1985_2022.pdf
+Sargodha,2009,rice,2.4927,False,rice_basmati_1985_2022.pdf
+Sargodha,2010,rice,2.3681,False,rice_basmati_1985_2022.pdf
+Sargodha,2011,rice,2.4927,False,rice_basmati_1985_2022.pdf
+Sargodha,2012,rice,2.3127,False,rice_basmati_1985_2022.pdf
+Sargodha,2013,rice,2.6173,False,rice_basmati_1985_2022.pdf
+Sargodha,2014,rice,2.5619,False,rice_basmati_1985_2022.pdf
+Sargodha,2015,rice,2.2019,False,rice_basmati_1985_2022.pdf
+Sargodha,2016,rice,2.4235,False,rice_basmati_1985_2022.pdf
+Sargodha,2017,rice,2.8528,False,rice_basmati_1985_2022.pdf
+Sargodha,2018,rice,2.4927,False,rice_basmati_1985_2022.pdf
+Sargodha,2019,rice,2.7143,False,rice_basmati_1985_2022.pdf
+Sargodha,2020,rice,2.6269,False,rice_basmati_1985_2022.pdf
+Sargodha,2021,rice,2.8198,False,rice_basmati_1985_2022.pdf
+Sargodha,2022,rice,2.7753,False,rice_basmati_2022_2025.pdf
+Sargodha,2023,rice,3.0424,False,rice_basmati_2022_2025.pdf
+Sargodha,2024,rice,2.7901,False,rice_basmati_2022_2025.pdf
+Sialkot,1985,rice,1.5233,False,rice_basmati_1985_2022.pdf
+Sialkot,1986,rice,1.4402,False,rice_basmati_1985_2022.pdf
+Sialkot,1987,rice,1.4818,False,rice_basmati_1985_2022.pdf
+Sialkot,1988,rice,1.5095,False,rice_basmati_1985_2022.pdf
+Sialkot,1989,rice,1.4679,False,rice_basmati_1985_2022.pdf
+Sialkot,1990,rice,1.5095,False,rice_basmati_1985_2022.pdf
+Sialkot,1991,rice,1.3571,False,rice_basmati_1985_2022.pdf
+Sialkot,1992,rice,1.4956,False,rice_basmati_1985_2022.pdf
+Sialkot,1993,rice,1.5372,False,rice_basmati_1985_2022.pdf
+Sialkot,1994,rice,1.7172,False,rice_basmati_1985_2022.pdf
+Sialkot,1995,rice,1.9803,False,rice_basmati_1985_2022.pdf
+Sialkot,1996,rice,2.0357,False,rice_basmati_1985_2022.pdf
+Sialkot,1997,rice,1.9111,False,rice_basmati_1985_2022.pdf
+Sialkot,1998,rice,2.0357,False,rice_basmati_1985_2022.pdf
+Sialkot,1999,rice,2.0773,False,rice_basmati_1985_2022.pdf
+Sialkot,2000,rice,2.1465,False,rice_basmati_1985_2022.pdf
+Sialkot,2001,rice,2.188,False,rice_basmati_1985_2022.pdf
+Sialkot,2002,rice,2.3404,False,rice_basmati_1985_2022.pdf
+Sialkot,2003,rice,2.5758,False,rice_basmati_1985_2022.pdf
+Sialkot,2004,rice,2.3404,False,rice_basmati_1985_2022.pdf
+Sialkot,2005,rice,2.5066,False,rice_basmati_1985_2022.pdf
+Sialkot,2006,rice,2.7143,False,rice_basmati_1985_2022.pdf
+Sialkot,2007,rice,2.8666,False,rice_basmati_1985_2022.pdf
+Sialkot,2008,rice,2.6173,False,rice_basmati_1985_2022.pdf
+Sialkot,2009,rice,3.0051,False,rice_basmati_1985_2022.pdf
+Sialkot,2010,rice,2.9774,False,rice_basmati_1985_2022.pdf
+Sialkot,2011,rice,2.7143,False,rice_basmati_1985_2022.pdf
+Sialkot,2012,rice,2.8943,False,rice_basmati_1985_2022.pdf
+Sialkot,2013,rice,2.4789,False,rice_basmati_1985_2022.pdf
+Sialkot,2014,rice,2.5481,False,rice_basmati_1985_2022.pdf
+Sialkot,2015,rice,2.6589,False,rice_basmati_1985_2022.pdf
+Sialkot,2016,rice,2.6866,False,rice_basmati_1985_2022.pdf
+Sialkot,2017,rice,2.8389,False,rice_basmati_1985_2022.pdf
+Sialkot,2018,rice,2.7143,False,rice_basmati_1985_2022.pdf
+Sialkot,2019,rice,2.7697,False,rice_basmati_1985_2022.pdf
+Sialkot,2020,rice,2.8347,False,rice_basmati_1985_2022.pdf
+Sialkot,2021,rice,2.1965,False,rice_basmati_1985_2022.pdf
+Sialkot,2022,rice,2.8792,False,rice_basmati_2022_2025.pdf
+Sialkot,2023,rice,2.7753,False,rice_basmati_2022_2025.pdf
+Sialkot,2024,rice,2.523,False,rice_basmati_2022_2025.pdf
+Bahawalnagar,1990,sugarcane,31.8194,False,sugarcane_1990_2022.pdf
+Bahawalnagar,1991,sugarcane,31.3582,False,sugarcane_1990_2022.pdf
+Bahawalnagar,1992,sugarcane,32.2805,False,sugarcane_1990_2022.pdf
+Bahawalnagar,1993,sugarcane,36.062,False,sugarcane_1990_2022.pdf
+Bahawalnagar,1994,sugarcane,39.1978,False,sugarcane_1990_2022.pdf
+Bahawalnagar,1995,sugarcane,41.5035,False,sugarcane_1990_2022.pdf
+Bahawalnagar,1996,sugarcane,32.7417,False,sugarcane_1990_2022.pdf
+Bahawalnagar,1997,sugarcane,46.484,False,sugarcane_1990_2022.pdf
+Bahawalnagar,1998,sugarcane,39.1978,False,sugarcane_1990_2022.pdf
+Bahawalnagar,1999,sugarcane,36.892,False,sugarcane_1990_2022.pdf
+Bahawalnagar,2000,sugarcane,39.8434,False,sugarcane_1990_2022.pdf
+Bahawalnagar,2001,sugarcane,41.5035,False,sugarcane_1990_2022.pdf
+Bahawalnagar,2002,sugarcane,42.6103,False,sugarcane_1990_2022.pdf
+Bahawalnagar,2003,sugarcane,46.2073,False,sugarcane_1990_2022.pdf
+Bahawalnagar,2004,sugarcane,45.1005,False,sugarcane_1990_2022.pdf
+Bahawalnagar,2005,sugarcane,39.5667,False,sugarcane_1990_2022.pdf
+Bahawalnagar,2006,sugarcane,50.7266,False,sugarcane_1990_2022.pdf
+Bahawalnagar,2007,sugarcane,45.6539,False,sugarcane_1990_2022.pdf
+Bahawalnagar,2008,sugarcane,46.8529,False,sugarcane_1990_2022.pdf
+Bahawalnagar,2009,sugarcane,49.712,False,sugarcane_1990_2022.pdf
+Bahawalnagar,2010,sugarcane,60.6874,False,sugarcane_1990_2022.pdf
+Bahawalnagar,2011,sugarcane,56.5371,False,sugarcane_1990_2022.pdf
+Bahawalnagar,2012,sugarcane,57.6438,False,sugarcane_1990_2022.pdf
+Bahawalnagar,2013,sugarcane,56.7215,False,sugarcane_1990_2022.pdf
+Bahawalnagar,2014,sugarcane,57.2749,False,sugarcane_1990_2022.pdf
+Bahawalnagar,2015,sugarcane,57.5516,False,sugarcane_1990_2022.pdf
+Bahawalnagar,2016,sugarcane,57.9205,False,sugarcane_1990_2022.pdf
+Bahawalnagar,2017,sugarcane,58.105,False,sugarcane_1990_2022.pdf
+Bahawalnagar,2018,sugarcane,61.4253,False,sugarcane_1990_2022.pdf
+Bahawalnagar,2019,sugarcane,62.9932,False,sugarcane_1990_2022.pdf
+Bahawalnagar,2020,sugarcane,74.0328,False,sugarcane_1990_2022.pdf
+Bahawalnagar,2021,sugarcane,66.5208,False,sugarcane_1990_2022.pdf
+Bahawalnagar,2022,sugarcane,71.5617,False,sugarcane_2022_2025.pdf
+Bahawalnagar,2023,sugarcane,75.9108,False,sugarcane_2022_2025.pdf
+Bahawalnagar,2024,sugarcane,75.4166,False,sugarcane_2022_2025.pdf
+Bahawalpur,1990,sugarcane,32.7417,False,sugarcane_1990_2022.pdf
+Bahawalpur,1991,sugarcane,32.1883,False,sugarcane_1990_2022.pdf
+Bahawalpur,1992,sugarcane,31.8194,False,sugarcane_1990_2022.pdf
+Bahawalpur,1993,sugarcane,40.8579,False,sugarcane_1990_2022.pdf
+Bahawalpur,1994,sugarcane,42.3336,False,sugarcane_1990_2022.pdf
+Bahawalpur,1995,sugarcane,43.7171,False,sugarcane_1990_2022.pdf
+Bahawalpur,1996,sugarcane,41.1346,False,sugarcane_1990_2022.pdf
+Bahawalpur,1997,sugarcane,53.2168,False,sugarcane_1990_2022.pdf
+Bahawalpur,1998,sugarcane,43.2559,False,sugarcane_1990_2022.pdf
+Bahawalpur,1999,sugarcane,40.489,False,sugarcane_1990_2022.pdf
+Bahawalpur,2000,sugarcane,41.5035,False,sugarcane_1990_2022.pdf
+Bahawalpur,2001,sugarcane,53.309,False,sugarcane_1990_2022.pdf
+Bahawalpur,2002,sugarcane,53.8624,False,sugarcane_1990_2022.pdf
+Bahawalpur,2003,sugarcane,59.6729,False,sugarcane_1990_2022.pdf
+Bahawalpur,2004,sugarcane,52.2022,False,sugarcane_1990_2022.pdf
+Bahawalpur,2005,sugarcane,53.4012,False,sugarcane_1990_2022.pdf
+Bahawalpur,2006,sugarcane,54.508,False,sugarcane_1990_2022.pdf
+Bahawalpur,2007,sugarcane,52.2022,False,sugarcane_1990_2022.pdf
+Bahawalpur,2008,sugarcane,51.6489,False,sugarcane_1990_2022.pdf
+Bahawalpur,2009,sugarcane,52.2022,False,sugarcane_1990_2022.pdf
+Bahawalpur,2010,sugarcane,66.4979,False,sugarcane_1990_2022.pdf
+Bahawalpur,2011,sugarcane,62.1631,False,sugarcane_1990_2022.pdf
+Bahawalpur,2012,sugarcane,61.7942,False,sugarcane_1990_2022.pdf
+Bahawalpur,2013,sugarcane,62.7165,False,sugarcane_1990_2022.pdf
+Bahawalpur,2014,sugarcane,61.7942,False,sugarcane_1990_2022.pdf
+Bahawalpur,2015,sugarcane,65.9445,False,sugarcane_1990_2022.pdf
+Bahawalpur,2016,sugarcane,68.2503,False,sugarcane_1990_2022.pdf
+Bahawalpur,2017,sugarcane,66.4057,False,sugarcane_1990_2022.pdf
+Bahawalpur,2018,sugarcane,61.8864,False,sugarcane_1990_2022.pdf
+Bahawalpur,2019,sugarcane,69.357,False,sugarcane_1990_2022.pdf
+Bahawalpur,2020,sugarcane,74.8235,False,sugarcane_1990_2022.pdf
+Bahawalpur,2021,sugarcane,64.1486,False,sugarcane_1990_2022.pdf
+Bahawalpur,2022,sugarcane,63.1601,False,sugarcane_2022_2025.pdf
+Bahawalpur,2023,sugarcane,74.6258,False,sugarcane_2022_2025.pdf
+Bahawalpur,2024,sugarcane,73.7362,False,sugarcane_2022_2025.pdf
+Dera Ghazi Khan,1990,sugarcane,29.4214,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,1991,sugarcane,29.6981,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,1992,sugarcane,29.9748,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,1993,sugarcane,39.29,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,1994,sugarcane,39.6589,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,1995,sugarcane,40.5812,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,1996,sugarcane,38.8289,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,1997,sugarcane,63.5465,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,1998,sugarcane,43.9015,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,1999,sugarcane,23.9798,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,2000,sugarcane,40.5812,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,2001,sugarcane,42.4258,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,2002,sugarcane,50.2654,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,2003,sugarcane,50.911,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,2004,sugarcane,53.1245,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,2005,sugarcane,53.4935,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,2006,sugarcane,55.0614,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,2007,sugarcane,49.8965,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,2008,sugarcane,49.9887,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,2009,sugarcane,53.9546,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,2010,sugarcane,56.7215,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,2011,sugarcane,57.6438,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,2012,sugarcane,56.2604,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,2013,sugarcane,57.1827,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,2014,sugarcane,56.5371,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,2015,sugarcane,61.333,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,2016,sugarcane,65.1145,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,2017,sugarcane,69.357,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,2018,sugarcane,81.2547,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,2019,sugarcane,76.6432,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,2020,sugarcane,66.9161,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,2021,sugarcane,76.1085,False,sugarcane_1990_2022.pdf
+Dera Ghazi Khan,2022,sugarcane,73.3409,False,sugarcane_2022_2025.pdf
+Dera Ghazi Khan,2023,sugarcane,80.5564,False,sugarcane_2022_2025.pdf
+Dera Ghazi Khan,2024,sugarcane,62.8636,False,sugarcane_2022_2025.pdf
+Faisalabad,1990,sugarcane,39.6589,False,sugarcane_1990_2022.pdf
+Faisalabad,1991,sugarcane,40.5812,False,sugarcane_1990_2022.pdf
+Faisalabad,1992,sugarcane,40.5812,False,sugarcane_1990_2022.pdf
+Faisalabad,1993,sugarcane,44.9161,False,sugarcane_1990_2022.pdf
+Faisalabad,1994,sugarcane,45.1928,False,sugarcane_1990_2022.pdf
+Faisalabad,1995,sugarcane,48.4208,False,sugarcane_1990_2022.pdf
+Faisalabad,1996,sugarcane,40.1201,False,sugarcane_1990_2022.pdf
+Faisalabad,1997,sugarcane,53.6779,False,sugarcane_1990_2022.pdf
+Faisalabad,1998,sugarcane,46.1151,False,sugarcane_1990_2022.pdf
+Faisalabad,1999,sugarcane,44.2705,False,sugarcane_1990_2022.pdf
+Faisalabad,2000,sugarcane,46.9451,False,sugarcane_1990_2022.pdf
+Faisalabad,2001,sugarcane,50.7266,False,sugarcane_1990_2022.pdf
+Faisalabad,2002,sugarcane,46.1151,False,sugarcane_1990_2022.pdf
+Faisalabad,2003,sugarcane,49.5276,False,sugarcane_1990_2022.pdf
+Faisalabad,2004,sugarcane,56.8137,False,sugarcane_1990_2022.pdf
+Faisalabad,2005,sugarcane,50.2654,False,sugarcane_1990_2022.pdf
+Faisalabad,2006,sugarcane,55.5225,False,sugarcane_1990_2022.pdf
+Faisalabad,2007,sugarcane,47.9597,False,sugarcane_1990_2022.pdf
+Faisalabad,2008,sugarcane,48.882,False,sugarcane_1990_2022.pdf
+Faisalabad,2009,sugarcane,48.6975,False,sugarcane_1990_2022.pdf
+Faisalabad,2010,sugarcane,52.2022,False,sugarcane_1990_2022.pdf
+Faisalabad,2011,sugarcane,51.6489,False,sugarcane_1990_2022.pdf
+Faisalabad,2012,sugarcane,51.8333,False,sugarcane_1990_2022.pdf
+Faisalabad,2013,sugarcane,53.0323,False,sugarcane_1990_2022.pdf
+Faisalabad,2014,sugarcane,54.0468,False,sugarcane_1990_2022.pdf
+Faisalabad,2015,sugarcane,54.8769,False,sugarcane_1990_2022.pdf
+Faisalabad,2016,sugarcane,57.3671,False,sugarcane_1990_2022.pdf
+Faisalabad,2017,sugarcane,56.9982,False,sugarcane_1990_2022.pdf
+Faisalabad,2018,sugarcane,63.5465,False,sugarcane_1990_2022.pdf
+Faisalabad,2019,sugarcane,65.2989,False,sugarcane_1990_2022.pdf
+Faisalabad,2020,sugarcane,73.8351,False,sugarcane_1990_2022.pdf
+Faisalabad,2021,sugarcane,68.2999,False,sugarcane_1990_2022.pdf
+Faisalabad,2022,sugarcane,70.0791,False,sugarcane_2022_2025.pdf
+Faisalabad,2023,sugarcane,76.8004,False,sugarcane_2022_2025.pdf
+Faisalabad,2024,sugarcane,72.8467,False,sugarcane_2022_2025.pdf
+Gujranwala,1990,sugarcane,42.2414,False,sugarcane_1990_2022.pdf
+Gujranwala,1991,sugarcane,42.0569,False,sugarcane_1990_2022.pdf
+Gujranwala,1992,sugarcane,40.9502,False,sugarcane_1990_2022.pdf
+Gujranwala,1993,sugarcane,37.261,False,sugarcane_1990_2022.pdf
+Gujranwala,1994,sugarcane,41.5035,False,sugarcane_1990_2022.pdf
+Gujranwala,1995,sugarcane,41.5035,False,sugarcane_1990_2022.pdf
+Gujranwala,1996,sugarcane,39.9356,False,sugarcane_1990_2022.pdf
+Gujranwala,1997,sugarcane,40.1201,False,sugarcane_1990_2022.pdf
+Gujranwala,1998,sugarcane,39.5667,False,sugarcane_1990_2022.pdf
+Gujranwala,1999,sugarcane,37.8143,False,sugarcane_1990_2022.pdf
+Gujranwala,2000,sugarcane,37.8143,False,sugarcane_1990_2022.pdf
+Gujranwala,2001,sugarcane,41.5035,False,sugarcane_1990_2022.pdf
+Gujranwala,2002,sugarcane,34.4941,False,sugarcane_1990_2022.pdf
+Gujranwala,2003,sugarcane,33.2028,False,sugarcane_1990_2022.pdf
+Gujranwala,2004,sugarcane,39.3823,False,sugarcane_1990_2022.pdf
+Gujranwala,2005,sugarcane,34.7708,False,sugarcane_1990_2022.pdf
+Gujranwala,2006,sugarcane,36.6154,False,sugarcane_1990_2022.pdf
+Gujranwala,2007,sugarcane,38.2755,False,sugarcane_1990_2022.pdf
+Gujranwala,2008,sugarcane,37.8143,False,sugarcane_1990_2022.pdf
+Gujranwala,2009,sugarcane,37.261,False,sugarcane_1990_2022.pdf
+Gujranwala,2010,sugarcane,48.0519,False,sugarcane_1990_2022.pdf
+Gujranwala,2011,sugarcane,47.9597,False,sugarcane_1990_2022.pdf
+Gujranwala,2012,sugarcane,47.0374,False,sugarcane_1990_2022.pdf
+Gujranwala,2013,sugarcane,46.2995,False,sugarcane_1990_2022.pdf
+Gujranwala,2014,sugarcane,39.0133,False,sugarcane_1990_2022.pdf
+Gujranwala,2015,sugarcane,37.1687,False,sugarcane_1990_2022.pdf
+Gujranwala,2016,sugarcane,38.6444,False,sugarcane_1990_2022.pdf
+Gujranwala,2017,sugarcane,39.6589,False,sugarcane_1990_2022.pdf
+Gujranwala,2018,sugarcane,45.4694,False,sugarcane_1990_2022.pdf
+Gujranwala,2019,sugarcane,54.0468,False,sugarcane_1990_2022.pdf
+Gujranwala,2020,sugarcane,58.5146,False,sugarcane_1990_2022.pdf
+Gujranwala,2021,sugarcane,57.9215,False,sugarcane_1990_2022.pdf
+Gujranwala,2022,sugarcane,55.3516,False,sugarcane_2022_2025.pdf
+Gujranwala,2023,sugarcane,52.584,False,sugarcane_2022_2025.pdf
+Gujranwala,2024,sugarcane,59.503,False,sugarcane_2022_2025.pdf
+Jhang,1990,sugarcane,37.7221,False,sugarcane_1990_2022.pdf
+Jhang,1991,sugarcane,35.7853,False,sugarcane_1990_2022.pdf
+Jhang,1992,sugarcane,35.9697,False,sugarcane_1990_2022.pdf
+Jhang,1993,sugarcane,37.7221,False,sugarcane_1990_2022.pdf
+Jhang,1994,sugarcane,40.5812,False,sugarcane_1990_2022.pdf
+Jhang,1995,sugarcane,41.8725,False,sugarcane_1990_2022.pdf
+Jhang,1996,sugarcane,38.8289,False,sugarcane_1990_2022.pdf
+Jhang,1997,sugarcane,41.8725,False,sugarcane_1990_2022.pdf
+Jhang,1998,sugarcane,40.489,False,sugarcane_1990_2022.pdf
+Jhang,1999,sugarcane,39.6589,False,sugarcane_1990_2022.pdf
+Jhang,2000,sugarcane,43.6248,False,sugarcane_1990_2022.pdf
+Jhang,2001,sugarcane,51.6489,False,sugarcane_1990_2022.pdf
+Jhang,2002,sugarcane,45.285,False,sugarcane_1990_2022.pdf
+Jhang,2003,sugarcane,47.2218,False,sugarcane_1990_2022.pdf
+Jhang,2004,sugarcane,49.2509,False,sugarcane_1990_2022.pdf
+Jhang,2005,sugarcane,46.0228,False,sugarcane_1990_2022.pdf
+Jhang,2006,sugarcane,51.1877,False,sugarcane_1990_2022.pdf
+Jhang,2007,sugarcane,44.8238,False,sugarcane_1990_2022.pdf
+Jhang,2008,sugarcane,47.0374,False,sugarcane_1990_2022.pdf
+Jhang,2009,sugarcane,49.8043,False,sugarcane_1990_2022.pdf
+Jhang,2010,sugarcane,55.1536,False,sugarcane_1990_2022.pdf
+Jhang,2011,sugarcane,53.7702,False,sugarcane_1990_2022.pdf
+Jhang,2012,sugarcane,54.8769,False,sugarcane_1990_2022.pdf
+Jhang,2013,sugarcane,57.6438,False,sugarcane_1990_2022.pdf
+Jhang,2014,sugarcane,56.0759,False,sugarcane_1990_2022.pdf
+Jhang,2015,sugarcane,54.4158,False,sugarcane_1990_2022.pdf
+Jhang,2016,sugarcane,61.1486,False,sugarcane_1990_2022.pdf
+Jhang,2017,sugarcane,59.304,False,sugarcane_1990_2022.pdf
+Jhang,2018,sugarcane,60.5029,False,sugarcane_1990_2022.pdf
+Jhang,2019,sugarcane,63.5465,False,sugarcane_1990_2022.pdf
+Jhang,2020,sugarcane,66.6196,False,sugarcane_1990_2022.pdf
+Jhang,2021,sugarcane,76.0096,False,sugarcane_1990_2022.pdf
+Jhang,2022,sugarcane,71.5617,False,sugarcane_2022_2025.pdf
+Jhang,2023,sugarcane,76.5038,False,sugarcane_2022_2025.pdf
+Jhang,2024,sugarcane,71.5617,False,sugarcane_2022_2025.pdf
+Lahore,1990,sugarcane,32.3728,False,sugarcane_1990_2022.pdf
+Lahore,1991,sugarcane,29.9748,False,sugarcane_1990_2022.pdf
+Lahore,1992,sugarcane,30.4359,False,sugarcane_1990_2022.pdf
+Lahore,1993,sugarcane,39.1978,False,sugarcane_1990_2022.pdf
+Lahore,1994,sugarcane,41.5035,False,sugarcane_1990_2022.pdf
+Lahore,1995,sugarcane,41.5958,False,sugarcane_1990_2022.pdf
+Lahore,1996,sugarcane,38.7366,False,sugarcane_1990_2022.pdf
+Lahore,1997,sugarcane,39.9356,False,sugarcane_1990_2022.pdf
+Lahore,1998,sugarcane,39.4745,False,sugarcane_1990_2022.pdf
+Lahore,1999,sugarcane,37.8143,False,sugarcane_1990_2022.pdf
+Lahore,2000,sugarcane,37.9066,False,sugarcane_1990_2022.pdf
+Lahore,2001,sugarcane,38.2755,False,sugarcane_1990_2022.pdf
+Lahore,2002,sugarcane,32.2805,False,sugarcane_1990_2022.pdf
+Lahore,2003,sugarcane,34.5863,False,sugarcane_1990_2022.pdf
+Lahore,2004,sugarcane,47.4063,False,sugarcane_1990_2022.pdf
+Lahore,2005,sugarcane,47.9597,False,sugarcane_1990_2022.pdf
+Lahore,2006,sugarcane,41.0424,False,sugarcane_1990_2022.pdf
+Lahore,2007,sugarcane,43.3481,False,sugarcane_1990_2022.pdf
+Lahore,2008,sugarcane,43.6248,False,sugarcane_1990_2022.pdf
+Lahore,2009,sugarcane,42.887,False,sugarcane_1990_2022.pdf
+Lahore,2010,sugarcane,44.2705,False,sugarcane_1990_2022.pdf
+Lahore,2011,sugarcane,45.1928,False,sugarcane_1990_2022.pdf
+Lahore,2012,sugarcane,45.4694,False,sugarcane_1990_2022.pdf
+Lahore,2013,sugarcane,47.0374,False,sugarcane_1990_2022.pdf
+Lahore,2014,sugarcane,50.1732,False,sugarcane_1990_2022.pdf
+Lahore,2015,sugarcane,48.882,False,sugarcane_1990_2022.pdf
+Lahore,2016,sugarcane,50.8188,False,sugarcane_1990_2022.pdf
+Lahore,2017,sugarcane,50.1732,False,sugarcane_1990_2022.pdf
+Lahore,2018,sugarcane,49.8043,False,sugarcane_1990_2022.pdf
+Lahore,2019,sugarcane,49.9887,False,sugarcane_1990_2022.pdf
+Lahore,2020,sugarcane,64.2474,False,sugarcane_1990_2022.pdf
+Lahore,2021,sugarcane,60.9856,False,sugarcane_1990_2022.pdf
+Lahore,2022,sugarcane,59.8983,False,sugarcane_2022_2025.pdf
+Multan,1990,sugarcane,31.9116,False,sugarcane_1990_2022.pdf
+Multan,1991,sugarcane,30.067,False,sugarcane_1990_2022.pdf
+Multan,1992,sugarcane,30.1592,False,sugarcane_1990_2022.pdf
+Multan,1993,sugarcane,35.6931,False,sugarcane_1990_2022.pdf
+Multan,1994,sugarcane,36.7076,False,sugarcane_1990_2022.pdf
+Multan,1995,sugarcane,39.1978,False,sugarcane_1990_2022.pdf
+Multan,1996,sugarcane,35.9697,False,sugarcane_1990_2022.pdf
+Multan,1997,sugarcane,47.9597,False,sugarcane_1990_2022.pdf
+Multan,1998,sugarcane,43.3481,False,sugarcane_1990_2022.pdf
+Multan,1999,sugarcane,40.3968,False,sugarcane_1990_2022.pdf
+Multan,2000,sugarcane,39.4745,False,sugarcane_1990_2022.pdf
+Multan,2001,sugarcane,43.3481,False,sugarcane_1990_2022.pdf
+Multan,2002,sugarcane,57.3671,False,sugarcane_1990_2022.pdf
+Multan,2003,sugarcane,64.0077,False,sugarcane_1990_2022.pdf
+Multan,2004,sugarcane,41.4113,False,sugarcane_1990_2022.pdf
+Multan,2005,sugarcane,43.3481,False,sugarcane_1990_2022.pdf
+Multan,2006,sugarcane,43.6248,False,sugarcane_1990_2022.pdf
+Multan,2007,sugarcane,43.9015,False,sugarcane_1990_2022.pdf
+Multan,2008,sugarcane,42.887,False,sugarcane_1990_2022.pdf
+Multan,2009,sugarcane,39.6589,False,sugarcane_1990_2022.pdf
+Multan,2010,sugarcane,49.6198,False,sugarcane_1990_2022.pdf
+Multan,2011,sugarcane,50.7266,False,sugarcane_1990_2022.pdf
+Multan,2012,sugarcane,51.0955,False,sugarcane_1990_2022.pdf
+Multan,2013,sugarcane,49.2509,False,sugarcane_1990_2022.pdf
+Multan,2014,sugarcane,49.0664,False,sugarcane_1990_2022.pdf
+Multan,2015,sugarcane,50.7266,False,sugarcane_1990_2022.pdf
+Multan,2016,sugarcane,54.1391,False,sugarcane_1990_2022.pdf
+Multan,2017,sugarcane,52.8479,False,sugarcane_1990_2022.pdf
+Multan,2018,sugarcane,55.707,False,sugarcane_1990_2022.pdf
+Multan,2019,sugarcane,52.7556,False,sugarcane_1990_2022.pdf
+Multan,2020,sugarcane,67.1138,False,sugarcane_1990_2022.pdf
+Multan,2021,sugarcane,66.7185,False,sugarcane_1990_2022.pdf
+Multan,2022,sugarcane,64.2474,False,sugarcane_2022_2025.pdf
+Multan,2023,sugarcane,67.9046,False,sugarcane_2022_2025.pdf
+Multan,2024,sugarcane,57.9215,False,sugarcane_2022_2025.pdf
+Okara,1990,sugarcane,37.9988,False,sugarcane_1990_2022.pdf
+Okara,1991,sugarcane,39.6589,False,sugarcane_1990_2022.pdf
+Okara,1992,sugarcane,39.6589,False,sugarcane_1990_2022.pdf
+Okara,1993,sugarcane,47.1296,False,sugarcane_1990_2022.pdf
+Okara,1994,sugarcane,48.4208,False,sugarcane_1990_2022.pdf
+Okara,1995,sugarcane,48.882,False,sugarcane_1990_2022.pdf
+Okara,1996,sugarcane,45.8384,False,sugarcane_1990_2022.pdf
+Okara,1997,sugarcane,52.0178,False,sugarcane_1990_2022.pdf
+Okara,1998,sugarcane,51.6489,False,sugarcane_1990_2022.pdf
+Okara,1999,sugarcane,47.0374,False,sugarcane_1990_2022.pdf
+Okara,2000,sugarcane,50.2654,False,sugarcane_1990_2022.pdf
+Okara,2001,sugarcane,53.4935,False,sugarcane_1990_2022.pdf
+Okara,2002,sugarcane,48.4208,False,sugarcane_1990_2022.pdf
+Okara,2003,sugarcane,48.4208,False,sugarcane_1990_2022.pdf
+Okara,2004,sugarcane,50.7266,False,sugarcane_1990_2022.pdf
+Okara,2005,sugarcane,46.7607,False,sugarcane_1990_2022.pdf
+Okara,2006,sugarcane,46.3917,False,sugarcane_1990_2022.pdf
+Okara,2007,sugarcane,41.4113,False,sugarcane_1990_2022.pdf
+Okara,2008,sugarcane,45.6539,False,sugarcane_1990_2022.pdf
+Okara,2009,sugarcane,46.484,False,sugarcane_1990_2022.pdf
+Okara,2010,sugarcane,48.882,False,sugarcane_1990_2022.pdf
+Okara,2011,sugarcane,49.3431,False,sugarcane_1990_2022.pdf
+Okara,2012,sugarcane,49.1586,False,sugarcane_1990_2022.pdf
+Okara,2013,sugarcane,48.1441,False,sugarcane_1990_2022.pdf
+Okara,2014,sugarcane,47.4985,False,sugarcane_1990_2022.pdf
+Okara,2015,sugarcane,47.0374,False,sugarcane_1990_2022.pdf
+Okara,2016,sugarcane,52.7556,False,sugarcane_1990_2022.pdf
+Okara,2017,sugarcane,49.8965,False,sugarcane_1990_2022.pdf
+Okara,2018,sugarcane,56.5371,False,sugarcane_1990_2022.pdf
+Okara,2019,sugarcane,62.0709,False,sugarcane_1990_2022.pdf
+Okara,2020,sugarcane,61.5787,False,sugarcane_1990_2022.pdf
+Okara,2021,sugarcane,77.0969,False,sugarcane_1990_2022.pdf
+Okara,2022,sugarcane,101.5109,False,sugarcane_2022_2025.pdf
+Okara,2023,sugarcane,101.412,False,sugarcane_2022_2025.pdf
+Okara,2024,sugarcane,102.4005,False,sugarcane_2022_2025.pdf
+Rahim Yar Khan,1990,sugarcane,34.1251,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,1991,sugarcane,33.664,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,1992,sugarcane,33.664,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,1993,sugarcane,36.9843,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,1994,sugarcane,40.5812,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,1995,sugarcane,43.3481,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,1996,sugarcane,32.2805,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,1997,sugarcane,42.2414,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,1998,sugarcane,40.5812,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,1999,sugarcane,38.2755,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,2000,sugarcane,40.8579,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,2001,sugarcane,52.11,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,2002,sugarcane,60.5029,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,2003,sugarcane,64.5611,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,2004,sugarcane,63.1776,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,2005,sugarcane,55.2458,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,2006,sugarcane,65.0222,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,2007,sugarcane,64.3766,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,2008,sugarcane,60.0418,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,2009,sugarcane,65.6678,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,2010,sugarcane,69.1726,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,2011,sugarcane,71.4783,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,2012,sugarcane,74.2452,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,2013,sugarcane,74.7064,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,2014,sugarcane,74.4297,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,2015,sugarcane,76.3665,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,2016,sugarcane,78.7645,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,2017,sugarcane,77.75,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,2018,sugarcane,68.8959,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,2019,sugarcane,75.4442,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,2020,sugarcane,77.9865,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,2021,sugarcane,87.5741,False,sugarcane_1990_2022.pdf
+Rahim Yar Khan,2022,sugarcane,80.8529,False,sugarcane_2022_2025.pdf
+Rahim Yar Khan,2023,sugarcane,91.5278,False,sugarcane_2022_2025.pdf
+Rahim Yar Khan,2024,sugarcane,82.4344,False,sugarcane_2022_2025.pdf
+Rawalpindi,1991,sugarcane,24.7177,False,sugarcane_1990_2022.pdf
+Rawalpindi,1992,sugarcane,21.0285,False,sugarcane_1990_2022.pdf
+Rawalpindi,1994,sugarcane,34.5863,False,sugarcane_1990_2022.pdf
+Sahiwal,1990,sugarcane,39.5667,False,sugarcane_1990_2022.pdf
+Sahiwal,1991,sugarcane,37.8143,False,sugarcane_1990_2022.pdf
+Sahiwal,1992,sugarcane,39.1056,False,sugarcane_1990_2022.pdf
+Sahiwal,1993,sugarcane,43.5326,False,sugarcane_1990_2022.pdf
+Sahiwal,1994,sugarcane,44.2705,False,sugarcane_1990_2022.pdf
+Sahiwal,1995,sugarcane,45.1928,False,sugarcane_1990_2022.pdf
+Sahiwal,1996,sugarcane,42.887,False,sugarcane_1990_2022.pdf
+Sahiwal,1997,sugarcane,48.2363,False,sugarcane_1990_2022.pdf
+Sahiwal,1998,sugarcane,42.887,False,sugarcane_1990_2022.pdf
+Sahiwal,1999,sugarcane,40.1201,False,sugarcane_1990_2022.pdf
+Sahiwal,2000,sugarcane,46.7607,False,sugarcane_1990_2022.pdf
+Sahiwal,2001,sugarcane,50.7266,False,sugarcane_1990_2022.pdf
+Sahiwal,2002,sugarcane,33.5718,False,sugarcane_1990_2022.pdf
+Sahiwal,2003,sugarcane,43.7171,False,sugarcane_1990_2022.pdf
+Sahiwal,2004,sugarcane,40.489,False,sugarcane_1990_2022.pdf
+Sahiwal,2005,sugarcane,40.1201,False,sugarcane_1990_2022.pdf
+Sahiwal,2006,sugarcane,40.3968,False,sugarcane_1990_2022.pdf
+Sahiwal,2007,sugarcane,41.5035,False,sugarcane_1990_2022.pdf
+Sahiwal,2008,sugarcane,41.1346,False,sugarcane_1990_2022.pdf
+Sahiwal,2009,sugarcane,39.6589,False,sugarcane_1990_2022.pdf
+Sahiwal,2010,sugarcane,41.5035,False,sugarcane_1990_2022.pdf
+Sahiwal,2011,sugarcane,47.4985,False,sugarcane_1990_2022.pdf
+Sahiwal,2012,sugarcane,47.2218,False,sugarcane_1990_2022.pdf
+Sahiwal,2013,sugarcane,47.9597,False,sugarcane_1990_2022.pdf
+Sahiwal,2014,sugarcane,48.2363,False,sugarcane_1990_2022.pdf
+Sahiwal,2015,sugarcane,49.3431,False,sugarcane_1990_2022.pdf
+Sahiwal,2016,sugarcane,52.8479,False,sugarcane_1990_2022.pdf
+Sahiwal,2017,sugarcane,54.0468,False,sugarcane_1990_2022.pdf
+Sahiwal,2018,sugarcane,59.2117,False,sugarcane_1990_2022.pdf
+Sahiwal,2019,sugarcane,62.0709,False,sugarcane_1990_2022.pdf
+Sahiwal,2020,sugarcane,65.5323,False,sugarcane_1990_2022.pdf
+Sahiwal,2021,sugarcane,58.8111,False,sugarcane_1990_2022.pdf
+Sahiwal,2022,sugarcane,63.5555,False,sugarcane_2022_2025.pdf
+Sahiwal,2023,sugarcane,67.608,False,sugarcane_2022_2025.pdf
+Sahiwal,2024,sugarcane,70.3756,False,sugarcane_2022_2025.pdf
+Sargodha,1990,sugarcane,39.6589,False,sugarcane_1990_2022.pdf
+Sargodha,1991,sugarcane,42.4258,False,sugarcane_1990_2022.pdf
+Sargodha,1992,sugarcane,39.6589,False,sugarcane_1990_2022.pdf
+Sargodha,1993,sugarcane,44.4549,False,sugarcane_1990_2022.pdf
+Sargodha,1994,sugarcane,44.7316,False,sugarcane_1990_2022.pdf
+Sargodha,1995,sugarcane,44.7316,False,sugarcane_1990_2022.pdf
+Sargodha,1996,sugarcane,39.1978,False,sugarcane_1990_2022.pdf
+Sargodha,1997,sugarcane,45.3772,False,sugarcane_1990_2022.pdf
+Sargodha,1998,sugarcane,40.5812,False,sugarcane_1990_2022.pdf
+Sargodha,1999,sugarcane,39.6589,False,sugarcane_1990_2022.pdf
+Sargodha,2000,sugarcane,42.0569,False,sugarcane_1990_2022.pdf
+Sargodha,2001,sugarcane,46.1151,False,sugarcane_1990_2022.pdf
+Sargodha,2002,sugarcane,37.8143,False,sugarcane_1990_2022.pdf
+Sargodha,2003,sugarcane,40.1201,False,sugarcane_1990_2022.pdf
+Sargodha,2004,sugarcane,48.4208,False,sugarcane_1990_2022.pdf
+Sargodha,2005,sugarcane,40.1201,False,sugarcane_1990_2022.pdf
+Sargodha,2006,sugarcane,50.6343,False,sugarcane_1990_2022.pdf
+Sargodha,2007,sugarcane,46.6684,False,sugarcane_1990_2022.pdf
+Sargodha,2008,sugarcane,45.1928,False,sugarcane_1990_2022.pdf
+Sargodha,2009,sugarcane,46.5762,False,sugarcane_1990_2022.pdf
+Sargodha,2010,sugarcane,56.8137,False,sugarcane_1990_2022.pdf
+Sargodha,2011,sugarcane,55.0614,False,sugarcane_1990_2022.pdf
+Sargodha,2012,sugarcane,50.7266,False,sugarcane_1990_2022.pdf
+Sargodha,2013,sugarcane,50.2654,False,sugarcane_1990_2022.pdf
+Sargodha,2014,sugarcane,49.3431,False,sugarcane_1990_2022.pdf
+Sargodha,2015,sugarcane,49.6198,False,sugarcane_1990_2022.pdf
+Sargodha,2016,sugarcane,53.6779,False,sugarcane_1990_2022.pdf
+Sargodha,2017,sugarcane,57.1827,False,sugarcane_1990_2022.pdf
+Sargodha,2018,sugarcane,55.7992,False,sugarcane_1990_2022.pdf
+Sargodha,2019,sugarcane,59.3962,False,sugarcane_1990_2022.pdf
+Sargodha,2020,sugarcane,77.4922,False,sugarcane_1990_2022.pdf
+Sargodha,2021,sugarcane,73.5386,False,sugarcane_1990_2022.pdf
+Sargodha,2022,sugarcane,62.7648,False,sugarcane_2022_2025.pdf
+Sargodha,2023,sugarcane,73.0444,False,sugarcane_2022_2025.pdf
+Sargodha,2024,sugarcane,67.1138,False,sugarcane_2022_2025.pdf
+Sialkot,1990,sugarcane,36.7076,False,sugarcane_1990_2022.pdf
+Sialkot,1991,sugarcane,38.8289,False,sugarcane_1990_2022.pdf
+Sialkot,1992,sugarcane,38.9211,False,sugarcane_1990_2022.pdf
+Sialkot,1993,sugarcane,37.7221,False,sugarcane_1990_2022.pdf
+Sialkot,1994,sugarcane,45.0083,False,sugarcane_1990_2022.pdf
+Sialkot,1995,sugarcane,47.4985,False,sugarcane_1990_2022.pdf
+Sialkot,1996,sugarcane,45.6539,False,sugarcane_1990_2022.pdf
+Sialkot,1997,sugarcane,51.9255,False,sugarcane_1990_2022.pdf
+Sialkot,1998,sugarcane,44.9161,False,sugarcane_1990_2022.pdf
+Sialkot,1999,sugarcane,42.4258,False,sugarcane_1990_2022.pdf
+Sialkot,2000,sugarcane,43.6248,False,sugarcane_1990_2022.pdf
+Sialkot,2001,sugarcane,45.1928,False,sugarcane_1990_2022.pdf
+Sialkot,2002,sugarcane,28.9603,False,sugarcane_1990_2022.pdf
+Sialkot,2003,sugarcane,29.9748,False,sugarcane_1990_2022.pdf
+Sialkot,2004,sugarcane,36.4309,False,sugarcane_1990_2022.pdf
+Sialkot,2005,sugarcane,36.7998,False,sugarcane_1990_2022.pdf
+Sialkot,2006,sugarcane,28.868,False,sugarcane_1990_2022.pdf
+Sialkot,2007,sugarcane,30.2515,False,sugarcane_1990_2022.pdf
+Sialkot,2008,sugarcane,29.6981,False,sugarcane_1990_2022.pdf
+Sialkot,2009,sugarcane,29.6059,False,sugarcane_1990_2022.pdf
+Sialkot,2010,sugarcane,31.3582,False,sugarcane_1990_2022.pdf
+Sialkot,2011,sugarcane,32.7417,False,sugarcane_1990_2022.pdf
+Sialkot,2012,sugarcane,33.2028,False,sugarcane_1990_2022.pdf
+Sialkot,2013,sugarcane,32.7417,False,sugarcane_1990_2022.pdf
+Sialkot,2014,sugarcane,32.2805,False,sugarcane_1990_2022.pdf
+Sialkot,2015,sugarcane,30.4359,False,sugarcane_1990_2022.pdf
+Sialkot,2016,sugarcane,32.0961,False,sugarcane_1990_2022.pdf
+Sialkot,2017,sugarcane,35.0474,False,sugarcane_1990_2022.pdf
+Sialkot,2018,sugarcane,41.4113,False,sugarcane_1990_2022.pdf
+Sialkot,2019,sugarcane,42.3336,False,sugarcane_1990_2022.pdf
+Sialkot,2020,sugarcane,61.7763,False,sugarcane_1990_2022.pdf
+Sialkot,2021,sugarcane,53.2759,False,sugarcane_1990_2022.pdf
+Sialkot,2022,sugarcane,58.1192,False,sugarcane_2022_2025.pdf
+Sialkot,2023,sugarcane,60.7879,False,sugarcane_2022_2025.pdf
+Sialkot,2024,sugarcane,57.7238,False,sugarcane_2022_2025.pdf
+Bahawalnagar,1991,wheat,1.7155,False,wheat_1991_2022.pdf
+Bahawalnagar,1992,wheat,1.7524,False,wheat_1991_2022.pdf
+Bahawalnagar,1993,wheat,1.8446,False,wheat_1991_2022.pdf
+Bahawalnagar,1994,wheat,1.7985,False,wheat_1991_2022.pdf
+Bahawalnagar,1995,wheat,2.2412,False,wheat_1991_2022.pdf
+Bahawalnagar,1996,wheat,2.0844,False,wheat_1991_2022.pdf
+Bahawalnagar,1997,wheat,1.9645,False,wheat_1991_2022.pdf
+Bahawalnagar,1998,wheat,2.1582,False,wheat_1991_2022.pdf
+Bahawalnagar,1999,wheat,2.0291,False,wheat_1991_2022.pdf
+Bahawalnagar,2000,wheat,2.4994,False,wheat_1991_2022.pdf
+Bahawalnagar,2001,wheat,2.3334,False,wheat_1991_2022.pdf
+Bahawalnagar,2002,wheat,2.1582,False,wheat_1991_2022.pdf
+Bahawalnagar,2003,wheat,2.4625,False,wheat_1991_2022.pdf
+Bahawalnagar,2004,wheat,2.564,False,wheat_1991_2022.pdf
+Bahawalnagar,2005,wheat,2.7116,False,wheat_1991_2022.pdf
+Bahawalnagar,2006,wheat,2.481,False,wheat_1991_2022.pdf
+Bahawalnagar,2007,wheat,3.0251,False,wheat_1991_2022.pdf
+Bahawalnagar,2008,wheat,2.564,False,wheat_1991_2022.pdf
+Bahawalnagar,2009,wheat,2.8591,False,wheat_1991_2022.pdf
+Bahawalnagar,2010,wheat,2.9975,False,wheat_1991_2022.pdf
+Bahawalnagar,2011,wheat,3.1266,False,wheat_1991_2022.pdf
+Bahawalnagar,2012,wheat,2.9421,False,wheat_1991_2022.pdf
+Bahawalnagar,2013,wheat,2.9883,False,wheat_1991_2022.pdf
+Bahawalnagar,2014,wheat,3.0344,False,wheat_1991_2022.pdf
+Bahawalnagar,2015,wheat,3.145,False,wheat_1991_2022.pdf
+Bahawalnagar,2016,wheat,3.0528,False,wheat_1991_2022.pdf
+Bahawalnagar,2017,wheat,3.2649,False,wheat_1991_2022.pdf
+Bahawalnagar,2018,wheat,3.0713,False,wheat_1991_2022.pdf
+Bahawalnagar,2019,wheat,3.2465,False,wheat_1991_2022.pdf
+Bahawalnagar,2020,wheat,3.7169,False,wheat_1991_2022.pdf
+Bahawalnagar,2021,wheat,3.7165,False,wheat_1991_2022.pdf
+Bahawalnagar,2022,wheat,3.5583,False,wheat_1991_2022.pdf
+Bahawalnagar,2023,wheat,3.6967,False,wheat_2022_2025.pdf
+Bahawalnagar,2024,wheat,3.8351,False,wheat_2022_2025.pdf
+Bahawalnagar,2025,wheat,3.5781,False,wheat_2022_2025.pdf
+Bahawalpur,1991,wheat,1.7616,False,wheat_1991_2022.pdf
+Bahawalpur,1992,wheat,2.0567,False,wheat_1991_2022.pdf
+Bahawalpur,1993,wheat,2.2135,False,wheat_1991_2022.pdf
+Bahawalpur,1994,wheat,1.8999,False,wheat_1991_2022.pdf
+Bahawalpur,1995,wheat,2.0844,False,wheat_1991_2022.pdf
+Bahawalpur,1996,wheat,1.9645,False,wheat_1991_2022.pdf
+Bahawalpur,1997,wheat,2.3795,False,wheat_1991_2022.pdf
+Bahawalpur,1998,wheat,2.1951,False,wheat_1991_2022.pdf
+Bahawalpur,1999,wheat,2.3242,False,wheat_1991_2022.pdf
+Bahawalpur,2000,wheat,2.8499,False,wheat_1991_2022.pdf
+Bahawalpur,2001,wheat,2.4349,False,wheat_1991_2022.pdf
+Bahawalpur,2002,wheat,2.3611,False,wheat_1991_2022.pdf
+Bahawalpur,2003,wheat,2.6931,False,wheat_1991_2022.pdf
+Bahawalpur,2004,wheat,2.3611,False,wheat_1991_2022.pdf
+Bahawalpur,2005,wheat,2.7208,False,wheat_1991_2022.pdf
+Bahawalpur,2006,wheat,2.5824,False,wheat_1991_2022.pdf
+Bahawalpur,2007,wheat,2.9145,False,wheat_1991_2022.pdf
+Bahawalpur,2008,wheat,2.5824,False,wheat_1991_2022.pdf
+Bahawalpur,2009,wheat,2.9975,False,wheat_1991_2022.pdf
+Bahawalpur,2010,wheat,2.8222,False,wheat_1991_2022.pdf
+Bahawalpur,2011,wheat,3.145,False,wheat_1991_2022.pdf
+Bahawalpur,2012,wheat,3.1912,False,wheat_1991_2022.pdf
+Bahawalpur,2013,wheat,2.9975,False,wheat_1991_2022.pdf
+Bahawalpur,2014,wheat,3.0251,False,wheat_1991_2022.pdf
+Bahawalpur,2015,wheat,3.0436,False,wheat_1991_2022.pdf
+Bahawalpur,2016,wheat,3.2281,False,wheat_1991_2022.pdf
+Bahawalpur,2017,wheat,3.4033,False,wheat_1991_2022.pdf
+Bahawalpur,2018,wheat,3.2188,False,wheat_1991_2022.pdf
+Bahawalpur,2019,wheat,3.0159,False,wheat_1991_2022.pdf
+Bahawalpur,2020,wheat,3.3111,False,wheat_1991_2022.pdf
+Bahawalpur,2021,wheat,3.331,False,wheat_1991_2022.pdf
+Bahawalpur,2022,wheat,3.5583,False,wheat_1991_2022.pdf
+Bahawalpur,2023,wheat,3.7362,False,wheat_2022_2025.pdf
+Bahawalpur,2024,wheat,3.845,False,wheat_2022_2025.pdf
+Bahawalpur,2025,wheat,3.6275,False,wheat_2022_2025.pdf
+Dera Ghazi Khan,1991,wheat,1.9553,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,1992,wheat,2.1397,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,1993,wheat,2.1582,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,1994,wheat,1.9645,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,1995,wheat,1.9553,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,1996,wheat,1.9184,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,1997,wheat,1.9553,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,1998,wheat,2.2689,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,1999,wheat,2.2504,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,2000,wheat,2.6747,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,2001,wheat,2.7761,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,2002,wheat,2.8868,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,2003,wheat,2.6193,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,2004,wheat,2.3242,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,2005,wheat,2.5087,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,2006,wheat,2.6193,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,2007,wheat,2.6839,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,2008,wheat,2.5363,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,2009,wheat,2.3242,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,2010,wheat,2.5179,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,2011,wheat,2.647,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,2012,wheat,2.6562,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,2013,wheat,2.8499,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,2014,wheat,2.9145,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,2015,wheat,2.9883,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,2016,wheat,2.7669,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,2017,wheat,3.2188,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,2018,wheat,3.0344,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,2019,wheat,2.8684,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,2020,wheat,3.1082,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,2021,wheat,3.2519,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,2022,wheat,3.1728,False,wheat_1991_2022.pdf
+Dera Ghazi Khan,2023,wheat,3.3507,False,wheat_2022_2025.pdf
+Dera Ghazi Khan,2024,wheat,3.6769,False,wheat_2022_2025.pdf
+Dera Ghazi Khan,2025,wheat,3.9141,False,wheat_2022_2025.pdf
+Faisalabad,1991,wheat,1.8538,False,wheat_1991_2022.pdf
+Faisalabad,1992,wheat,2.1121,False,wheat_1991_2022.pdf
+Faisalabad,1993,wheat,1.9368,False,wheat_1991_2022.pdf
+Faisalabad,1994,wheat,2.1951,False,wheat_1991_2022.pdf
+Faisalabad,1995,wheat,2.3795,False,wheat_1991_2022.pdf
+Faisalabad,1996,wheat,2.149,False,wheat_1991_2022.pdf
+Faisalabad,1997,wheat,2.4441,False,wheat_1991_2022.pdf
+Faisalabad,1998,wheat,2.3334,False,wheat_1991_2022.pdf
+Faisalabad,1999,wheat,2.2965,False,wheat_1991_2022.pdf
+Faisalabad,2000,wheat,3.0344,False,wheat_1991_2022.pdf
+Faisalabad,2001,wheat,2.9237,False,wheat_1991_2022.pdf
+Faisalabad,2002,wheat,2.6101,False,wheat_1991_2022.pdf
+Faisalabad,2003,wheat,2.8222,False,wheat_1991_2022.pdf
+Faisalabad,2004,wheat,2.979,False,wheat_1991_2022.pdf
+Faisalabad,2005,wheat,3.2557,False,wheat_1991_2022.pdf
+Faisalabad,2006,wheat,2.9052,False,wheat_1991_2022.pdf
+Faisalabad,2007,wheat,3.0989,False,wheat_1991_2022.pdf
+Faisalabad,2008,wheat,2.6193,False,wheat_1991_2022.pdf
+Faisalabad,2009,wheat,2.9237,False,wheat_1991_2022.pdf
+Faisalabad,2010,wheat,2.8407,False,wheat_1991_2022.pdf
+Faisalabad,2011,wheat,3.1635,False,wheat_1991_2022.pdf
+Faisalabad,2012,wheat,3.0436,False,wheat_1991_2022.pdf
+Faisalabad,2013,wheat,3.1174,False,wheat_1991_2022.pdf
+Faisalabad,2014,wheat,3.1543,False,wheat_1991_2022.pdf
+Faisalabad,2015,wheat,3.2004,False,wheat_1991_2022.pdf
+Faisalabad,2016,wheat,3.145,False,wheat_1991_2022.pdf
+Faisalabad,2017,wheat,3.2742,False,wheat_1991_2022.pdf
+Faisalabad,2018,wheat,3.2096,False,wheat_1991_2022.pdf
+Faisalabad,2019,wheat,3.1266,False,wheat_1991_2022.pdf
+Faisalabad,2020,wheat,3.4402,False,wheat_1991_2022.pdf
+Faisalabad,2021,wheat,3.3211,False,wheat_1991_2022.pdf
+Faisalabad,2022,wheat,3.2717,False,wheat_1991_2022.pdf
+Faisalabad,2023,wheat,3.6572,False,wheat_2022_2025.pdf
+Faisalabad,2024,wheat,3.7659,False,wheat_2022_2025.pdf
+Faisalabad,2025,wheat,3.7955,False,wheat_2022_2025.pdf
+Gujranwala,1991,wheat,2.0844,False,wheat_1991_2022.pdf
+Gujranwala,1992,wheat,2.0844,False,wheat_1991_2022.pdf
+Gujranwala,1993,wheat,2.0936,False,wheat_1991_2022.pdf
+Gujranwala,1994,wheat,2.1766,False,wheat_1991_2022.pdf
+Gujranwala,1995,wheat,2.2873,False,wheat_1991_2022.pdf
+Gujranwala,1996,wheat,2.2135,False,wheat_1991_2022.pdf
+Gujranwala,1997,wheat,2.3058,False,wheat_1991_2022.pdf
+Gujranwala,1998,wheat,2.3519,False,wheat_1991_2022.pdf
+Gujranwala,1999,wheat,2.3795,False,wheat_1991_2022.pdf
+Gujranwala,2000,wheat,2.9514,False,wheat_1991_2022.pdf
+Gujranwala,2001,wheat,2.8407,False,wheat_1991_2022.pdf
+Gujranwala,2002,wheat,2.7116,False,wheat_1991_2022.pdf
+Gujranwala,2003,wheat,2.7853,False,wheat_1991_2022.pdf
+Gujranwala,2004,wheat,2.896,False,wheat_1991_2022.pdf
+Gujranwala,2005,wheat,3.1543,False,wheat_1991_2022.pdf
+Gujranwala,2006,wheat,2.979,False,wheat_1991_2022.pdf
+Gujranwala,2007,wheat,3.0067,False,wheat_1991_2022.pdf
+Gujranwala,2008,wheat,3.0251,False,wheat_1991_2022.pdf
+Gujranwala,2009,wheat,3.1912,False,wheat_1991_2022.pdf
+Gujranwala,2010,wheat,3.2188,False,wheat_1991_2022.pdf
+Gujranwala,2011,wheat,3.145,False,wheat_1991_2022.pdf
+Gujranwala,2012,wheat,3.4863,False,wheat_1991_2022.pdf
+Gujranwala,2013,wheat,3.1635,False,wheat_1991_2022.pdf
+Gujranwala,2014,wheat,3.1727,False,wheat_1991_2022.pdf
+Gujranwala,2015,wheat,2.7208,False,wheat_1991_2022.pdf
+Gujranwala,2016,wheat,2.9606,False,wheat_1991_2022.pdf
+Gujranwala,2017,wheat,2.9975,False,wheat_1991_2022.pdf
+Gujranwala,2018,wheat,3.1635,False,wheat_1991_2022.pdf
+Gujranwala,2019,wheat,2.647,False,wheat_1991_2022.pdf
+Gujranwala,2020,wheat,3.1543,False,wheat_1991_2022.pdf
+Gujranwala,2021,wheat,3.1728,False,wheat_1991_2022.pdf
+Gujranwala,2022,wheat,2.9751,False,wheat_1991_2022.pdf
+Gujranwala,2023,wheat,3.3606,False,wheat_2022_2025.pdf
+Gujranwala,2024,wheat,3.499,False,wheat_2022_2025.pdf
+Gujranwala,2025,wheat,3.5583,False,wheat_2022_2025.pdf
+Jhang,1991,wheat,1.9553,False,wheat_1991_2022.pdf
+Jhang,1992,wheat,2.149,False,wheat_1991_2022.pdf
+Jhang,1993,wheat,2.066,False,wheat_1991_2022.pdf
+Jhang,1994,wheat,2.1582,False,wheat_1991_2022.pdf
+Jhang,1995,wheat,2.2412,False,wheat_1991_2022.pdf
+Jhang,1996,wheat,2.5824,False,wheat_1991_2022.pdf
+Jhang,1997,wheat,2.1582,False,wheat_1991_2022.pdf
+Jhang,1998,wheat,2.2873,False,wheat_1991_2022.pdf
+Jhang,1999,wheat,2.2504,False,wheat_1991_2022.pdf
+Jhang,2000,wheat,2.5271,False,wheat_1991_2022.pdf
+Jhang,2001,wheat,2.5456,False,wheat_1991_2022.pdf
+Jhang,2002,wheat,2.4625,False,wheat_1991_2022.pdf
+Jhang,2003,wheat,2.5917,False,wheat_1991_2022.pdf
+Jhang,2004,wheat,2.6655,False,wheat_1991_2022.pdf
+Jhang,2005,wheat,2.8776,False,wheat_1991_2022.pdf
+Jhang,2006,wheat,2.8684,False,wheat_1991_2022.pdf
+Jhang,2007,wheat,3.0897,False,wheat_1991_2022.pdf
+Jhang,2008,wheat,2.5917,False,wheat_1991_2022.pdf
+Jhang,2009,wheat,2.8038,False,wheat_1991_2022.pdf
+Jhang,2010,wheat,2.73,False,wheat_1991_2022.pdf
+Jhang,2011,wheat,2.9329,False,wheat_1991_2022.pdf
+Jhang,2012,wheat,2.8315,False,wheat_1991_2022.pdf
+Jhang,2013,wheat,2.9698,False,wheat_1991_2022.pdf
+Jhang,2014,wheat,3.0528,False,wheat_1991_2022.pdf
+Jhang,2015,wheat,3.0713,False,wheat_1991_2022.pdf
+Jhang,2016,wheat,2.896,False,wheat_1991_2022.pdf
+Jhang,2017,wheat,3.1819,False,wheat_1991_2022.pdf
+Jhang,2018,wheat,3.1543,False,wheat_1991_2022.pdf
+Jhang,2019,wheat,3.1358,False,wheat_1991_2022.pdf
+Jhang,2020,wheat,2.9883,False,wheat_1991_2022.pdf
+Jhang,2021,wheat,3.3112,False,wheat_1991_2022.pdf
+Jhang,2022,wheat,3.1728,False,wheat_1991_2022.pdf
+Jhang,2023,wheat,3.5484,False,wheat_2022_2025.pdf
+Jhang,2024,wheat,3.756,False,wheat_2022_2025.pdf
+Jhang,2025,wheat,3.7659,False,wheat_2022_2025.pdf
+Lahore,1991,wheat,2.4533,False,wheat_1991_2022.pdf
+Lahore,1992,wheat,2.73,False,wheat_1991_2022.pdf
+Lahore,1993,wheat,2.6655,False,wheat_1991_2022.pdf
+Lahore,1994,wheat,2.6193,False,wheat_1991_2022.pdf
+Lahore,1995,wheat,2.398,False,wheat_1991_2022.pdf
+Lahore,1996,wheat,2.3426,False,wheat_1991_2022.pdf
+Lahore,1997,wheat,2.481,False,wheat_1991_2022.pdf
+Lahore,1998,wheat,2.2135,False,wheat_1991_2022.pdf
+Lahore,1999,wheat,2.5824,False,wheat_1991_2022.pdf
+Lahore,2000,wheat,3.2096,False,wheat_1991_2022.pdf
+Lahore,2001,wheat,2.8868,False,wheat_1991_2022.pdf
+Lahore,2002,wheat,2.8038,False,wheat_1991_2022.pdf
+Lahore,2003,wheat,2.6655,False,wheat_1991_2022.pdf
+Lahore,2004,wheat,2.647,False,wheat_1991_2022.pdf
+Lahore,2005,wheat,2.9145,False,wheat_1991_2022.pdf
+Lahore,2006,wheat,2.7208,False,wheat_1991_2022.pdf
+Lahore,2007,wheat,2.6286,False,wheat_1991_2022.pdf
+Lahore,2008,wheat,2.4533,False,wheat_1991_2022.pdf
+Lahore,2009,wheat,2.4994,False,wheat_1991_2022.pdf
+Lahore,2010,wheat,2.564,False,wheat_1991_2022.pdf
+Lahore,2011,wheat,2.8684,False,wheat_1991_2022.pdf
+Lahore,2012,wheat,2.9975,False,wheat_1991_2022.pdf
+Lahore,2013,wheat,3.0805,False,wheat_1991_2022.pdf
+Lahore,2014,wheat,2.9237,False,wheat_1991_2022.pdf
+Lahore,2015,wheat,2.7392,False,wheat_1991_2022.pdf
+Lahore,2016,wheat,2.979,False,wheat_1991_2022.pdf
+Lahore,2017,wheat,3.1543,False,wheat_1991_2022.pdf
+Lahore,2018,wheat,3.1174,False,wheat_1991_2022.pdf
+Lahore,2019,wheat,3.1543,False,wheat_1991_2022.pdf
+Lahore,2020,wheat,3.6062,False,wheat_1991_2022.pdf
+Lahore,2021,wheat,3.2124,False,wheat_1991_2022.pdf
+Lahore,2022,wheat,3.4397,False,wheat_1991_2022.pdf
+Lahore,2023,wheat,3.4891,False,wheat_2022_2025.pdf
+Lahore,2024,wheat,3.7165,False,wheat_2022_2025.pdf
+Lahore,2025,wheat,3.8944,False,wheat_2022_2025.pdf
+Multan,1991,wheat,1.863,False,wheat_1991_2022.pdf
+Multan,1992,wheat,1.9368,False,wheat_1991_2022.pdf
+Multan,1993,wheat,2.2873,False,wheat_1991_2022.pdf
+Multan,1994,wheat,1.9461,False,wheat_1991_2022.pdf
+Multan,1995,wheat,2.2781,False,wheat_1991_2022.pdf
+Multan,1996,wheat,2.0567,False,wheat_1991_2022.pdf
+Multan,1997,wheat,2.2412,False,wheat_1991_2022.pdf
+Multan,1998,wheat,2.6009,False,wheat_1991_2022.pdf
+Multan,1999,wheat,2.1859,False,wheat_1991_2022.pdf
+Multan,2000,wheat,2.5917,False,wheat_1991_2022.pdf
+Multan,2001,wheat,2.564,False,wheat_1991_2022.pdf
+Multan,2002,wheat,2.4902,False,wheat_1991_2022.pdf
+Multan,2003,wheat,2.5363,False,wheat_1991_2022.pdf
+Multan,2004,wheat,2.4441,False,wheat_1991_2022.pdf
+Multan,2005,wheat,2.7392,False,wheat_1991_2022.pdf
+Multan,2006,wheat,2.5548,False,wheat_1991_2022.pdf
+Multan,2007,wheat,2.8499,False,wheat_1991_2022.pdf
+Multan,2008,wheat,2.3242,False,wheat_1991_2022.pdf
+Multan,2009,wheat,2.9514,False,wheat_1991_2022.pdf
+Multan,2010,wheat,2.5087,False,wheat_1991_2022.pdf
+Multan,2011,wheat,2.813,False,wheat_1991_2022.pdf
+Multan,2012,wheat,2.6009,False,wheat_1991_2022.pdf
+Multan,2013,wheat,2.9052,False,wheat_1991_2022.pdf
+Multan,2014,wheat,2.9514,False,wheat_1991_2022.pdf
+Multan,2015,wheat,3.0251,False,wheat_1991_2022.pdf
+Multan,2016,wheat,3.0251,False,wheat_1991_2022.pdf
+Multan,2017,wheat,3.2465,False,wheat_1991_2022.pdf
+Multan,2018,wheat,3.2096,False,wheat_1991_2022.pdf
+Multan,2019,wheat,3.1174,False,wheat_1991_2022.pdf
+Multan,2020,wheat,3.4033,False,wheat_1991_2022.pdf
+Multan,2021,wheat,3.4101,False,wheat_1991_2022.pdf
+Multan,2022,wheat,3.6275,False,wheat_1991_2022.pdf
+Multan,2023,wheat,3.7066,False,wheat_2022_2025.pdf
+Multan,2024,wheat,3.9438,False,wheat_2022_2025.pdf
+Multan,2025,wheat,3.845,False,wheat_2022_2025.pdf
+Okara,1991,wheat,2.4441,False,wheat_1991_2022.pdf
+Okara,1992,wheat,2.7392,False,wheat_1991_2022.pdf
+Okara,1993,wheat,2.3334,False,wheat_1991_2022.pdf
+Okara,1994,wheat,2.6655,False,wheat_1991_2022.pdf
+Okara,1995,wheat,2.6101,False,wheat_1991_2022.pdf
+Okara,1996,wheat,2.4902,False,wheat_1991_2022.pdf
+Okara,1997,wheat,2.6747,False,wheat_1991_2022.pdf
+Okara,1998,wheat,2.979,False,wheat_1991_2022.pdf
+Okara,1999,wheat,3.0528,False,wheat_1991_2022.pdf
+Okara,2000,wheat,3.5509,False,wheat_1991_2022.pdf
+Okara,2001,wheat,3.3572,False,wheat_1991_2022.pdf
+Okara,2002,wheat,3.2465,False,wheat_1991_2022.pdf
+Okara,2003,wheat,3.431,False,wheat_1991_2022.pdf
+Okara,2004,wheat,3.3848,False,wheat_1991_2022.pdf
+Okara,2005,wheat,3.4033,False,wheat_1991_2022.pdf
+Okara,2006,wheat,3.2096,False,wheat_1991_2022.pdf
+Okara,2007,wheat,3.5047,False,wheat_1991_2022.pdf
+Okara,2008,wheat,3.1727,False,wheat_1991_2022.pdf
+Okara,2009,wheat,3.4125,False,wheat_1991_2022.pdf
+Okara,2010,wheat,3.4033,False,wheat_1991_2022.pdf
+Okara,2011,wheat,3.5785,False,wheat_1991_2022.pdf
+Okara,2012,wheat,3.5509,False,wheat_1991_2022.pdf
+Okara,2013,wheat,3.5693,False,wheat_1991_2022.pdf
+Okara,2014,wheat,3.5878,False,wheat_1991_2022.pdf
+Okara,2015,wheat,3.4679,False,wheat_1991_2022.pdf
+Okara,2016,wheat,3.2281,False,wheat_1991_2022.pdf
+Okara,2017,wheat,3.4679,False,wheat_1991_2022.pdf
+Okara,2018,wheat,3.1819,False,wheat_1991_2022.pdf
+Okara,2019,wheat,3.2926,False,wheat_1991_2022.pdf
+Okara,2020,wheat,3.6431,False,wheat_1991_2022.pdf
+Okara,2021,wheat,3.7659,False,wheat_1991_2022.pdf
+Okara,2022,wheat,3.7758,False,wheat_1991_2022.pdf
+Okara,2023,wheat,3.924,False,wheat_2022_2025.pdf
+Okara,2024,wheat,4.2206,False,wheat_2022_2025.pdf
+Okara,2025,wheat,4.2008,False,wheat_2022_2025.pdf
+Rahim Yar Khan,1991,wheat,1.7339,False,wheat_1991_2022.pdf
+Rahim Yar Khan,1992,wheat,1.9461,False,wheat_1991_2022.pdf
+Rahim Yar Khan,1993,wheat,2.0936,False,wheat_1991_2022.pdf
+Rahim Yar Khan,1994,wheat,1.7708,False,wheat_1991_2022.pdf
+Rahim Yar Khan,1995,wheat,2.4164,False,wheat_1991_2022.pdf
+Rahim Yar Khan,1996,wheat,2.066,False,wheat_1991_2022.pdf
+Rahim Yar Khan,1997,wheat,2.2504,False,wheat_1991_2022.pdf
+Rahim Yar Khan,1998,wheat,2.4072,False,wheat_1991_2022.pdf
+Rahim Yar Khan,1999,wheat,2.2873,False,wheat_1991_2022.pdf
+Rahim Yar Khan,2000,wheat,2.7669,False,wheat_1991_2022.pdf
+Rahim Yar Khan,2001,wheat,2.3888,False,wheat_1991_2022.pdf
+Rahim Yar Khan,2002,wheat,2.3611,False,wheat_1991_2022.pdf
+Rahim Yar Khan,2003,wheat,2.4441,False,wheat_1991_2022.pdf
+Rahim Yar Khan,2004,wheat,2.6655,False,wheat_1991_2022.pdf
+Rahim Yar Khan,2005,wheat,2.7485,False,wheat_1991_2022.pdf
+Rahim Yar Khan,2006,wheat,2.5456,False,wheat_1991_2022.pdf
+Rahim Yar Khan,2007,wheat,3.0159,False,wheat_1991_2022.pdf
+Rahim Yar Khan,2008,wheat,2.398,False,wheat_1991_2022.pdf
+Rahim Yar Khan,2009,wheat,2.7116,False,wheat_1991_2022.pdf
+Rahim Yar Khan,2010,wheat,2.7485,False,wheat_1991_2022.pdf
+Rahim Yar Khan,2011,wheat,3.1174,False,wheat_1991_2022.pdf
+Rahim Yar Khan,2012,wheat,3.1082,False,wheat_1991_2022.pdf
+Rahim Yar Khan,2013,wheat,3.3295,False,wheat_1991_2022.pdf
+Rahim Yar Khan,2014,wheat,3.3664,False,wheat_1991_2022.pdf
+Rahim Yar Khan,2015,wheat,3.1543,False,wheat_1991_2022.pdf
+Rahim Yar Khan,2016,wheat,3.2834,False,wheat_1991_2022.pdf
+Rahim Yar Khan,2017,wheat,3.4125,False,wheat_1991_2022.pdf
+Rahim Yar Khan,2018,wheat,2.9698,False,wheat_1991_2022.pdf
+Rahim Yar Khan,2019,wheat,3.1819,False,wheat_1991_2022.pdf
+Rahim Yar Khan,2020,wheat,3.4863,False,wheat_1991_2022.pdf
+Rahim Yar Khan,2021,wheat,3.499,False,wheat_1991_2022.pdf
+Rahim Yar Khan,2022,wheat,3.7066,False,wheat_1991_2022.pdf
+Rahim Yar Khan,2023,wheat,3.7758,False,wheat_2022_2025.pdf
+Rahim Yar Khan,2024,wheat,4.0624,False,wheat_2022_2025.pdf
+Rahim Yar Khan,2025,wheat,3.6572,False,wheat_2022_2025.pdf
+Rawalpindi,1991,wheat,1.7247,False,wheat_1991_2022.pdf
+Rawalpindi,1992,wheat,1.5402,False,wheat_1991_2022.pdf
+Rawalpindi,1993,wheat,1.3373,False,wheat_1991_2022.pdf
+Rawalpindi,1994,wheat,0.7932,False,wheat_1991_2022.pdf
+Rawalpindi,1995,wheat,1.4203,False,wheat_1991_2022.pdf
+Rawalpindi,1996,wheat,1.5587,False,wheat_1991_2022.pdf
+Rawalpindi,1997,wheat,1.1344,False,wheat_1991_2022.pdf
+Rawalpindi,1998,wheat,1.9553,False,wheat_1991_2022.pdf
+Rawalpindi,1999,wheat,1.7247,False,wheat_1991_2022.pdf
+Rawalpindi,2000,wheat,1.6048,False,wheat_1991_2022.pdf
+Rawalpindi,2001,wheat,0.6272,False,wheat_1991_2022.pdf
+Rawalpindi,2002,wheat,0.9776,False,wheat_1991_2022.pdf
+Rawalpindi,2003,wheat,1.5956,False,wheat_1991_2022.pdf
+Rawalpindi,2004,wheat,1.5771,False,wheat_1991_2022.pdf
+Rawalpindi,2005,wheat,1.9184,False,wheat_1991_2022.pdf
+Rawalpindi,2006,wheat,1.7339,False,wheat_1991_2022.pdf
+Rawalpindi,2007,wheat,1.9922,False,wheat_1991_2022.pdf
+Rawalpindi,2008,wheat,1.6048,False,wheat_1991_2022.pdf
+Rawalpindi,2009,wheat,1.8077,False,wheat_1991_2022.pdf
+Rawalpindi,2010,wheat,0.8946,False,wheat_1991_2022.pdf
+Rawalpindi,2011,wheat,1.3742,False,wheat_1991_2022.pdf
+Rawalpindi,2012,wheat,1.2359,False,wheat_1991_2022.pdf
+Rawalpindi,2013,wheat,1.8262,False,wheat_1991_2022.pdf
+Rawalpindi,2014,wheat,1.4019,False,wheat_1991_2022.pdf
+Rawalpindi,2015,wheat,1.614,False,wheat_1991_2022.pdf
+Rawalpindi,2016,wheat,1.6694,False,wheat_1991_2022.pdf
+Rawalpindi,2017,wheat,1.2359,False,wheat_1991_2022.pdf
+Rawalpindi,2018,wheat,1.5034,False,wheat_1991_2022.pdf
+Rawalpindi,2019,wheat,1.5587,False,wheat_1991_2022.pdf
+Rawalpindi,2020,wheat,1.5218,False,wheat_1991_2022.pdf
+Rawalpindi,2021,wheat,1.6507,False,wheat_1991_2022.pdf
+Rawalpindi,2022,wheat,1.9472,False,wheat_1991_2022.pdf
+Rawalpindi,2023,wheat,2.0955,False,wheat_2022_2025.pdf
+Rawalpindi,2024,wheat,2.4809,False,wheat_2022_2025.pdf
+Rawalpindi,2025,wheat,1.6605,False,wheat_2022_2025.pdf
+Sahiwal,1991,wheat,2.2781,False,wheat_1991_2022.pdf
+Sahiwal,1992,wheat,2.6931,False,wheat_1991_2022.pdf
+Sahiwal,1993,wheat,2.232,False,wheat_1991_2022.pdf
+Sahiwal,1994,wheat,2.481,False,wheat_1991_2022.pdf
+Sahiwal,1995,wheat,2.7577,False,wheat_1991_2022.pdf
+Sahiwal,1996,wheat,2.5271,False,wheat_1991_2022.pdf
+Sahiwal,1997,wheat,2.8684,False,wheat_1991_2022.pdf
+Sahiwal,1998,wheat,2.9145,False,wheat_1991_2022.pdf
+Sahiwal,1999,wheat,2.647,False,wheat_1991_2022.pdf
+Sahiwal,2000,wheat,3.2926,False,wheat_1991_2022.pdf
+Sahiwal,2001,wheat,3.1082,False,wheat_1991_2022.pdf
+Sahiwal,2002,wheat,3.1174,False,wheat_1991_2022.pdf
+Sahiwal,2003,wheat,3.0989,False,wheat_1991_2022.pdf
+Sahiwal,2004,wheat,2.8868,False,wheat_1991_2022.pdf
+Sahiwal,2005,wheat,2.9237,False,wheat_1991_2022.pdf
+Sahiwal,2006,wheat,2.7392,False,wheat_1991_2022.pdf
+Sahiwal,2007,wheat,3.0528,False,wheat_1991_2022.pdf
+Sahiwal,2008,wheat,2.6931,False,wheat_1991_2022.pdf
+Sahiwal,2009,wheat,3.0805,False,wheat_1991_2022.pdf
+Sahiwal,2010,wheat,3.0159,False,wheat_1991_2022.pdf
+Sahiwal,2011,wheat,3.2465,False,wheat_1991_2022.pdf
+Sahiwal,2012,wheat,3.1082,False,wheat_1991_2022.pdf
+Sahiwal,2013,wheat,3.1266,False,wheat_1991_2022.pdf
+Sahiwal,2014,wheat,3.2004,False,wheat_1991_2022.pdf
+Sahiwal,2015,wheat,3.0436,False,wheat_1991_2022.pdf
+Sahiwal,2016,wheat,3.1358,False,wheat_1991_2022.pdf
+Sahiwal,2017,wheat,3.5416,False,wheat_1991_2022.pdf
+Sahiwal,2018,wheat,3.4679,False,wheat_1991_2022.pdf
+Sahiwal,2019,wheat,3.2649,False,wheat_1991_2022.pdf
+Sahiwal,2020,wheat,3.5416,False,wheat_1991_2022.pdf
+Sahiwal,2021,wheat,3.5385,False,wheat_1991_2022.pdf
+Sahiwal,2022,wheat,3.4101,False,wheat_1991_2022.pdf
+Sahiwal,2023,wheat,3.667,False,wheat_2022_2025.pdf
+Sahiwal,2024,wheat,3.8548,False,wheat_2022_2025.pdf
+Sahiwal,2025,wheat,3.845,False,wheat_2022_2025.pdf
+Sargodha,1991,wheat,2.0844,False,wheat_1991_2022.pdf
+Sargodha,1992,wheat,2.1582,False,wheat_1991_2022.pdf
+Sargodha,1993,wheat,2.0475,False,wheat_1991_2022.pdf
+Sargodha,1994,wheat,2.0936,False,wheat_1991_2022.pdf
+Sargodha,1995,wheat,2.1766,False,wheat_1991_2022.pdf
+Sargodha,1996,wheat,2.2873,False,wheat_1991_2022.pdf
+Sargodha,1997,wheat,2.0475,False,wheat_1991_2022.pdf
+Sargodha,1998,wheat,2.1859,False,wheat_1991_2022.pdf
+Sargodha,1999,wheat,2.0936,False,wheat_1991_2022.pdf
+Sargodha,2000,wheat,2.5271,False,wheat_1991_2022.pdf
+Sargodha,2001,wheat,2.4902,False,wheat_1991_2022.pdf
+Sargodha,2002,wheat,2.5456,False,wheat_1991_2022.pdf
+Sargodha,2003,wheat,2.6655,False,wheat_1991_2022.pdf
+Sargodha,2004,wheat,2.4718,False,wheat_1991_2022.pdf
+Sargodha,2005,wheat,2.73,False,wheat_1991_2022.pdf
+Sargodha,2006,wheat,2.5271,False,wheat_1991_2022.pdf
+Sargodha,2007,wheat,2.6378,False,wheat_1991_2022.pdf
+Sargodha,2008,wheat,2.3703,False,wheat_1991_2022.pdf
+Sargodha,2009,wheat,2.6655,False,wheat_1991_2022.pdf
+Sargodha,2010,wheat,2.2412,False,wheat_1991_2022.pdf
+Sargodha,2011,wheat,2.5824,False,wheat_1991_2022.pdf
+Sargodha,2012,wheat,2.6655,False,wheat_1991_2022.pdf
+Sargodha,2013,wheat,2.7392,False,wheat_1991_2022.pdf
+Sargodha,2014,wheat,2.315,False,wheat_1991_2022.pdf
+Sargodha,2015,wheat,2.3058,False,wheat_1991_2022.pdf
+Sargodha,2016,wheat,2.4902,False,wheat_1991_2022.pdf
+Sargodha,2017,wheat,2.7946,False,wheat_1991_2022.pdf
+Sargodha,2018,wheat,2.7669,False,wheat_1991_2022.pdf
+Sargodha,2019,wheat,2.6009,False,wheat_1991_2022.pdf
+Sargodha,2020,wheat,2.6931,False,wheat_1991_2022.pdf
+Sargodha,2021,wheat,2.9751,False,wheat_1991_2022.pdf
+Sargodha,2022,wheat,2.7972,False,wheat_1991_2022.pdf
+Sargodha,2023,wheat,3.1432,False,wheat_2022_2025.pdf
+Sargodha,2024,wheat,3.0443,False,wheat_2022_2025.pdf
+Sargodha,2025,wheat,3.1531,False,wheat_2022_2025.pdf
+Sialkot,1991,wheat,1.5771,False,wheat_1991_2022.pdf
+Sialkot,1992,wheat,1.7616,False,wheat_1991_2022.pdf
+Sialkot,1993,wheat,1.9645,False,wheat_1991_2022.pdf
+Sialkot,1994,wheat,1.9737,False,wheat_1991_2022.pdf
+Sialkot,1995,wheat,2.0291,False,wheat_1991_2022.pdf
+Sialkot,1996,wheat,2.066,False,wheat_1991_2022.pdf
+Sialkot,1997,wheat,2.0383,False,wheat_1991_2022.pdf
+Sialkot,1998,wheat,2.1674,False,wheat_1991_2022.pdf
+Sialkot,1999,wheat,2.2873,False,wheat_1991_2022.pdf
+Sialkot,2000,wheat,2.647,False,wheat_1991_2022.pdf
+Sialkot,2001,wheat,2.2965,False,wheat_1991_2022.pdf
+Sialkot,2002,wheat,2.3426,False,wheat_1991_2022.pdf
+Sialkot,2003,wheat,2.3703,False,wheat_1991_2022.pdf
+Sialkot,2004,wheat,2.3888,False,wheat_1991_2022.pdf
+Sialkot,2005,wheat,2.5824,False,wheat_1991_2022.pdf
+Sialkot,2006,wheat,2.7392,False,wheat_1991_2022.pdf
+Sialkot,2007,wheat,2.5456,False,wheat_1991_2022.pdf
+Sialkot,2008,wheat,2.5087,False,wheat_1991_2022.pdf
+Sialkot,2009,wheat,2.5732,False,wheat_1991_2022.pdf
+Sialkot,2010,wheat,2.1674,False,wheat_1991_2022.pdf
+Sialkot,2011,wheat,2.647,False,wheat_1991_2022.pdf
+Sialkot,2012,wheat,2.9052,False,wheat_1991_2022.pdf
+Sialkot,2013,wheat,2.9975,False,wheat_1991_2022.pdf
+Sialkot,2014,wheat,3.0159,False,wheat_1991_2022.pdf
+Sialkot,2015,wheat,1.7155,False,wheat_1991_2022.pdf
+Sialkot,2016,wheat,2.4533,False,wheat_1991_2022.pdf
+Sialkot,2017,wheat,2.564,False,wheat_1991_2022.pdf
+Sialkot,2018,wheat,2.73,False,wheat_1991_2022.pdf
+Sialkot,2019,wheat,2.5456,False,wheat_1991_2022.pdf
+Sialkot,2020,wheat,2.2781,False,wheat_1991_2022.pdf
+Sialkot,2021,wheat,2.8763,False,wheat_1991_2022.pdf
+Sialkot,2022,wheat,2.4908,False,wheat_1991_2022.pdf
+Sialkot,2023,wheat,2.9751,False,wheat_2022_2025.pdf
+Sialkot,2024,wheat,2.9751,False,wheat_2022_2025.pdf
+Sialkot,2025,wheat,3.0147,False,wheat_2022_2025.pdf

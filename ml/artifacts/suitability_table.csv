@@ -1,0 +1,65 @@
+district,crop,pred_yield_t_ha,suitability_index,rank_in_district
+Bahawalnagar,wheat,3.464,1.236,4
+Bahawalpur,wheat,3.365,1.2,3
+Dera Ghazi Khan,wheat,3.138,1.119,4
+Faisalabad,wheat,3.328,1.187,4
+Gujranwala,wheat,3.072,1.096,2
+Jhang,wheat,3.21,1.145,4
+Lahore,wheat,3.313,1.182,2
+Multan,wheat,3.389,1.209,3
+Okara,wheat,3.581,1.277,4
+Rahim Yar Khan,wheat,3.441,1.227,3
+Rawalpindi,wheat,1.684,0.601,1
+Sahiwal,wheat,3.48,1.241,3
+Sargodha,wheat,2.805,1.001,4
+Sialkot,wheat,2.632,0.939,4
+Bahawalnagar,rice,3.473,1.345,3
+Bahawalpur,rice,2.928,1.134,4
+Dera Ghazi Khan,rice,3.434,1.33,2
+Faisalabad,rice,3.243,1.256,3
+Gujranwala,rice,2.819,1.092,3
+Jhang,rice,3.398,1.316,3
+Lahore,rice,2.988,1.157,3
+Multan,rice,3.08,1.193,4
+Okara,rice,3.442,1.333,3
+Rahim Yar Khan,rice,2.993,1.159,4
+Sahiwal,rice,3.574,1.384,2
+Sargodha,rice,2.745,1.063,3
+Sialkot,rice,2.695,1.044,3
+Bahawalnagar,cotton,1.729,1.047,5
+Bahawalpur,cotton,1.758,1.064,5
+Dera Ghazi Khan,cotton,1.508,0.913,5
+Faisalabad,cotton,1.704,1.031,5
+Jhang,cotton,1.335,0.808,5
+Multan,cotton,1.661,1.005,5
+Okara,cotton,1.961,1.187,5
+Rahim Yar Khan,cotton,1.734,1.049,5
+Sahiwal,cotton,1.809,1.095,5
+Sargodha,cotton,0.824,0.499,5
+Bahawalnagar,maize,8.003,1.987,1
+Bahawalpur,maize,7.01,1.74,1
+Dera Ghazi Khan,maize,4.617,1.146,3
+Faisalabad,maize,7.019,1.742,1
+Gujranwala,maize,7.057,1.752,1
+Jhang,maize,7.159,1.777,1
+Lahore,maize,5.771,1.433,1
+Multan,maize,6.298,1.563,1
+Okara,maize,8.211,2.038,1
+Rahim Yar Khan,maize,5.885,1.461,2
+Rawalpindi,maize,1.543,0.383,2
+Sahiwal,maize,7.678,1.906,1
+Sargodha,maize,6.565,1.63,1
+Sialkot,maize,9.442,2.344,1
+Bahawalnagar,sugarcane,68.741,1.359,2
+Bahawalpur,sugarcane,68.0,1.344,2
+Dera Ghazi Khan,sugarcane,75.803,1.498,1
+Faisalabad,sugarcane,69.643,1.376,2
+Gujranwala,sugarcane,53.981,1.067,4
+Jhang,sugarcane,69.124,1.366,2
+Lahore,sugarcane,56.257,1.112,4
+Multan,sugarcane,62.408,1.233,2
+Okara,sugarcane,76.701,1.516,2
+Rahim Yar Khan,sugarcane,80.38,1.589,1
+Sahiwal,sugarcane,62.798,1.241,3
+Sargodha,sugarcane,67.006,1.324,2
+Sialkot,sugarcane,52.951,1.046,2

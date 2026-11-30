@@ -1,0 +1,138 @@
+{
+  "soil_is_synthetic": true,
+  "n_points": 70,
+  "cv": "leave-one-out",
+  "best_variogram": {
+    "ph": "spherical",
+    "nitrogen_pct": "gaussian",
+    "moisture_pct": "gaussian"
+  },
+  "results": [
+    {
+      "target": "ph",
+      "method": "kriging_spherical",
+      "rmse": 0.0738,
+      "mae": 0.05724,
+      "r2": 0.95167
+    },
+    {
+      "target": "ph",
+      "method": "kriging_exponential",
+      "rmse": 0.07669,
+      "mae": 0.05721,
+      "r2": 0.9478
+    },
+    {
+      "target": "ph",
+      "method": "kriging_gaussian",
+      "rmse": 1.74984,
+      "mae": 0.61489,
+      "r2": -26.17352
+    },
+    {
+      "target": "ph",
+      "method": "idw",
+      "rmse": 0.1635,
+      "mae": 0.1218,
+      "r2": 0.76276
+    },
+    {
+      "target": "ph",
+      "method": "random_forest",
+      "rmse": 0.11978,
+      "mae": 0.09452,
+      "r2": 0.87267
+    },
+    {
+      "target": "ph",
+      "method": "mean_baseline",
+      "rmse": 0.34054,
+      "mae": 0.26824,
+      "r2": -0.0292
+    },
+    {
+      "target": "nitrogen_pct",
+      "method": "kriging_spherical",
+      "rmse": 0.00326,
+      "mae": 0.00252,
+      "r2": 0.94757
+    },
+    {
+      "target": "nitrogen_pct",
+      "method": "kriging_exponential",
+      "rmse": 0.00332,
+      "mae": 0.00259,
+      "r2": 0.94571
+    },
+    {
+      "target": "nitrogen_pct",
+      "method": "kriging_gaussian",
+      "rmse": 0.00314,
+      "mae": 0.00247,
+      "r2": 0.95135
+    },
+    {
+      "target": "nitrogen_pct",
+      "method": "idw",
+      "rmse": 0.00588,
+      "mae": 0.00455,
+      "r2": 0.8294
+    },
+    {
+      "target": "nitrogen_pct",
+      "method": "random_forest",
+      "rmse": 0.0049,
+      "mae": 0.004,
+      "r2": 0.88185
+    },
+    {
+      "target": "nitrogen_pct",
+      "method": "mean_baseline",
+      "rmse": 0.01445,
+      "mae": 0.01237,
+      "r2": -0.0292
+    },
+    {
+      "target": "moisture_pct",
+      "method": "kriging_spherical",
+      "rmse": 1.17879,
+      "mae": 0.96102,
+      "r2": 0.76222
+    },
+    {
+      "target": "moisture_pct",
+      "method": "kriging_exponential",
+      "rmse": 1.20946,
+      "mae": 0.98411,
+      "r2": 0.74968
+    },
+    {
+      "target": "moisture_pct",
+      "method": "kriging_gaussian",
+      "rmse": 1.05711,
+      "mae": 0.85976,
+      "r2": 0.80877
+    },
+    {
+      "target": "moisture_pct",
+      "method": "idw",
+      "rmse": 1.51306,
+      "mae": 1.22312,
+      "r2": 0.60824
+    },
+    {
+      "target": "moisture_pct",
+      "method": "random_forest",
+      "rmse": 1.32997,
+      "mae": 1.08458,
+      "r2": 0.69731
+    },
+    {
+      "target": "moisture_pct",
+      "method": "mean_baseline",
+      "rmse": 2.45243,
+      "mae": 1.96832,
+      "r2": -0.0292
+    }
+  ]
+}

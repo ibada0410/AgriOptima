@@ -1,0 +1,16 @@
+numpy==2.4.6
+pandas==2.3.3
+scipy==1.17.1
+scikit-learn==1.9.1
+# Same XGBoost release; the Linux "cpu" build skips the 336 MB NVIDIA library a CPU server never uses.
+xgboost==3.2.0; sys_platform != "linux"
+xgboost-cpu==3.2.0; sys_platform == "linux"
+lightgbm==4.7.0
+shap==0.51.0
+PyKrige==1.7.3
+joblib==1.6.0
+matplotlib==3.11.2
+networkx==3.6.1
+PuLP==3.1.1
+requests==2.34.2
+osmnx==2.1.2

@@ -1,0 +1,576 @@
+{
+  "@@locale": "en",
+  "appTitle": "AgriOptima",
+  "acreInches": "acre-inches",
+  "warningsTitle": "Please note",
+  "demoBadge": "Demo data",
+  "demoStrip": "Demo data. Not real farm advice.",
+  "demoTitle": "About demo data",
+  "demoExplain": "Some numbers come from made-up or assumed data. Use them to try the app, not to make real decisions.",
+  "demoInput_weather": "Weather history",
+  "demoInput_yields": "Crop yields",
+  "demoInput_soil": "Soil samples",
+  "demoInput_prices": "Market prices",
+  "demoInput_mandis": "Market locations and crops",
+  "demoInput_road_graph": "Road map",
+  "demoInput_road_roughness": "Road roughness",
+  "demoInput_assumed_yields": "Vegetable yields",
+  "close": "Close",
+  "ok": "OK",
+  "cancel": "Cancel",
+  "save": "Save",
+  "delete": "Delete",
+  "retry": "Try again",
+  "offlineShowing": "Offline: showing saved results",
+  "lastUpdated": "Last updated {time}",
+  "@lastUpdated": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "errorOffline": "Cannot reach the server. Check your internet and the server address in Settings.",
+  "errorServer": "The server has a problem. Please try again later.",
+  "errorNotReady": "The server is not ready yet. Its models need to be prepared.",
+  "errorUnauthorized": "Please log in again.",
+  "errorGeneric": "Something went wrong.",
+  "welcomeTitle": "Grow smarter",
+  "welcomeBody": "Check your soil, choose crops, plan your land and find the best market for your harvest.",
+  "welcomeSoil": "Soil health for your own field",
+  "welcomePlan": "Planting plan within your budget and water",
+  "welcomeSell": "Best mandi and road for your produce",
+  "getStarted": "Create account",
+  "login": "Log in",
+  "register": "Create account",
+  "logout": "Log out",
+  "username": "Phone number or user name",
+  "password": "Password",
+  "passwordHint": "At least 8 characters",
+  "displayName": "Your name",
+  "haveAccount": "I already have an account",
+  "noAccount": "I am new here",
+  "usernameInvalid": "Use at least 3 letters or digits, without spaces",
+  "passwordShort": "Password needs at least 8 characters",
+  "fieldRequired": "Please fill this in",
+  "invalidNumber": "Enter a number",
+  "mustBePositive": "Enter a number above zero",
+  "serverSettings": "Server settings",
+  "navHome": "Home",
+  "navCrops": "Crops",
+  "navPlan": "Plan",
+  "navSell": "Sell",
+  "navPrices": "Prices",
+  "settings": "Settings",
+  "apiUrl": "Server address",
+  "apiUrlHelp": "Example for a phone on your Wi-Fi: http://192.168.1.20:8000",
+  "testConnection": "Test connection",
+  "connectionOk": "Connected",
+  "connectionDegraded": "Connected, but some models are missing",
+  "connectionFailed": "Could not connect",
+  "saved": "Saved",
+  "language": "Language",
+  "languageSystem": "Phone language",
+  "areaUnit": "Land unit",
+  "acre": "acre",
+  "acres": "Acres",
+  "hectare": "hectare",
+  "hectares": "Hectares",
+  "yieldUnit": "Yield unit",
+  "maundPerAcre": "maund/acre",
+  "tonnePerHectare": "t/ha",
+  "theme": "Appearance",
+  "themeSystem": "Automatic",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "maundNote": "1 maund = 40 kg",
+  "greeting": "Hello, {name}",
+  "@greeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "myFarms": "My farms",
+  "addFarm": "Add farm",
+  "editFarm": "Edit farm",
+  "farmName": "Farm name",
+  "farmArea": "Land area ({unit})",
+  "@farmArea": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "tapMap": "Tap the map to drop a pin on your field",
+  "useMyLocation": "Use my location",
+  "locationDenied": "Location permission was not given. Tap the map instead.",
+  "locationOff": "Location is turned off on this phone.",
+  "locationFailed": "Could not find your location. Tap the map instead.",
+  "pickLocation": "Please put a pin on your field",
+  "saveFarm": "Save farm",
+  "deleteFarm": "Delete farm",
+  "deleteConfirm": "Delete {name}? This cannot be undone.",
+  "@deleteConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "noFarmTitle": "No farm yet",
+  "noFarmBody": "Add your farm to see soil health, crop advice and market routes.",
+  "nearDistrict": "Near {district}",
+  "@nearDistrict": {
+    "placeholders": {
+      "district": {
+        "type": "String"
+      }
+    }
+  },
+  "chooseFarm": "Choose farm",
+  "soilHealth": "Soil health",
+  "soilReport": "Soil report",
+  "bestCropSeason": "Best crop this season",
+  "bestPriceToday": "Best mandi price",
+  "seeDetails": "See details",
+  "season_rabi": "Rabi (winter)",
+  "season_kharif": "Kharif (summer)",
+  "soil_ph": "Soil pH",
+  "soil_nitrogen": "Nitrogen",
+  "soil_moisture": "Moisture",
+  "uncertainty": "Likely within ± {value}",
+  "@uncertainty": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "nearestSample": "Nearest soil sample: {km} km",
+  "@nearestSample": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "outsideArea": "Your field is outside the sampled area, so these values are rough guesses.",
+  "soilCat_acidic": "Acidic. Unusual for Punjab; consider a soil test.",
+  "soilCat_neutral": "Neutral. Good for most crops.",
+  "soilCat_slightly_alkaline": "Slightly alkaline, typical for Punjab.",
+  "soilCat_strongly_alkaline": "Strongly alkaline. Some crops may struggle; ask about gypsum.",
+  "soilCat_low": "Low nitrogen. Your crop will likely need fertiliser.",
+  "soilCat_medium": "Moderate nitrogen.",
+  "soilCat_high": "Good nitrogen level.",
+  "soilCat_dry": "Dry soil. Plan irrigation early.",
+  "soilCat_moderate": "Moderate moisture.",
+  "soilCat_moist": "Moist soil. Watch for standing water.",
+  "mapLayer": "Map colours",
+  "layerOff": "Off",
+  "layerLow": "Low",
+  "layerHigh": "High",
+  "cropAdvice": "Crop advice",
+  "forecastFor": "Forecast for {year}",
+  "@forecastFor": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "suitability": "Suitability",
+  "suitabilityHelp": "1.00 is usual for the crop. Higher means it does well here.",
+  "rating_good": "Good",
+  "rating_typical": "Usual",
+  "rating_weak": "Weak",
+  "yieldRange": "Expected yield range",
+  "low": "Low",
+  "expected": "Expected",
+  "high": "High",
+  "whyTitle": "Why this yield?",
+  "driverRaised": "{factor} raised yield by {amount}",
+  "@driverRaised": {
+    "placeholders": {
+      "factor": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "driverLowered": "{factor} lowered yield by {amount}",
+  "@driverLowered": {
+    "placeholders": {
+      "factor": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "inputsUsed": "Information used",
+  "feat_tmean": "Season temperature",
+  "feat_tmax": "Daytime heat",
+  "feat_tmin": "Night temperature",
+  "feat_dtr": "Day-night difference",
+  "feat_rain_total": "Season rain",
+  "feat_rain_days": "Rainy days",
+  "feat_solar": "Sunshine",
+  "feat_hot_days35": "Days above 35°C",
+  "feat_hot_days40": "Days above 40°C",
+  "feat_tmax_late": "Late-season heat",
+  "feat_rain_late": "Late-season rain",
+  "feat_tmin_early": "Early-season nights",
+  "feat_ph": "Soil pH",
+  "feat_nitrogen_pct": "Soil nitrogen",
+  "feat_moisture_pct": "Soil moisture",
+  "feat_lag1": "Last year's harvest",
+  "feat_lag3_mean": "Recent 3-year harvests",
+  "crop_wheat": "Wheat",
+  "crop_rice": "Rice (paddy)",
+  "crop_cotton": "Cotton (phutti)",
+  "crop_maize": "Maize",
+  "crop_sugarcane": "Sugarcane",
+  "crop_potato": "Potato",
+  "crop_tomato": "Tomato",
+  "crop_mango": "Mango",
+  "planTitle": "Planting plan",
+  "season": "Season",
+  "landToPlant": "Land to plant ({unit})",
+  "@landToPlant": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "budget": "Money available (Rs)",
+  "waterAvailable": "Water available (acre-inches)",
+  "waterHelp": "Total for the season. One acre-inch covers one acre one inch deep.",
+  "riskTitle": "How careful should the plan be?",
+  "riskLow": "Aim for profit",
+  "riskHigh": "Play safe",
+  "moreOptions": "More options",
+  "maxShare": "At most {percent}% of land for one crop",
+  "@maxShare": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "includeVegetables": "Include potato and tomato",
+  "includeVegetablesHelp": "Their yields come from district records, not from a forecast.",
+  "makePlan": "Make my plan",
+  "yourPlan": "Your plan",
+  "expectedProfit": "Expected profit",
+  "profitBadYear": "Bad year",
+  "profitNormalYear": "Normal year",
+  "profitGoodYear": "Good year",
+  "whatLimits": "What limits you",
+  "limit_land": "All your land is used.",
+  "limit_capital": "Your money limits this plan.",
+  "limit_water": "Your water limits this plan.",
+  "limit_diversity": "{crop} reached the one-crop limit.",
+  "@limit_diversity": {
+    "placeholders": {
+      "crop": {
+        "type": "String"
+      }
+    }
+  },
+  "limit_crop_max": "{crop} reached your maximum.",
+  "@limit_crop_max": {
+    "placeholders": {
+      "crop": {
+        "type": "String"
+      }
+    }
+  },
+  "limit_crop_min": "{crop} is held at your minimum.",
+  "@limit_crop_min": {
+    "placeholders": {
+      "crop": {
+        "type": "String"
+      }
+    }
+  },
+  "shadow_land": "One more acre could add about {amount}.",
+  "@shadow_land": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "shadow_capital": "Each extra Rs 1,000 could add about {amount}.",
+  "@shadow_capital": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "shadow_water": "One more acre-inch of water could add about {amount}.",
+  "@shadow_water": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "nothingLimits": "Nothing limits this plan. More land, money or water would not add profit.",
+  "idleLand": "{area} left unplanted",
+  "@idleLand": {
+    "placeholders": {
+      "area": {
+        "type": "String"
+      }
+    }
+  },
+  "usedOf": "Used {used} of {limit}",
+  "@usedOf": {
+    "placeholders": {
+      "used": {
+        "type": "String"
+      },
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "money": "Money",
+  "water": "Water",
+  "land": "Land",
+  "savePlan": "Save this plan",
+  "planSaved": "Plan saved",
+  "infeasible": "No plan is possible with these limits",
+  "nothingToPlant": "Planting would lose money or you have no budget, so nothing is planted.",
+  "assumptions": "What this assumes",
+  "sellTitle": "Sell produce",
+  "crop": "Crop",
+  "quantityMaunds": "Quantity (maunds)",
+  "preset_balanced": "Balanced",
+  "preset_fastest": "Fastest",
+  "preset_cheapest": "Cheapest",
+  "preset_gentlest": "Gentlest road",
+  "preset_freshest": "Freshest",
+  "advanced": "Fine tuning",
+  "weightDistance": "Distance matters",
+  "weightTime": "Time matters",
+  "weightRough": "Smooth road matters",
+  "weightSpoil": "Freshness matters",
+  "findMarkets": "Find best markets",
+  "topMarkets": "Best markets for you",
+  "netIncome": "You could keep",
+  "pricePerMaund": "{price} per maund",
+  "@pricePerMaund": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "priceAsOf": "Price on {date}",
+  "@priceAsOf": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "saleValue": "Sale value",
+  "transportCost": "Transport",
+  "spoilage": "Spoilage",
+  "distance": "Distance",
+  "km": "{km} km",
+  "@km": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "travelTime": "Travel time",
+  "hoursMinutes": "{hours} h {minutes} min",
+  "@hoursMinutes": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "arrival": "Arrive about",
+  "valueLost": "Value lost",
+  "showOptions": "Compare route choices",
+  "routeOptions": "Route choices",
+  "tag_fastest": "Fastest",
+  "tag_shortest": "Shortest",
+  "tag_gentlest": "Smoothest",
+  "tag_freshest": "Freshest",
+  "otherRoute": "Middle choice",
+  "mandiLocationNote": "Some market locations are approximate (town centre).",
+  "marketTitle": "Market prices",
+  "market": "Market",
+  "allMandis": "All markets",
+  "latestPrices": "Latest prices (per maund)",
+  "noPrices": "No prices for this crop yet.",
+  "priceChartTitle": "Price per maund: {mandi}",
+  "@priceChartTitle": {
+    "placeholders": {
+      "mandi": {
+        "type": "String"
+      }
+    }
+  },
+  "noData": "Nothing to show yet.",
+  "mandiTitle": "Digital mandi",
+  "mandiTeaser": "Offer your produce and let buyers bid. Practice mode: no money moves.",
+  "mandiPractice": "Practice mode: no money is held or moved, and no sale here is binding.",
+  "mandiOpen": "Open lots",
+  "mandiSelling": "My lots",
+  "mandiBidding": "My bids",
+  "mandiDeals": "My deals",
+  "mandiSellLot": "Sell a lot",
+  "mandiEmpty": "Nothing here yet.",
+  "mandiNoDeals": "No deals yet. A deal appears when a bid wins.",
+  "mandiListing": "Lot",
+  "mandiMaunds": "{amount} maunds",
+  "@mandiMaunds": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "mandiReserve": "Lowest price {price} per maund",
+  "@mandiReserve": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "mandiBestBid": "Best bid {price} per maund",
+  "@mandiBestBid": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "mandiNoBids": "No bids yet",
+  "mandiEnds": "ends {time}",
+  "@mandiEnds": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "mandiYourBid": "Your bid",
+  "mandiPriceField": "Price per maund (Rs)",
+  "mandiMinimum": "At least {price}",
+  "@mandiMinimum": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "mandiPlaceBid": "Place bid",
+  "mandiConfirmBid": "Bid {price} per maund?",
+  "@mandiConfirmBid": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "mandiAccept": "Accept the best bid",
+  "mandiConfirmAccept": "Sell at {price} per maund? This cannot be undone.",
+  "@mandiConfirmAccept": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "mandiWithdraw": "Withdraw lot",
+  "mandiConfirmStep": "{step}?",
+  "@mandiConfirmStep": {
+    "placeholders": {
+      "step": {
+        "type": "String"
+      }
+    }
+  },
+  "mandiSeeDeals": "This lot has a deal: see “My deals”.",
+  "mandiBids": "Bids ({count})",
+  "@mandiBids": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "mandiYou": "You",
+  "mandiYouBuy": "You are buying from {name}",
+  "@mandiYouBuy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "mandiYouSell": "You are selling to {name}",
+  "@mandiYouSell": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "mandiReserveField": "Lowest price per maund (Rs)",
+  "mandiDistrict": "District",
+  "mandiDuration": "Bidding stays open for",
+  "mandiDays": "{count} day(s)",
+  "@mandiDays": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "mandiNote": "Note for buyers (optional)",
+  "mandiPublish": "Publish lot",
+  "lot_open": "Open",
+  "lot_awarded": "Sold",
+  "lot_expired": "Ended without bids",
+  "lot_cancelled": "Withdrawn",
+  "deal_awaiting_payment": "Waiting for the buyer's payment",
+  "deal_funded": "Marked as paid; waiting for delivery",
+  "deal_delivered": "Marked as delivered; buyer to confirm",
+  "deal_released": "Completed",
+  "deal_disputed": "Disputed",
+  "deal_refunded": "Refunded",
+  "deal_cancelled": "Cancelled",
+  "act_fund": "Record payment",
+  "act_cancel": "Cancel deal",
+  "act_deliver": "Mark as delivered",
+  "act_confirm": "Goods received",
+  "act_dispute": "Report a problem",
+  "act_release": "Release to seller",
+  "act_refund": "Refund the buyer",
+  "homeHeroLine": "What would you like to do today?",
+  "welcomeKicker": "Soil to sale, in one app",
+  "quickSoil": "Soil"
+}

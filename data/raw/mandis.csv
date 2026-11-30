@@ -1,0 +1,51 @@
+name,lat,lon,district,crops_accepted,coords_approximate,is_synthetic,location_source
+Abdul Hakim Mandi,30.554444,72.131795,Khanewal,mango;potato;tomato,True,False,OpenStreetMap town centre way/1482943905
+Arifwala Mandi,30.29445,73.058942,Pakpattan,maize;mango;potato;rice;tomato;wheat,True,False,OpenStreetMap town centre node/281128757
+Bahawalnagar Mandi,29.993592,73.252762,Bahawalnagar,mango;potato;tomato,True,False,OpenStreetMap town centre node/281410118
+Bhakkar Mandi,31.63031,71.067691,Bhakkar,mango;potato;tomato;wheat,True,False,OpenStreetMap town centre node/281436520
+Burewala Mandi,30.158801,72.679697,Vehari,cotton;mango;potato;tomato,True,False,OpenStreetMap town centre node/281399301
+Chak Jhumra Mandi,31.570666,73.183803,Faisalabad,mango;potato;tomato,True,False,OpenStreetMap town centre node/861885618
+Chakwal Mandi,32.932827,72.862976,Chakwal,potato;tomato,True,False,OpenStreetMap town centre node/115965552
+Chichawatni Mandi,30.531691,72.691405,Sahiwal,cotton;maize;mango;potato;tomato;wheat,True,False,OpenStreetMap town centre node/251321140
+Chiniot Mandi,31.722313,72.980254,Chiniot,mango;potato;tomato,True,False,OpenStreetMap town centre node/244034854
+Dera Ghazi Khan Mandi,30.046246,70.656934,Dera Ghazi Khan,cotton;maize;mango;potato;tomato;wheat,False,False,OpenStreetMap marketplace way/1378420019 (Ghalla Mandi)
+Fort Abbas Mandi,29.193518,72.854872,Bahawalnagar,mango;potato;tomato,True,False,OpenStreetMap town centre node/1982590278
+Gujar Khan Mandi,33.25432,73.306571,Rawalpindi,mango;potato;tomato,True,False,OpenStreetMap town centre node/66331528
+Gujranwala Mandi,32.123362,74.160206,Gujranwala,mango;potato;rice;tomato,False,False,OpenStreetMap marketplace way/1051904258 (New Phal and Sabz Mandi)
+Hafizabad Mandi,32.071913,73.688452,Hafizabad,mango;potato;tomato,True,False,OpenStreetMap town centre node/281400410
+Haroonabad Mandi,29.613783,73.137483,Bahawalnagar,potato;tomato,False,False,OpenStreetMap marketplace way/371848660 (Ghalla Mandi)
+Hazro Mandi,33.90977,72.488679,Attock,mango;potato;tomato,True,False,OpenStreetMap town centre node/868934714
+Jalalpur Pirwala Mandi,29.503646,71.223678,Multan,potato,True,False,OpenStreetMap town centre node/1689494528
+Jampur Mandi,29.640283,70.595147,Rajanpur,mango;potato;tomato,True,False,OpenStreetMap town centre node/282300023
+Jauharabad Mandi,32.286407,72.287882,Khushab,mango;potato;tomato;wheat,True,False,OpenStreetMap town centre node/253748822
+Jhang Mandi,31.27288,72.310307,Jhang,mango;potato;tomato,True,False,OpenStreetMap town centre node/281125675
+Jhelum Mandi,32.924726,73.719388,Jhelum,mango;potato;tomato;wheat,True,False,OpenStreetMap town centre node/66298767
+Kahror Pakka Mandi,29.624169,71.916804,Lodhran,mango;potato;tomato,True,False,OpenStreetMap town centre node/251156411
+Kalur Kot Mandi,32.157256,71.264278,Bhakkar,mango;potato;tomato;wheat,True,False,OpenStreetMap town centre node/2922187169
+Khanewal Mandi,30.302253,71.927892,Khanewal,mango;potato;tomato,True,False,OpenStreetMap town centre node/251165455
+Kot Addu Mandi,30.46926,70.967878,Kot Addu,mango;potato;tomato,True,False,OpenStreetMap town centre node/281413968
+Kot Momin Mandi,32.189009,73.027998,Sargodha,mango;potato;tomato,True,False,OpenStreetMap town centre node/96043934
+Lahore Mandi,31.602878,74.307862,Lahore,mango;potato;tomato,False,False,OpenStreetMap marketplace way/500119248 (Fruit Market)
+Layyah Mandi,30.964868,70.9456,Layyah,cotton;maize;mango;potato;tomato;wheat,True,False,OpenStreetMap town centre node/281439340
+Lodhran Mandi,29.53904,71.63442,Lodhran,cotton;maize;mango;potato;rice;tomato;wheat,True,False,OpenStreetMap town centre relation/16108405
+Mailsi Mandi,29.798937,72.178237,Vehari,cotton;maize;mango;potato;tomato,True,False,OpenStreetMap town centre node/282300773
+Mianwali Mandi,32.570553,71.523976,Mianwali,mango;potato;tomato;wheat,True,False,OpenStreetMap town centre node/281435046
+Multan Mandi,30.197838,71.471968,Multan,maize;mango;potato;tomato;wheat,True,False,OpenStreetMap town centre node/307617596
+Nankana Sahib Mandi,31.454871,73.709097,Nankana Sahib,mango;potato;tomato,True,False,OpenStreetMap town centre node/2667308200
+Okara Mandi,30.809923,73.438979,Okara,maize;mango;potato;tomato,False,False,OpenStreetMap marketplace node/12242561722 (Sabzi Mandi (Farmer's Market))
+Pakpattan Mandi,30.34225,73.389188,Pakpattan,maize;mango;potato;tomato;wheat,True,False,OpenStreetMap town centre node/281409468
+Qadirpur Ran Mandi,30.292279,71.672236,Multan,potato;tomato,True,False,OpenStreetMap town centre node/251322597
+Rahim Yar Khan Mandi,28.418547,70.310758,Rahim Yar Khan,potato;tomato;wheat,False,False,OpenStreetMap marketplace node/9694279952 (Fruit & Vegetable Market)
+Rajanpur Mandi,29.111456,70.336825,Rajanpur,mango;potato;tomato,False,False,OpenStreetMap marketplace node/9694259991 (Grain Market)
+Rawalpindi Mandi,33.581907,73.045151,Rawalpindi,maize;mango;potato;tomato;wheat,False,False,OpenStreetMap marketplace way/231429556 (Fruit and Vegetable)
+Sahiwal Mandi,30.67151,73.111057,Sahiwal,maize;mango;potato;tomato;wheat,True,False,OpenStreetMap town centre node/251318496
+Sangla Hill Mandi,31.71693,73.376062,Nankana Sahib,mango;potato;tomato,True,False,OpenStreetMap town centre node/603555700
+Sarai Alamgir Mandi,32.90192,73.753542,Gujrat,mango;potato;tomato,True,False,OpenStreetMap town centre node/3061405055
+Sargodha Mandi,32.088966,72.677694,Sargodha,mango;potato;tomato;wheat,True,False,OpenStreetMap town centre node/244030016
+Sheikhupura Mandi,31.708528,73.986401,Sheikhupura,mango;potato;tomato,True,False,OpenStreetMap town centre way/233592725
+Sialkot Mandi,32.494487,74.541564,Sialkot,maize;mango;potato;tomato;wheat,True,False,OpenStreetMap town centre node/2408222266
+Talagang Mandi,32.927843,72.429662,Talagang,mango;potato;tomato,False,False,OpenStreetMap marketplace node/9333768257 (New Sabzi Mandi)
+Tandlianwala Mandi,31.032528,73.135538,Faisalabad,mango;potato;tomato,False,False,OpenStreetMap marketplace way/1252365120 (Galla Mandi)
+Taunsa Mandi,30.702589,70.651128,Taunsa,mango;potato;tomato,True,False,OpenStreetMap town centre node/2898948097
+Vehari Mandi,30.048042,72.356352,Vehari,cotton;maize;mango;potato;tomato,True,False,OpenStreetMap town centre way/680681312
+Wazirabad Mandi,32.441743,74.118212,Wazirabad,potato;tomato,True,False,OpenStreetMap town centre node/281415318

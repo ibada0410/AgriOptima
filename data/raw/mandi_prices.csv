@@ -1,0 +1,557 @@
+mandi,crop,date,price_pkr_per_40kg,is_synthetic,source
+Abdul Hakim Mandi,mango,2025-09-13,9700.0,False,https://web.archive.org/web/20250913041644id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Abdul Hakim Mandi,mango,2026-05-15,10780.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Abdul Hakim Mandi,mango,2026-07-19,10780.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Abdul Hakim Mandi,mango,2026-08-13,10040.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Abdul Hakim Mandi,potato,2025-09-13,3040.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Abdul Hakim Mandi,potato,2026-02-14,660.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Abdul Hakim Mandi,potato,2026-11-29,2860.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Abdul Hakim Mandi,tomato,2025-06-20,1360.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Abdul Hakim Mandi,tomato,2025-08-08,2280.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Abdul Hakim Mandi,tomato,2026-11-29,3580.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Arifwala Mandi,maize,2025-09-08,3200.0,False,https://web.archive.org/web/20250908161836id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=17
+Arifwala Mandi,maize,2025-09-09,3150.0,False,https://web.archive.org/web/20250909100426id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=17
+Arifwala Mandi,maize,2026-11-29,2525.2,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=17
+Arifwala Mandi,mango,2025-09-13,9400.0,False,https://web.archive.org/web/20250913041644id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Arifwala Mandi,mango,2026-07-19,7600.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Arifwala Mandi,mango,2026-08-13,7600.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Arifwala Mandi,potato,2025-09-13,2400.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Arifwala Mandi,potato,2026-02-14,580.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Arifwala Mandi,potato,2026-06-11,1500.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Arifwala Mandi,potato,2026-11-29,2500.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Arifwala Mandi,rice,2025-10-14,4850.0,False,https://web.archive.org/web/20251014160456id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=5
+Arifwala Mandi,rice,2026-11-29,4750.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=5
+Arifwala Mandi,tomato,2025-06-20,1180.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Arifwala Mandi,tomato,2025-08-08,2500.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Arifwala Mandi,tomato,2025-11-17,4000.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Arifwala Mandi,tomato,2026-11-29,3200.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Arifwala Mandi,wheat,2025-09-08,2850.0,False,https://web.archive.org/web/20250908145906id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=1
+Bahawalnagar Mandi,mango,2025-09-13,10900.0,False,https://web.archive.org/web/20250913041644id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Bahawalnagar Mandi,potato,2026-02-14,660.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Bahawalnagar Mandi,potato,2026-11-29,2620.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Bahawalnagar Mandi,tomato,2025-06-20,1600.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Bahawalnagar Mandi,tomato,2025-08-08,2260.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Bahawalnagar Mandi,tomato,2026-11-29,3800.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Bhakkar Mandi,mango,2026-05-15,10980.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Bhakkar Mandi,potato,2026-02-14,640.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Bhakkar Mandi,potato,2026-06-11,720.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Bhakkar Mandi,potato,2026-11-29,2620.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Bhakkar Mandi,tomato,2025-06-20,1180.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Bhakkar Mandi,tomato,2025-08-08,2620.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Bhakkar Mandi,tomato,2026-11-29,3340.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Bhakkar Mandi,wheat,2025-09-08,3000.0,False,https://web.archive.org/web/20250908145906id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=1
+Bhakkar Mandi,wheat,2026-02-07,4920.0,False,https://web.archive.org/web/20260207162419id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=1
+Bhakkar Mandi,wheat,2026-11-29,5580.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=1
+Burewala Mandi,cotton,2025-09-13,6750.0,False,https://web.archive.org/web/20250913043309id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=49
+Burewala Mandi,cotton,2026-08-13,8600.0,False,https://web.archive.org/web/20260813085521id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=49
+Burewala Mandi,mango,2026-07-19,10200.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Burewala Mandi,potato,2025-09-13,3080.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Burewala Mandi,potato,2026-02-14,620.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Burewala Mandi,potato,2026-06-11,560.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Burewala Mandi,tomato,2025-06-20,1240.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Burewala Mandi,tomato,2025-08-08,2280.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Burewala Mandi,tomato,2025-11-17,3300.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Burewala Mandi,tomato,2026-11-29,3440.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Chak Jhumra Mandi,mango,2026-05-15,13400.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Chak Jhumra Mandi,mango,2026-07-20,8200.0,False,https://web.archive.org/web/20260720103328id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Chak Jhumra Mandi,mango,2026-08-13,10400.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Chak Jhumra Mandi,potato,2025-09-13,2400.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Chak Jhumra Mandi,potato,2026-02-14,760.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Chak Jhumra Mandi,potato,2026-11-29,2900.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Chak Jhumra Mandi,tomato,2025-06-20,1100.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Chak Jhumra Mandi,tomato,2025-08-08,2600.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Chak Jhumra Mandi,tomato,2025-11-17,3800.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Chak Jhumra Mandi,tomato,2026-11-29,3900.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Chakwal Mandi,potato,2025-09-13,2980.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Chakwal Mandi,potato,2026-02-14,780.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Chakwal Mandi,potato,2026-06-11,780.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Chakwal Mandi,potato,2026-11-29,2760.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Chakwal Mandi,tomato,2025-06-20,1340.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Chakwal Mandi,tomato,2025-08-08,2840.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Chakwal Mandi,tomato,2025-11-17,4380.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Chakwal Mandi,tomato,2026-11-29,3700.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Chichawatni Mandi,cotton,2026-08-13,8950.0,False,https://web.archive.org/web/20260813085521id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=49
+Chichawatni Mandi,maize,2025-09-08,3135.2,False,https://web.archive.org/web/20250908161836id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=17
+Chichawatni Mandi,maize,2025-09-09,3300.0,False,https://web.archive.org/web/20250909100426id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=17
+Chichawatni Mandi,mango,2026-05-15,8200.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Chichawatni Mandi,mango,2026-07-19,10800.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Chichawatni Mandi,mango,2026-08-13,11400.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Chichawatni Mandi,potato,2025-09-13,2200.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Chichawatni Mandi,potato,2026-02-14,640.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Chichawatni Mandi,potato,2026-06-11,600.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Chichawatni Mandi,potato,2026-11-29,2800.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Chichawatni Mandi,tomato,2025-06-20,1200.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Chichawatni Mandi,tomato,2025-08-08,2700.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Chichawatni Mandi,tomato,2025-11-17,4000.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Chichawatni Mandi,tomato,2026-11-29,3300.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Chichawatni Mandi,wheat,2025-09-08,2915.2,False,https://web.archive.org/web/20250908145906id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=1
+Chiniot Mandi,mango,2025-09-13,7820.0,False,https://web.archive.org/web/20250913041644id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Chiniot Mandi,mango,2026-05-15,10000.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Chiniot Mandi,mango,2026-07-19,7460.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Chiniot Mandi,mango,2026-08-13,12540.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Chiniot Mandi,potato,2025-09-13,2640.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Chiniot Mandi,potato,2026-02-14,540.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Chiniot Mandi,potato,2026-06-11,600.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Chiniot Mandi,potato,2026-11-29,2740.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Chiniot Mandi,tomato,2025-06-20,1160.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Chiniot Mandi,tomato,2025-08-08,2720.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Chiniot Mandi,tomato,2025-11-17,3820.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Chiniot Mandi,tomato,2026-11-29,3480.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Dera Ghazi Khan Mandi,cotton,2025-09-13,9250.0,False,https://web.archive.org/web/20250913043309id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=49
+Dera Ghazi Khan Mandi,cotton,2026-02-19,9450.0,False,https://web.archive.org/web/20260219100447id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=49
+Dera Ghazi Khan Mandi,cotton,2026-08-13,8850.0,False,https://web.archive.org/web/20260813085521id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=49
+Dera Ghazi Khan Mandi,maize,2025-09-08,3040.0,False,https://web.archive.org/web/20250908161836id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=17
+Dera Ghazi Khan Mandi,maize,2025-09-09,3040.0,False,https://web.archive.org/web/20250909100426id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=17
+Dera Ghazi Khan Mandi,mango,2026-07-19,8800.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Dera Ghazi Khan Mandi,mango,2026-07-20,7800.0,False,https://web.archive.org/web/20260720103328id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Dera Ghazi Khan Mandi,mango,2026-08-13,9400.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Dera Ghazi Khan Mandi,potato,2025-09-13,3120.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Dera Ghazi Khan Mandi,potato,2026-02-14,700.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Dera Ghazi Khan Mandi,potato,2026-06-11,880.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Dera Ghazi Khan Mandi,potato,2026-11-29,3040.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Dera Ghazi Khan Mandi,tomato,2025-06-20,1360.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Dera Ghazi Khan Mandi,tomato,2025-08-08,2160.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Dera Ghazi Khan Mandi,tomato,2025-11-17,3700.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Dera Ghazi Khan Mandi,tomato,2026-11-29,3500.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Dera Ghazi Khan Mandi,wheat,2025-09-08,3300.0,False,https://web.archive.org/web/20250908145906id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=1
+Fort Abbas Mandi,mango,2026-07-20,7800.0,False,https://web.archive.org/web/20260720103328id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Fort Abbas Mandi,mango,2026-08-13,11000.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Fort Abbas Mandi,potato,2025-09-13,3340.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Fort Abbas Mandi,potato,2026-02-14,740.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Fort Abbas Mandi,potato,2026-11-29,3320.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Fort Abbas Mandi,tomato,2025-08-08,1860.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Fort Abbas Mandi,tomato,2025-11-17,4100.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Fort Abbas Mandi,tomato,2026-11-29,3720.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Gujar Khan Mandi,mango,2026-07-19,11400.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Gujar Khan Mandi,mango,2026-07-20,10680.0,False,https://web.archive.org/web/20260720103328id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Gujar Khan Mandi,mango,2026-08-13,12880.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Gujar Khan Mandi,potato,2026-02-14,810.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Gujar Khan Mandi,potato,2026-06-11,810.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Gujar Khan Mandi,potato,2026-11-29,2760.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Gujar Khan Mandi,tomato,2025-06-20,1244.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Gujar Khan Mandi,tomato,2025-08-08,2684.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Gujar Khan Mandi,tomato,2025-11-17,4200.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Gujar Khan Mandi,tomato,2026-11-29,3480.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Gujranwala Mandi,mango,2026-05-15,10440.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Gujranwala Mandi,mango,2026-07-19,10200.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Gujranwala Mandi,mango,2026-07-20,9400.0,False,https://web.archive.org/web/20260720103328id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Gujranwala Mandi,mango,2026-08-13,11400.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Gujranwala Mandi,potato,2025-09-13,2840.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Gujranwala Mandi,potato,2026-02-14,720.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Gujranwala Mandi,potato,2026-11-29,2760.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Gujranwala Mandi,rice,2026-11-29,4900.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=5
+Gujranwala Mandi,tomato,2025-08-08,2880.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Gujranwala Mandi,tomato,2025-11-17,4100.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Gujranwala Mandi,tomato,2026-11-29,3900.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Hafizabad Mandi,mango,2026-05-15,10600.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Hafizabad Mandi,mango,2026-07-19,11000.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Hafizabad Mandi,mango,2026-07-20,9400.0,False,https://web.archive.org/web/20260720103328id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Hafizabad Mandi,mango,2026-08-13,11000.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Hafizabad Mandi,potato,2026-02-14,680.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Hafizabad Mandi,potato,2026-06-11,660.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Hafizabad Mandi,potato,2026-11-29,2500.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Hafizabad Mandi,tomato,2025-06-20,1320.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Hafizabad Mandi,tomato,2026-11-29,3900.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Haroonabad Mandi,potato,2026-02-14,680.8,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Haroonabad Mandi,potato,2026-11-29,3202.4,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Haroonabad Mandi,tomato,2026-11-29,3602.8,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Hazro Mandi,mango,2025-09-13,6520.0,False,https://web.archive.org/web/20250913041644id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Hazro Mandi,mango,2026-05-15,12940.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Hazro Mandi,mango,2026-07-19,10920.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Hazro Mandi,mango,2026-07-20,10200.0,False,https://web.archive.org/web/20260720103328id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Hazro Mandi,mango,2026-08-13,12380.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Hazro Mandi,potato,2025-09-13,2980.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Hazro Mandi,potato,2026-02-14,800.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Hazro Mandi,potato,2026-06-11,820.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Hazro Mandi,potato,2026-11-29,2820.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Hazro Mandi,tomato,2025-06-20,1260.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Hazro Mandi,tomato,2025-08-08,2580.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Hazro Mandi,tomato,2025-11-17,4020.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Hazro Mandi,tomato,2026-11-29,3360.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Jalalpur Pirwala Mandi,potato,2026-02-14,560.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Jampur Mandi,mango,2026-05-15,10200.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Jampur Mandi,mango,2026-07-19,8400.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Jampur Mandi,mango,2026-07-20,8400.0,False,https://web.archive.org/web/20260720103328id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Jampur Mandi,mango,2026-08-13,11200.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Jampur Mandi,potato,2025-09-13,3000.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Jampur Mandi,potato,2026-02-14,720.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Jampur Mandi,potato,2026-06-11,1920.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Jampur Mandi,potato,2026-11-29,3000.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Jampur Mandi,tomato,2025-06-20,1040.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Jampur Mandi,tomato,2025-08-08,2000.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Jampur Mandi,tomato,2026-11-29,2900.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Jauharabad Mandi,mango,2025-09-13,10920.0,False,https://web.archive.org/web/20250913041644id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Jauharabad Mandi,mango,2026-05-15,10160.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Jauharabad Mandi,mango,2026-07-19,10920.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Jauharabad Mandi,mango,2026-08-13,9800.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Jauharabad Mandi,potato,2025-09-13,2920.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Jauharabad Mandi,potato,2026-02-14,720.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Jauharabad Mandi,potato,2026-06-11,760.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Jauharabad Mandi,potato,2026-11-29,3640.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Jauharabad Mandi,tomato,2025-06-20,1280.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Jauharabad Mandi,tomato,2025-08-08,2920.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Jauharabad Mandi,tomato,2025-11-17,3640.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Jauharabad Mandi,tomato,2026-11-29,3640.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Jauharabad Mandi,wheat,2025-09-08,3000.0,False,https://web.archive.org/web/20250908145906id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=1
+Jauharabad Mandi,wheat,2026-02-07,4100.0,False,https://web.archive.org/web/20260207162419id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=1
+Jauharabad Mandi,wheat,2026-11-29,4100.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=1
+Jhang Mandi,mango,2025-09-13,9400.0,False,https://web.archive.org/web/20250913041644id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Jhang Mandi,mango,2026-05-15,9600.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Jhang Mandi,mango,2026-07-19,9000.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Jhang Mandi,mango,2026-08-13,10800.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Jhang Mandi,potato,2025-09-13,2700.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Jhang Mandi,potato,2026-02-14,620.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Jhang Mandi,potato,2026-06-11,700.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Jhang Mandi,potato,2026-11-29,2700.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Jhang Mandi,tomato,2025-06-20,1380.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Jhang Mandi,tomato,2025-08-08,2700.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Jhang Mandi,tomato,2025-11-17,3900.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Jhang Mandi,tomato,2026-11-29,3800.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Jhelum Mandi,mango,2026-05-15,9540.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Jhelum Mandi,mango,2026-07-19,10260.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Jhelum Mandi,mango,2026-08-13,10260.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Jhelum Mandi,potato,2026-02-14,820.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Jhelum Mandi,potato,2026-11-29,2800.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Jhelum Mandi,tomato,2025-06-20,1320.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Jhelum Mandi,tomato,2025-08-08,2800.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Jhelum Mandi,tomato,2025-11-17,4600.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Jhelum Mandi,tomato,2026-11-29,3780.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Jhelum Mandi,wheat,2025-09-08,2700.0,False,https://web.archive.org/web/20250908145906id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=1
+Jhelum Mandi,wheat,2026-02-07,2900.0,False,https://web.archive.org/web/20260207162419id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=1
+Kahror Pakka Mandi,mango,2026-05-15,10800.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Kahror Pakka Mandi,mango,2026-07-19,8800.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Kahror Pakka Mandi,mango,2026-08-13,10800.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Kahror Pakka Mandi,potato,2025-09-13,3200.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Kahror Pakka Mandi,potato,2026-02-14,640.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Kahror Pakka Mandi,potato,2026-06-11,560.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Kahror Pakka Mandi,potato,2026-11-29,3120.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Kahror Pakka Mandi,tomato,2025-06-20,1360.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Kahror Pakka Mandi,tomato,2025-08-08,2320.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Kahror Pakka Mandi,tomato,2025-11-17,3600.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Kahror Pakka Mandi,tomato,2026-11-29,3520.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Kalur Kot Mandi,mango,2026-07-19,10520.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Kalur Kot Mandi,mango,2026-07-20,11480.0,False,https://web.archive.org/web/20260720103328id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Kalur Kot Mandi,mango,2026-08-13,12280.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Kalur Kot Mandi,potato,2025-09-13,2840.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Kalur Kot Mandi,potato,2026-02-14,720.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Kalur Kot Mandi,potato,2026-06-11,760.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Kalur Kot Mandi,potato,2026-11-29,2840.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Kalur Kot Mandi,tomato,2025-06-20,1360.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Kalur Kot Mandi,tomato,2025-08-08,2640.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Kalur Kot Mandi,tomato,2025-11-17,3720.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Kalur Kot Mandi,tomato,2026-11-29,3840.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Kalur Kot Mandi,wheat,2025-09-08,3100.0,False,https://web.archive.org/web/20250908145906id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=1
+Kalur Kot Mandi,wheat,2026-02-07,4460.0,False,https://web.archive.org/web/20260207162419id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=1
+Kalur Kot Mandi,wheat,2026-11-29,5300.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=1
+Khanewal Mandi,mango,2026-05-15,11600.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Khanewal Mandi,potato,2025-09-13,3160.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Khanewal Mandi,potato,2026-02-14,480.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Khanewal Mandi,potato,2026-11-29,2900.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Khanewal Mandi,tomato,2025-06-20,1400.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Khanewal Mandi,tomato,2025-08-08,2440.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Khanewal Mandi,tomato,2025-11-17,3320.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Khanewal Mandi,tomato,2026-11-29,3400.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Kot Addu Mandi,mango,2026-05-15,7600.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Kot Addu Mandi,mango,2026-07-19,9400.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Kot Addu Mandi,mango,2026-07-20,10600.0,False,https://web.archive.org/web/20260720103328id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Kot Addu Mandi,mango,2026-08-13,11000.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Kot Addu Mandi,potato,2026-02-14,720.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Kot Addu Mandi,potato,2026-06-11,900.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Kot Addu Mandi,potato,2026-11-29,1240.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Kot Addu Mandi,tomato,2025-06-20,1260.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Kot Addu Mandi,tomato,2025-08-08,1960.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Kot Addu Mandi,tomato,2025-11-17,3740.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Kot Addu Mandi,tomato,2026-11-29,2920.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Kot Momin Mandi,mango,2025-09-13,7800.0,False,https://web.archive.org/web/20250913041644id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Kot Momin Mandi,mango,2026-05-15,13000.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Kot Momin Mandi,mango,2026-07-19,8600.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Kot Momin Mandi,mango,2026-07-20,8200.0,False,https://web.archive.org/web/20260720103328id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Kot Momin Mandi,mango,2026-08-13,9000.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Kot Momin Mandi,potato,2025-09-13,2900.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Kot Momin Mandi,potato,2026-02-14,720.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Kot Momin Mandi,potato,2026-06-11,760.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Kot Momin Mandi,potato,2026-11-29,2400.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Kot Momin Mandi,tomato,2025-06-20,1520.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Kot Momin Mandi,tomato,2025-08-08,2900.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Kot Momin Mandi,tomato,2025-11-17,3780.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Kot Momin Mandi,tomato,2026-11-29,4600.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Lahore Mandi,mango,2025-09-13,11900.0,False,https://web.archive.org/web/20250913041644id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Lahore Mandi,mango,2026-05-15,11100.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Lahore Mandi,mango,2026-07-19,11100.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Lahore Mandi,mango,2026-08-13,11560.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Lahore Mandi,potato,2025-09-13,2900.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Lahore Mandi,potato,2025-10-10,3100.0,False,https://web.archive.org/web/20251009210425id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Lahore Mandi,potato,2026-02-14,760.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Lahore Mandi,potato,2026-06-11,680.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Lahore Mandi,potato,2026-11-29,2900.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Lahore Mandi,tomato,2025-06-20,1300.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Lahore Mandi,tomato,2025-08-08,3300.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Lahore Mandi,tomato,2025-11-17,4200.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Lahore Mandi,tomato,2026-11-29,3800.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Layyah Mandi,cotton,2025-09-13,6800.0,False,https://web.archive.org/web/20250913043309id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=49
+Layyah Mandi,maize,2025-09-08,2600.0,False,https://web.archive.org/web/20250908161836id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=17
+Layyah Mandi,maize,2025-09-09,2560.0,False,https://web.archive.org/web/20250909100426id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=17
+Layyah Mandi,mango,2025-09-13,6600.0,False,https://web.archive.org/web/20250913041644id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Layyah Mandi,mango,2026-05-15,9240.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Layyah Mandi,mango,2026-07-19,10120.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Layyah Mandi,mango,2026-07-20,10120.0,False,https://web.archive.org/web/20260720103328id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Layyah Mandi,mango,2026-08-13,10880.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Layyah Mandi,potato,2025-09-13,2500.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Layyah Mandi,potato,2026-02-14,760.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Layyah Mandi,potato,2026-06-11,860.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Layyah Mandi,potato,2026-11-29,3220.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Layyah Mandi,tomato,2025-06-20,1500.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Layyah Mandi,tomato,2025-08-08,2200.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Layyah Mandi,tomato,2025-11-17,3800.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Layyah Mandi,tomato,2026-11-29,3600.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Layyah Mandi,wheat,2025-09-08,3200.0,False,https://web.archive.org/web/20250908145906id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=1
+Layyah Mandi,wheat,2026-02-07,4100.0,False,https://web.archive.org/web/20260207162419id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=1
+Lodhran Mandi,cotton,2026-11-29,7990.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=49
+Lodhran Mandi,maize,2026-11-29,2250.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=17
+Lodhran Mandi,mango,2025-09-13,9800.0,False,https://web.archive.org/web/20250913041644id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Lodhran Mandi,mango,2026-05-15,9800.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Lodhran Mandi,mango,2026-07-19,8200.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Lodhran Mandi,mango,2026-08-13,8400.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Lodhran Mandi,potato,2025-09-13,2920.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Lodhran Mandi,potato,2026-02-14,500.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Lodhran Mandi,potato,2026-06-11,520.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Lodhran Mandi,potato,2026-11-29,3040.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Lodhran Mandi,rice,2026-11-29,4100.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=5
+Lodhran Mandi,tomato,2025-06-20,1120.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Lodhran Mandi,tomato,2025-08-08,1960.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Lodhran Mandi,tomato,2025-11-17,3120.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Lodhran Mandi,tomato,2026-11-29,3000.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Lodhran Mandi,wheat,2026-02-07,3000.0,False,https://web.archive.org/web/20260207162419id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=1
+Lodhran Mandi,wheat,2026-11-29,4640.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=1
+Mailsi Mandi,cotton,2026-08-13,8500.0,False,https://web.archive.org/web/20260813085521id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=49
+Mailsi Mandi,cotton,2026-11-29,7600.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=49
+Mailsi Mandi,maize,2026-11-29,2500.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=17
+Mailsi Mandi,mango,2026-05-15,8200.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Mailsi Mandi,mango,2026-07-19,8200.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Mailsi Mandi,mango,2026-07-20,6800.0,False,https://web.archive.org/web/20260720103328id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Mailsi Mandi,mango,2026-08-13,6600.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Mailsi Mandi,potato,2026-06-11,480.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Mailsi Mandi,potato,2026-11-29,2900.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Mailsi Mandi,tomato,2025-06-20,1240.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Mailsi Mandi,tomato,2025-08-08,2360.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Mailsi Mandi,tomato,2025-11-17,3100.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Mailsi Mandi,tomato,2026-11-29,3440.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Mianwali Mandi,mango,2026-05-15,10440.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Mianwali Mandi,mango,2026-07-19,9720.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Mianwali Mandi,mango,2026-08-13,7020.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Mianwali Mandi,potato,2025-09-13,2720.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Mianwali Mandi,potato,2026-02-14,800.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Mianwali Mandi,potato,2026-06-11,680.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Mianwali Mandi,potato,2026-11-29,2700.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Mianwali Mandi,tomato,2025-06-20,1280.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Mianwali Mandi,tomato,2025-08-08,2520.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Mianwali Mandi,tomato,2025-11-17,3600.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Mianwali Mandi,tomato,2026-11-29,3700.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Mianwali Mandi,wheat,2025-09-08,2980.0,False,https://web.archive.org/web/20250908145906id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=1
+Mianwali Mandi,wheat,2026-02-07,4600.0,False,https://web.archive.org/web/20260207162419id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=1
+Multan Mandi,maize,2025-09-08,2950.0,False,https://web.archive.org/web/20250908161836id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=17
+Multan Mandi,maize,2025-09-09,2950.0,False,https://web.archive.org/web/20250909100426id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=17
+Multan Mandi,maize,2026-11-29,2850.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=17
+Multan Mandi,mango,2026-05-15,11000.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Multan Mandi,mango,2026-07-19,9000.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Multan Mandi,mango,2026-08-13,8600.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Multan Mandi,potato,2025-09-13,3000.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Multan Mandi,potato,2026-02-14,520.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Multan Mandi,potato,2026-11-29,2900.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Multan Mandi,tomato,2025-06-20,1180.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Multan Mandi,tomato,2025-08-08,2000.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Multan Mandi,tomato,2025-11-17,3200.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Multan Mandi,tomato,2026-11-29,3440.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Multan Mandi,wheat,2025-09-08,2990.0,False,https://web.archive.org/web/20250908145906id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=1
+Nankana Sahib Mandi,mango,2026-05-15,10620.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Nankana Sahib Mandi,mango,2026-07-19,11400.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Nankana Sahib Mandi,mango,2026-08-13,10980.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Nankana Sahib Mandi,potato,2025-09-13,3000.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Nankana Sahib Mandi,potato,2026-02-14,720.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Nankana Sahib Mandi,potato,2026-06-11,720.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Nankana Sahib Mandi,potato,2026-11-29,2760.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Nankana Sahib Mandi,tomato,2025-06-20,1480.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Nankana Sahib Mandi,tomato,2025-08-08,3140.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Nankana Sahib Mandi,tomato,2025-11-17,4500.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Nankana Sahib Mandi,tomato,2026-11-29,3600.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Okara Mandi,maize,2025-09-08,2459.2,False,https://web.archive.org/web/20250908161836id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=17
+Okara Mandi,maize,2025-09-09,2674.0,False,https://web.archive.org/web/20250909100426id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=17
+Okara Mandi,mango,2025-09-13,10700.0,False,https://web.archive.org/web/20250913041644id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Okara Mandi,mango,2026-07-19,11500.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Okara Mandi,mango,2026-08-13,11100.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Okara Mandi,potato,2025-09-13,2700.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Okara Mandi,potato,2026-02-14,560.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Okara Mandi,potato,2026-11-29,2700.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Okara Mandi,tomato,2025-06-20,1300.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Okara Mandi,tomato,2025-08-08,2900.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Okara Mandi,tomato,2025-11-17,4100.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Okara Mandi,tomato,2026-11-29,3100.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Pakpattan Mandi,maize,2025-09-09,3240.0,False,https://web.archive.org/web/20250909100426id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=17
+Pakpattan Mandi,mango,2026-08-13,7480.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Pakpattan Mandi,potato,2025-09-13,2727.2,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Pakpattan Mandi,potato,2026-02-14,600.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Pakpattan Mandi,potato,2026-11-29,2640.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Pakpattan Mandi,tomato,2025-06-20,1304.4,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Pakpattan Mandi,tomato,2025-08-08,2782.4,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Pakpattan Mandi,tomato,2026-11-29,3280.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Pakpattan Mandi,wheat,2025-09-08,3025.2,False,https://web.archive.org/web/20250908145906id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=1
+Qadirpur Ran Mandi,potato,2026-02-14,520.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Qadirpur Ran Mandi,potato,2026-11-29,2900.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Qadirpur Ran Mandi,tomato,2025-08-08,2360.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Qadirpur Ran Mandi,tomato,2026-11-29,3440.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Rahim Yar Khan Mandi,potato,2025-09-13,2982.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Rahim Yar Khan Mandi,potato,2026-02-14,618.4,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Rahim Yar Khan Mandi,potato,2026-06-11,690.8,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Rahim Yar Khan Mandi,potato,2026-11-29,3000.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Rahim Yar Khan Mandi,tomato,2025-06-20,1311.2,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Rahim Yar Khan Mandi,tomato,2025-08-08,2359.6,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Rahim Yar Khan Mandi,tomato,2025-11-17,3572.4,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Rahim Yar Khan Mandi,tomato,2026-11-29,2962.4,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Rahim Yar Khan Mandi,wheat,2025-09-08,3000.0,False,https://web.archive.org/web/20250908145906id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=1
+Rajanpur Mandi,mango,2026-05-15,8900.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Rajanpur Mandi,mango,2026-07-19,7400.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Rajanpur Mandi,mango,2026-07-20,8400.0,False,https://web.archive.org/web/20260720103328id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Rajanpur Mandi,potato,2025-09-13,3000.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Rajanpur Mandi,potato,2026-02-14,720.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Rajanpur Mandi,potato,2026-06-11,920.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Rajanpur Mandi,potato,2026-11-29,3000.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Rajanpur Mandi,tomato,2025-06-20,1040.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Rajanpur Mandi,tomato,2025-08-08,2020.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Rajanpur Mandi,tomato,2025-11-17,3360.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Rajanpur Mandi,tomato,2026-11-29,2900.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Rawalpindi Mandi,maize,2025-09-08,2900.0,False,https://web.archive.org/web/20250908161836id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=17
+Rawalpindi Mandi,maize,2025-09-09,2900.0,False,https://web.archive.org/web/20250909100426id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=17
+Rawalpindi Mandi,maize,2026-06-06,3740.0,False,https://web.archive.org/web/20260606014158id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=17
+Rawalpindi Mandi,maize,2026-11-29,3200.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=17
+Rawalpindi Mandi,mango,2025-09-13,10380.0,False,https://web.archive.org/web/20250913041644id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Rawalpindi Mandi,mango,2026-05-15,12540.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Rawalpindi Mandi,mango,2026-07-19,10560.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Rawalpindi Mandi,mango,2026-07-20,9820.0,False,https://web.archive.org/web/20260720103328id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Rawalpindi Mandi,mango,2026-08-13,10360.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Rawalpindi Mandi,potato,2025-09-13,2700.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Rawalpindi Mandi,potato,2026-02-14,820.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Rawalpindi Mandi,potato,2026-06-11,820.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Rawalpindi Mandi,potato,2026-11-29,2820.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Rawalpindi Mandi,tomato,2025-06-20,1060.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Rawalpindi Mandi,tomato,2025-08-08,2620.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Rawalpindi Mandi,tomato,2025-11-17,4180.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Rawalpindi Mandi,tomato,2026-11-29,3540.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Rawalpindi Mandi,wheat,2026-02-07,5240.0,False,https://web.archive.org/web/20260207162419id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=1
+Rawalpindi Mandi,wheat,2026-11-29,5640.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=1
+Sahiwal Mandi,maize,2025-09-08,2540.0,False,https://web.archive.org/web/20250908161836id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=17
+Sahiwal Mandi,maize,2025-09-09,2660.0,False,https://web.archive.org/web/20250909100426id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=17
+Sahiwal Mandi,maize,2026-06-06,2800.0,False,https://web.archive.org/web/20260606014158id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=17
+Sahiwal Mandi,maize,2026-11-29,2660.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=17
+Sahiwal Mandi,mango,2025-09-13,12740.0,False,https://web.archive.org/web/20250913041644id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Sahiwal Mandi,mango,2026-05-15,10280.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Sahiwal Mandi,mango,2026-07-19,11540.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Sahiwal Mandi,mango,2026-08-13,11100.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Sahiwal Mandi,potato,2025-09-13,2560.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Sahiwal Mandi,potato,2026-02-14,560.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Sahiwal Mandi,potato,2026-06-11,600.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Sahiwal Mandi,potato,2026-11-29,2800.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Sahiwal Mandi,tomato,2025-06-20,1340.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Sahiwal Mandi,tomato,2025-11-17,4000.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Sahiwal Mandi,tomato,2026-11-29,3140.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Sahiwal Mandi,wheat,2025-09-08,2740.0,False,https://web.archive.org/web/20250908145906id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=1
+Sangla Hill Mandi,mango,2026-05-15,10620.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Sangla Hill Mandi,mango,2026-08-13,10980.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Sangla Hill Mandi,potato,2025-09-13,2760.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Sangla Hill Mandi,potato,2026-02-14,720.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Sangla Hill Mandi,potato,2026-11-29,2760.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Sangla Hill Mandi,tomato,2025-06-20,1280.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Sangla Hill Mandi,tomato,2026-11-29,3600.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Sarai Alamgir Mandi,mango,2025-09-13,8740.0,False,https://web.archive.org/web/20250913041644id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Sarai Alamgir Mandi,mango,2026-05-15,10760.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Sarai Alamgir Mandi,mango,2026-07-19,11680.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Sarai Alamgir Mandi,mango,2026-07-20,10080.0,False,https://web.archive.org/web/20260720103328id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Sarai Alamgir Mandi,mango,2026-08-13,11680.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Sarai Alamgir Mandi,potato,2025-09-13,2960.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Sarai Alamgir Mandi,potato,2026-02-14,840.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Sarai Alamgir Mandi,potato,2026-06-11,760.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Sarai Alamgir Mandi,potato,2026-11-29,2960.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Sarai Alamgir Mandi,tomato,2025-06-20,1880.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Sarai Alamgir Mandi,tomato,2025-08-08,3120.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Sarai Alamgir Mandi,tomato,2025-11-17,4480.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Sarai Alamgir Mandi,tomato,2026-11-29,4120.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Sargodha Mandi,mango,2025-09-13,7800.0,False,https://web.archive.org/web/20250913041644id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Sargodha Mandi,mango,2026-05-15,12600.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Sargodha Mandi,mango,2026-08-13,9000.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Sargodha Mandi,potato,2025-09-13,2700.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Sargodha Mandi,potato,2026-02-14,720.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Sargodha Mandi,potato,2026-06-11,680.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Sargodha Mandi,tomato,2025-06-20,1280.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Sargodha Mandi,tomato,2025-08-08,2900.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Sargodha Mandi,tomato,2025-11-17,3780.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Sargodha Mandi,wheat,2025-09-08,2950.0,False,https://web.archive.org/web/20250908145906id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=1
+Sheikhupura Mandi,mango,2026-05-15,11100.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Sheikhupura Mandi,potato,2026-11-29,2620.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Sheikhupura Mandi,tomato,2025-11-17,4000.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Sheikhupura Mandi,tomato,2026-11-29,3620.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Sialkot Mandi,maize,2025-09-08,2350.0,False,https://web.archive.org/web/20250908161836id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=17
+Sialkot Mandi,maize,2025-09-09,2350.0,False,https://web.archive.org/web/20250909100426id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=17
+Sialkot Mandi,mango,2025-09-13,7100.0,False,https://web.archive.org/web/20250913041644id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Sialkot Mandi,mango,2026-05-15,9680.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Sialkot Mandi,mango,2026-07-19,9500.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Sialkot Mandi,mango,2026-07-20,9500.0,False,https://web.archive.org/web/20260720103328id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Sialkot Mandi,mango,2026-08-13,10700.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Sialkot Mandi,potato,2025-09-13,2820.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Sialkot Mandi,potato,2026-02-14,760.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Sialkot Mandi,potato,2026-06-11,680.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Sialkot Mandi,potato,2026-11-29,2760.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Sialkot Mandi,tomato,2025-06-20,1340.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Sialkot Mandi,tomato,2025-08-08,2900.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Sialkot Mandi,tomato,2025-11-17,3680.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Sialkot Mandi,tomato,2026-11-29,3940.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Sialkot Mandi,wheat,2025-09-08,2025.2,False,https://web.archive.org/web/20250908145906id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=1
+Sialkot Mandi,wheat,2026-02-07,2900.0,False,https://web.archive.org/web/20260207162419id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=1
+Talagang Mandi,mango,2025-09-13,9000.0,False,https://web.archive.org/web/20250913041644id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Talagang Mandi,mango,2026-05-15,10360.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Talagang Mandi,mango,2026-07-19,11360.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Talagang Mandi,mango,2026-07-20,9320.0,False,https://web.archive.org/web/20260720103328id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Talagang Mandi,potato,2025-09-13,3120.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Talagang Mandi,potato,2026-02-14,840.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Talagang Mandi,potato,2026-06-11,800.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Talagang Mandi,potato,2026-11-29,2960.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Talagang Mandi,tomato,2025-06-20,1440.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Talagang Mandi,tomato,2025-08-08,3120.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Talagang Mandi,tomato,2025-11-17,4840.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Talagang Mandi,tomato,2026-11-29,4040.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Tandlianwala Mandi,mango,2026-05-15,13200.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Tandlianwala Mandi,mango,2026-07-19,7600.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Tandlianwala Mandi,mango,2026-07-20,8000.0,False,https://web.archive.org/web/20260720103328id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Tandlianwala Mandi,mango,2026-08-13,13200.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Tandlianwala Mandi,potato,2025-09-13,2600.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Tandlianwala Mandi,potato,2026-02-14,760.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Tandlianwala Mandi,potato,2026-11-29,2800.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Tandlianwala Mandi,tomato,2025-06-20,1200.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Tandlianwala Mandi,tomato,2025-08-08,3000.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Tandlianwala Mandi,tomato,2025-11-17,3840.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Tandlianwala Mandi,tomato,2026-11-29,3840.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Taunsa Mandi,mango,2026-05-15,11400.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Taunsa Mandi,mango,2026-07-19,9500.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Taunsa Mandi,potato,2025-09-13,3300.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Taunsa Mandi,potato,2026-02-14,920.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Taunsa Mandi,potato,2026-06-11,1080.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Taunsa Mandi,potato,2026-11-29,3100.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Taunsa Mandi,tomato,2025-06-20,1520.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Taunsa Mandi,tomato,2025-08-08,2700.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Taunsa Mandi,tomato,2025-11-17,4300.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Taunsa Mandi,tomato,2026-11-29,3700.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Vehari Mandi,cotton,2026-08-13,8500.0,False,https://web.archive.org/web/20260813085521id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=49
+Vehari Mandi,cotton,2026-11-29,7900.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=49
+Vehari Mandi,maize,2026-11-29,2300.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=17
+Vehari Mandi,mango,2025-09-13,7360.0,False,https://web.archive.org/web/20250913041644id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Vehari Mandi,mango,2026-05-15,9300.0,False,https://web.archive.org/web/20260515173437id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=56
+Vehari Mandi,mango,2026-07-19,8600.0,False,https://web.archive.org/web/20260719151502id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Vehari Mandi,mango,2026-08-13,6500.0,False,https://web.archive.org/web/20260813093751id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=48
+Vehari Mandi,potato,2025-09-13,3160.0,False,https://web.archive.org/web/20250913050944id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Vehari Mandi,potato,2026-02-14,620.0,False,https://web.archive.org/web/20260214171855id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Vehari Mandi,potato,2026-06-11,520.0,False,https://web.archive.org/web/20260611041743id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Vehari Mandi,potato,2026-11-29,2900.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Vehari Mandi,tomato,2025-06-20,1080.0,False,https://web.archive.org/web/20250620134500id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Vehari Mandi,tomato,2025-08-08,2360.0,False,https://web.archive.org/web/20250808141900id_/http://amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Vehari Mandi,tomato,2025-11-17,3400.0,False,https://web.archive.org/web/20251117160859id_/http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Vehari Mandi,tomato,2026-11-29,3440.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26
+Wazirabad Mandi,potato,2026-11-29,2760.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=21
+Wazirabad Mandi,tomato,2026-11-29,3900.0,False,http://www.amis.pk/ViewPrices.aspx?searchType=0&commodityId=26

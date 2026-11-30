@@ -1,0 +1,2 @@
+# Only needed to re-import official source documents (scripts/import_crs_yields.py).
+pdfplumber==0.11.11

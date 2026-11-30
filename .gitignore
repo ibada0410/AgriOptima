@@ -1,0 +1,32 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+*.keystore
+mobile/android/key.properties
+mobile/android/local.properties
+
+# python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# local databases and caches
+*.db
+data/graph/osm_cache/
+data/raw/weather_cache/
+agrioptima_artifacts.zip
+
+# trained models are rebuilt with `make train`
+ml/artifacts/*.joblib
+
+# flutter
+mobile/.dart_tool/
+mobile/build/
+mobile/.flutter-plugins-dependencies

@@ -1,0 +1,11 @@
+line-length = 120
+target-version = "py311"
+extend-exclude = ["notebooks", "mobile", ".venv"]
+
+[lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["B008", "E741", "B905"]
+
+[lint.isort]
+known-first-party = ["agrioptima_ml", "app"]
+known-local-folder = ["conftest"]

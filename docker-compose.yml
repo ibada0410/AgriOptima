@@ -1,0 +1,55 @@
+# Usage:  copy .env.example to .env, set POSTGRES_PASSWORD and JWT_SECRET, then
+#   docker compose run --rm api python -m agrioptima_ml.pipeline --all     # train once
+#   docker compose up --build
+# Database admin UI (optional):  docker compose --profile tools up adminer
+
+name: agrioptima
+
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-agrioptima}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: ${POSTGRES_DB:-agrioptima}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      # -h 127.0.0.1 matters: during first-run initialisation Postgres listens only on its
+      # local socket, so a socket check reports "healthy" before the API can connect.
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      ENVIRONMENT: ${ENVIRONMENT:-development}
+      # NB: keep the password URL-safe (letters and digits), it is placed inside a URL.
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-agrioptima}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB:-agrioptima}
+      JWT_SECRET: ${JWT_SECRET:?set JWT_SECRET in .env}
+      JWT_EXPIRE_MINUTES: ${JWT_EXPIRE_MINUTES:-10080}
+      CORS_ORIGINS: ${CORS_ORIGINS:-}
+      RATE_LIMIT_PER_MINUTE: ${RATE_LIMIT_PER_MINUTE:-0}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+    ports:
+      - "${API_PORT:-8000}:8000"
+    volumes:
+      - ./data:/app/data
+      - ./ml/artifacts:/app/ml/artifacts
+
+  adminer:
+    image: adminer:4
+    profiles: ["tools"]
+    depends_on: [db]
+    ports:
+      - "127.0.0.1:8080:8080"
+
+volumes:
+  pgdata:

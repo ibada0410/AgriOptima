@@ -1,0 +1,40 @@
+{
+  "kriging_best_variogram_equal": true,
+  "kriging_max_abs_diff": {
+    "rmse": 0.0,
+    "mae": 0.0,
+    "r2": 0.0
+  },
+  "yield_selected_models_equal": true,
+  "yield_selected": {
+    "notebook": {
+      "wheat": "xgboost",
+      "rice": "ridge",
+      "cotton": "lightgbm",
+      "maize": "xgboost",
+      "sugarcane": "ridge"
+    },
+    "pipeline": {
+      "wheat": "xgboost",
+      "rice": "ridge",
+      "cotton": "lightgbm",
+      "maize": "xgboost",
+      "sugarcane": "ridge"
+    }
+  },
+  "yield_max_abs_diff": {
+    "r2": 0.0,
+    "rmse": 0.0,
+    "mae": 0.0,
+    "mape": 0.0
+  },
+  "coverage_max_abs_diff": {
+    "coverage_raw": 0.0,
+    "coverage_calibrated": 0.0,
+    "band_width_calibrated": 0.0,
+    "conformal_q": 0.0
+  },
+  "season_features.csv_max_abs_diff": 0.0,
+  "district_soil.csv_max_abs_diff": 0.0,
+  "suitability_table.csv_max_abs_diff": 0.0
+}

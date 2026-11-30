@@ -1,0 +1,11 @@
+**/.env
+**/.env.*
+**/__pycache__
+**/*.pyc
+**/*.db
+.venv
+.git
+mobile
+notebooks
+docs
+data/graph/osm_cache

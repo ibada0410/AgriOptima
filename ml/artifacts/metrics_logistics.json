@@ -1,0 +1,224 @@
+{
+  "graph": {
+    "nodes": 20590,
+    "edges": 39581,
+    "source": "osm",
+    "synthetic": false,
+    "roughness_synthetic": true,
+    "roughness_tagged_share": 0.029
+  },
+  "machine": {
+    "python": "3.12.10",
+    "system": "Windows",
+    "note": "Runtimes depend on the machine; nodes expanded and costs do not."
+  },
+  "crop": "tomato",
+  "temperature_c": 30.0,
+  "road_graph": [
+    {
+      "preset": "balanced",
+      "queries": 50,
+      "all_costs_match_networkx": true,
+      "max_relative_cost_difference": 0.0,
+      "mean_runtime_ms": {
+        "dijkstra": 20.425,
+        "astar": 10.9232,
+        "networkx": 29.8815
+      },
+      "median_runtime_ms": {
+        "dijkstra": 21.3037,
+        "astar": 8.3668,
+        "networkx": 32.5871
+      },
+      "mean_nodes_expanded": {
+        "dijkstra": 10945.3,
+        "astar": 4333.6
+      }
+    },
+    {
+      "preset": "fastest",
+      "queries": 50,
+      "all_costs_match_networkx": true,
+      "max_relative_cost_difference": 0.0,
+      "mean_runtime_ms": {
+        "dijkstra": 18.7046,
+        "astar": 10.8442,
+        "networkx": 28.6493
+      },
+      "median_runtime_ms": {
+        "dijkstra": 20.7091,
+        "astar": 8.4336,
+        "networkx": 33.2212
+      },
+      "mean_nodes_expanded": {
+        "dijkstra": 10949.0,
+        "astar": 4894.6
+      }
+    },
+    {
+      "preset": "cheapest",
+      "queries": 50,
+      "all_costs_match_networkx": true,
+      "max_relative_cost_difference": 0.0,
+      "mean_runtime_ms": {
+        "dijkstra": 19.3249,
+        "astar": 8.2121,
+        "networkx": 29.7641
+      },
+      "median_runtime_ms": {
+        "dijkstra": 20.0487,
+        "astar": 6.4517,
+        "networkx": 32.7976
+      },
+      "mean_nodes_expanded": {
+        "dijkstra": 10983.4,
+        "astar": 3471.5
+      }
+    },
+    {
+      "preset": "gentlest",
+      "queries": 50,
+      "all_costs_match_networkx": true,
+      "max_relative_cost_difference": 0.0,
+      "mean_runtime_ms": {
+        "dijkstra": 22.1666,
+        "astar": 18.0538,
+        "networkx": 33.0711
+      },
+      "median_runtime_ms": {
+        "dijkstra": 23.8552,
+        "astar": 13.738,
+        "networkx": 35.5299
+      },
+      "mean_nodes_expanded": {
+        "dijkstra": 10882.7,
+        "astar": 6914.8
+      }
+    },
+    {
+      "preset": "freshest",
+      "queries": 50,
+      "all_costs_match_networkx": true,
+      "max_relative_cost_difference": 0.0,
+      "mean_runtime_ms": {
+        "dijkstra": 20.2506,
+        "astar": 12.8278,
+        "networkx": 29.5169
+      },
+      "median_runtime_ms": {
+        "dijkstra": 21.6471,
+        "astar": 9.8812,
+        "networkx": 29.8422
+      },
+      "mean_nodes_expanded": {
+        "dijkstra": 10936.3,
+        "astar": 5702.4
+      }
+    }
+  ],
+  "pareto": {
+    "queries": 8,
+    "mean_runtime_ms": 1335.81,
+    "max_runtime_ms": 3058.26,
+    "mean_front_size": 19.5,
+    "max_front_size": 28,
+    "mean_labels_expanded": 20825.9,
+    "truncated_queries": 7,
+    "extremes_match_dijkstra": true,
+    "caps": {
+      "max_labels_per_node": 12,
+      "max_total_labels": 150000,
+      "max_routes": 8
+    }
+  },
+  "scaling": [
+    {
+      "nodes": 500,
+      "edges": 2444,
+      "preset": "balanced",
+      "queries": 100,
+      "all_costs_match_networkx": true,
+      "max_relative_cost_difference": 0.0,
+      "mean_runtime_ms": {
+        "dijkstra": 0.5317,
+        "astar": 0.3949,
+        "networkx": 0.919
+      },
+      "median_runtime_ms": {
+        "dijkstra": 0.4596,
+        "astar": 0.3612,
+        "networkx": 0.8604
+      },
+      "mean_nodes_expanded": {
+        "dijkstra": 239.2,
+        "astar": 107.2
+      }
+    },
+    {
+      "nodes": 1995,
+      "edges": 9714,
+      "preset": "balanced",
+      "queries": 100,
+      "all_costs_match_networkx": true,
+      "max_relative_cost_difference": 0.0,
+      "mean_runtime_ms": {
+        "dijkstra": 2.8771,
+        "astar": 1.6231,
+        "networkx": 4.5292
+      },
+      "median_runtime_ms": {
+        "dijkstra": 2.7958,
+        "astar": 1.5154,
+        "networkx": 4.5921
+      },
+      "mean_nodes_expanded": {
+        "dijkstra": 1097.9,
+        "astar": 490.9
+      }
+    },
+    {
+      "nodes": 7973,
+      "edges": 38616,
+      "preset": "balanced",
+      "queries": 30,
+      "all_costs_match_networkx": true,
+      "max_relative_cost_difference": 0.0,
+      "mean_runtime_ms": {
+        "dijkstra": 17.9447,
+        "astar": 10.9355,
+        "networkx": 25.3609
+      },
+      "median_runtime_ms": {
+        "dijkstra": 17.2184,
+        "astar": 8.6382,
+        "networkx": 22.7477
+      },
+      "mean_nodes_expanded": {
+        "dijkstra": 4303.3,
+        "astar": 2128.1
+      }
+    },
+    {
+      "nodes": 31986,
+      "edges": 155314,
+      "preset": "balanced",
+      "queries": 30,
+      "all_costs_match_networkx": true,
+      "max_relative_cost_difference": 0.0,
+      "mean_runtime_ms": {
+        "dijkstra": 70.9991,
+        "astar": 35.6331,
+        "networkx": 102.5239
+      },
+      "median_runtime_ms": {
+        "dijkstra": 61.2989,
+        "astar": 34.0226,
+        "networkx": 105.732
+      },
+      "mean_nodes_expanded": {
+        "dijkstra": 16861.3,
+        "astar": 6955.2
+      }
+    }
+  ]
+}

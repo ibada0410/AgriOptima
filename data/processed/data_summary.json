@@ -1,0 +1,18 @@
+{
+  "weather_is_synthetic": false,
+  "yields_are_synthetic": false,
+  "districts": 14,
+  "crops": [
+    "wheat",
+    "rice",
+    "cotton",
+    "maize",
+    "sugarcane"
+  ],
+  "years": [
+    1985,
+    2025
+  ],
+  "season_feature_rows": 1610,
+  "yield_rows": 2285
+}
