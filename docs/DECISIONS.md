@@ -256,6 +256,10 @@ mandi lot, and the Urdu screens with Urdu server warnings. Notes for repeating i
 permission, which must be allowed; Google's "location accuracy" consent can be declined. **Not run on a
 physical phone; iOS was never built.**
 
+Re-run on 2026-12-01 after the redesign: the app installed, got the location permission and signed up, but
+the emulator's System UI kept freezing (44 "not responding" notices, no network for map tiles) and the run
+hit its 8-minute limit. The 34 widget tests and the live end-to-end test pass on the new design.
+
 ## 14. Python and packaging
 
 * Code targets Python 3.11+. The Docker image uses 3.11; `make setup train test lint` was run on 3.11 in a

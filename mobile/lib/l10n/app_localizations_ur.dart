@@ -74,7 +74,8 @@ class AppLocalizationsUr extends AppLocalizations {
   String get retry => 'دوبارہ کوشش کریں';
 
   @override
-  String get offlineShowing => 'انٹرنیٹ نہیں: محفوظ شدہ نتائج دکھائے جا رہے ہیں';
+  String get offlineShowing =>
+      'انٹرنیٹ نہیں: محفوظ شدہ نتائج دکھائے جا رہے ہیں';
 
   @override
   String lastUpdated(String time) {
@@ -82,13 +83,15 @@ class AppLocalizationsUr extends AppLocalizations {
   }
 
   @override
-  String get errorOffline => 'سرور سے رابطہ نہیں ہو سکا۔ انٹرنیٹ اور ترتیبات میں سرور کا پتہ چیک کریں۔';
+  String get errorOffline =>
+      'سرور سے رابطہ نہیں ہو سکا۔ انٹرنیٹ اور ترتیبات میں سرور کا پتہ چیک کریں۔';
 
   @override
   String get errorServer => 'سرور میں خرابی ہے۔ بعد میں کوشش کریں۔';
 
   @override
-  String get errorNotReady => 'سرور ابھی تیار نہیں۔ اس کے ماڈل تیار کرنا ضروری ہے۔';
+  String get errorNotReady =>
+      'سرور ابھی تیار نہیں۔ اس کے ماڈل تیار کرنا ضروری ہے۔';
 
   @override
   String get errorUnauthorized => 'براہ کرم دوبارہ لاگ اِن کریں۔';
@@ -100,7 +103,8 @@ class AppLocalizationsUr extends AppLocalizations {
   String get welcomeTitle => 'سمجھداری سے کاشت کریں';
 
   @override
-  String get welcomeBody => 'اپنی مٹی دیکھیں، فصل چنیں، زمین کا منصوبہ بنائیں اور فصل کے لیے بہترین منڈی تلاش کریں۔';
+  String get welcomeBody =>
+      'اپنی مٹی دیکھیں، فصل چنیں، زمین کا منصوبہ بنائیں اور فصل کے لیے بہترین منڈی تلاش کریں۔';
 
   @override
   String get welcomeSoil => 'آپ کے اپنے کھیت کی مٹی کی صحت';
@@ -142,7 +146,8 @@ class AppLocalizationsUr extends AppLocalizations {
   String get noAccount => 'میں نیا ہوں';
 
   @override
-  String get usernameInvalid => 'بغیر خالی جگہ کے کم از کم 3 انگریزی حروف یا ہندسے لکھیں';
+  String get usernameInvalid =>
+      'بغیر خالی جگہ کے کم از کم 3 انگریزی حروف یا ہندسے لکھیں';
 
   @override
   String get passwordShort => 'پاس ورڈ کم از کم 8 حروف کا ہو';
@@ -181,7 +186,8 @@ class AppLocalizationsUr extends AppLocalizations {
   String get apiUrl => 'سرور کا پتہ';
 
   @override
-  String get apiUrlHelp => 'وائی فائی پر فون کے لیے مثال: http://192.168.1.20:8000';
+  String get apiUrlHelp =>
+      'وائی فائی پر فون کے لیے مثال: http://192.168.1.20:8000';
 
   @override
   String get testConnection => 'رابطہ جانچیں';
@@ -278,7 +284,8 @@ class AppLocalizationsUr extends AppLocalizations {
   String get locationOff => 'اس فون پر لوکیشن بند ہے۔';
 
   @override
-  String get locationFailed => 'آپ کی جگہ معلوم نہیں ہو سکی۔ نقشے پر نشان لگائیں۔';
+  String get locationFailed =>
+      'آپ کی جگہ معلوم نہیں ہو سکی۔ نقشے پر نشان لگائیں۔';
 
   @override
   String get pickLocation => 'اپنے کھیت پر نشان لگائیں';
@@ -298,7 +305,8 @@ class AppLocalizationsUr extends AppLocalizations {
   String get noFarmTitle => 'ابھی کوئی کھیت نہیں';
 
   @override
-  String get noFarmBody => 'مٹی کی صحت، فصل کا مشورہ اور منڈی کا راستہ دیکھنے کے لیے اپنا کھیت شامل کریں۔';
+  String get noFarmBody =>
+      'مٹی کی صحت، فصل کا مشورہ اور منڈی کا راستہ دیکھنے کے لیے اپنا کھیت شامل کریں۔';
 
   @override
   String nearDistrict(String district) {
@@ -349,19 +357,23 @@ class AppLocalizationsUr extends AppLocalizations {
   }
 
   @override
-  String get outsideArea => 'آپ کا کھیت نمونوں والے علاقے سے باہر ہے، اس لیے یہ اعداد صرف اندازہ ہیں۔';
+  String get outsideArea =>
+      'آپ کا کھیت نمونوں والے علاقے سے باہر ہے، اس لیے یہ اعداد صرف اندازہ ہیں۔';
 
   @override
-  String get soilCat_acidic => 'تیزابی۔ پنجاب میں غیر معمولی؛ مٹی کا ٹیسٹ کروائیں۔';
+  String get soilCat_acidic =>
+      'تیزابی۔ پنجاب میں غیر معمولی؛ مٹی کا ٹیسٹ کروائیں۔';
 
   @override
   String get soilCat_neutral => 'معتدل۔ زیادہ تر فصلوں کے لیے اچھی۔';
 
   @override
-  String get soilCat_slightly_alkaline => 'ہلکی کلراٹھی (الکلائن)، پنجاب میں عام ہے۔';
+  String get soilCat_slightly_alkaline =>
+      'ہلکی کلراٹھی (الکلائن)، پنجاب میں عام ہے۔';
 
   @override
-  String get soilCat_strongly_alkaline => 'زیادہ کلراٹھی۔ کچھ فصلوں کو مشکل ہو سکتی ہے؛ جپسم کے بارے میں پوچھیں۔';
+  String get soilCat_strongly_alkaline =>
+      'زیادہ کلراٹھی۔ کچھ فصلوں کو مشکل ہو سکتی ہے؛ جپسم کے بارے میں پوچھیں۔';
 
   @override
   String get soilCat_low => 'نائٹروجن کم ہے۔ فصل کو کھاد کی ضرورت ہوگی۔';
@@ -405,7 +417,8 @@ class AppLocalizationsUr extends AppLocalizations {
   String get suitability => 'موزونیت';
 
   @override
-  String get suitabilityHelp => '1.00 فصل کی عام سطح ہے۔ زیادہ کا مطلب ہے کہ یہاں فصل اچھی رہتی ہے۔';
+  String get suitabilityHelp =>
+      '1.00 فصل کی عام سطح ہے۔ زیادہ کا مطلب ہے کہ یہاں فصل اچھی رہتی ہے۔';
 
   @override
   String get rating_good => 'اچھی';
@@ -537,7 +550,8 @@ class AppLocalizationsUr extends AppLocalizations {
   String get waterAvailable => 'دستیاب پانی (ایکڑ انچ)';
 
   @override
-  String get waterHelp => 'پورے موسم کا کل پانی۔ ایک ایکڑ انچ ایک ایکڑ کو ایک انچ گہرا بھرتا ہے۔';
+  String get waterHelp =>
+      'پورے موسم کا کل پانی۔ ایک ایکڑ انچ ایک ایکڑ کو ایک انچ گہرا بھرتا ہے۔';
 
   @override
   String get riskTitle => 'منصوبہ کتنا محتاط ہو؟';
@@ -560,7 +574,8 @@ class AppLocalizationsUr extends AppLocalizations {
   String get includeVegetables => 'آلو اور ٹماٹر شامل کریں';
 
   @override
-  String get includeVegetablesHelp => 'ان کی پیداوار ضلعی ریکارڈ سے لی گئی ہے، ماڈل کے اندازے سے نہیں۔';
+  String get includeVegetablesHelp =>
+      'ان کی پیداوار ضلعی ریکارڈ سے لی گئی ہے، ماڈل کے اندازے سے نہیں۔';
 
   @override
   String get makePlan => 'میرا منصوبہ بنائیں';
@@ -623,7 +638,8 @@ class AppLocalizationsUr extends AppLocalizations {
   }
 
   @override
-  String get nothingLimits => 'اس منصوبے پر کوئی حد نہیں۔ مزید زمین، رقم یا پانی سے منافع نہیں بڑھے گا۔';
+  String get nothingLimits =>
+      'اس منصوبے پر کوئی حد نہیں۔ مزید زمین، رقم یا پانی سے منافع نہیں بڑھے گا۔';
 
   @override
   String idleLand(String area) {
@@ -654,7 +670,8 @@ class AppLocalizationsUr extends AppLocalizations {
   String get infeasible => 'ان حدود میں کوئی منصوبہ ممکن نہیں';
 
   @override
-  String get nothingToPlant => 'کاشت سے نقصان ہوگا یا بجٹ نہیں، اس لیے کچھ نہیں لگایا گیا۔';
+  String get nothingToPlant =>
+      'کاشت سے نقصان ہوگا یا بجٹ نہیں، اس لیے کچھ نہیں لگایا گیا۔';
 
   @override
   String get assumptions => 'اس میں کیا فرض کیا گیا ہے';
@@ -799,7 +816,8 @@ class AppLocalizationsUr extends AppLocalizations {
   String get mandiTitle => 'ڈیجیٹل منڈی';
 
   @override
-  String get mandiTeaser => 'اپنی فصل پیش کریں اور خریداروں کو بولی لگانے دیں۔ مشق: کوئی رقم منتقل نہیں ہوتی۔';
+  String get mandiTeaser =>
+      'اپنی فصل پیش کریں اور خریداروں کو بولی لگانے دیں۔ مشق: کوئی رقم منتقل نہیں ہوتی۔';
 
   @override
   String get mandiPractice =>
@@ -824,7 +842,8 @@ class AppLocalizationsUr extends AppLocalizations {
   String get mandiEmpty => 'ابھی یہاں کچھ نہیں۔';
 
   @override
-  String get mandiNoDeals => 'ابھی کوئی سودا نہیں۔ بولی جیتنے پر سودا یہاں نظر آئے گا۔';
+  String get mandiNoDeals =>
+      'ابھی کوئی سودا نہیں۔ بولی جیتنے پر سودا یہاں نظر آئے گا۔';
 
   @override
   String get mandiListing => 'فصل کی بولی';

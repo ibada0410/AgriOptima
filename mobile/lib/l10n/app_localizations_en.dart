@@ -82,13 +82,15 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get errorOffline => 'Cannot reach the server. Check your internet and the server address in Settings.';
+  String get errorOffline =>
+      'Cannot reach the server. Check your internet and the server address in Settings.';
 
   @override
   String get errorServer => 'The server has a problem. Please try again later.';
 
   @override
-  String get errorNotReady => 'The server is not ready yet. Its models need to be prepared.';
+  String get errorNotReady =>
+      'The server is not ready yet. Its models need to be prepared.';
 
   @override
   String get errorUnauthorized => 'Please log in again.';
@@ -100,7 +102,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get welcomeTitle => 'Grow smarter';
 
   @override
-  String get welcomeBody => 'Check your soil, choose crops, plan your land and find the best market for your harvest.';
+  String get welcomeBody =>
+      'Check your soil, choose crops, plan your land and find the best market for your harvest.';
 
   @override
   String get welcomeSoil => 'Soil health for your own field';
@@ -142,7 +145,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get noAccount => 'I am new here';
 
   @override
-  String get usernameInvalid => 'Use at least 3 letters or digits, without spaces';
+  String get usernameInvalid =>
+      'Use at least 3 letters or digits, without spaces';
 
   @override
   String get passwordShort => 'Password needs at least 8 characters';
@@ -181,7 +185,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get apiUrl => 'Server address';
 
   @override
-  String get apiUrlHelp => 'Example for a phone on your Wi-Fi: http://192.168.1.20:8000';
+  String get apiUrlHelp =>
+      'Example for a phone on your Wi-Fi: http://192.168.1.20:8000';
 
   @override
   String get testConnection => 'Test connection';
@@ -272,13 +277,15 @@ class AppLocalizationsEn extends AppLocalizations {
   String get useMyLocation => 'Use my location';
 
   @override
-  String get locationDenied => 'Location permission was not given. Tap the map instead.';
+  String get locationDenied =>
+      'Location permission was not given. Tap the map instead.';
 
   @override
   String get locationOff => 'Location is turned off on this phone.';
 
   @override
-  String get locationFailed => 'Could not find your location. Tap the map instead.';
+  String get locationFailed =>
+      'Could not find your location. Tap the map instead.';
 
   @override
   String get pickLocation => 'Please put a pin on your field';
@@ -298,7 +305,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get noFarmTitle => 'No farm yet';
 
   @override
-  String get noFarmBody => 'Add your farm to see soil health, crop advice and market routes.';
+  String get noFarmBody =>
+      'Add your farm to see soil health, crop advice and market routes.';
 
   @override
   String nearDistrict(String district) {
@@ -349,22 +357,27 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get outsideArea => 'Your field is outside the sampled area, so these values are rough guesses.';
+  String get outsideArea =>
+      'Your field is outside the sampled area, so these values are rough guesses.';
 
   @override
-  String get soilCat_acidic => 'Acidic. Unusual for Punjab; consider a soil test.';
+  String get soilCat_acidic =>
+      'Acidic. Unusual for Punjab; consider a soil test.';
 
   @override
   String get soilCat_neutral => 'Neutral. Good for most crops.';
 
   @override
-  String get soilCat_slightly_alkaline => 'Slightly alkaline, typical for Punjab.';
+  String get soilCat_slightly_alkaline =>
+      'Slightly alkaline, typical for Punjab.';
 
   @override
-  String get soilCat_strongly_alkaline => 'Strongly alkaline. Some crops may struggle; ask about gypsum.';
+  String get soilCat_strongly_alkaline =>
+      'Strongly alkaline. Some crops may struggle; ask about gypsum.';
 
   @override
-  String get soilCat_low => 'Low nitrogen. Your crop will likely need fertiliser.';
+  String get soilCat_low =>
+      'Low nitrogen. Your crop will likely need fertiliser.';
 
   @override
   String get soilCat_medium => 'Moderate nitrogen.';
@@ -405,7 +418,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get suitability => 'Suitability';
 
   @override
-  String get suitabilityHelp => '1.00 is usual for the crop. Higher means it does well here.';
+  String get suitabilityHelp =>
+      '1.00 is usual for the crop. Higher means it does well here.';
 
   @override
   String get rating_good => 'Good';
@@ -537,7 +551,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get waterAvailable => 'Water available (acre-inches)';
 
   @override
-  String get waterHelp => 'Total for the season. One acre-inch covers one acre one inch deep.';
+  String get waterHelp =>
+      'Total for the season. One acre-inch covers one acre one inch deep.';
 
   @override
   String get riskTitle => 'How careful should the plan be?';
@@ -560,7 +575,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get includeVegetables => 'Include potato and tomato';
 
   @override
-  String get includeVegetablesHelp => 'Their yields come from district records, not from a forecast.';
+  String get includeVegetablesHelp =>
+      'Their yields come from district records, not from a forecast.';
 
   @override
   String get makePlan => 'Make my plan';
@@ -623,7 +639,8 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get nothingLimits => 'Nothing limits this plan. More land, money or water would not add profit.';
+  String get nothingLimits =>
+      'Nothing limits this plan. More land, money or water would not add profit.';
 
   @override
   String idleLand(String area) {
@@ -654,7 +671,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get infeasible => 'No plan is possible with these limits';
 
   @override
-  String get nothingToPlant => 'Planting would lose money or you have no budget, so nothing is planted.';
+  String get nothingToPlant =>
+      'Planting would lose money or you have no budget, so nothing is planted.';
 
   @override
   String get assumptions => 'What this assumes';
@@ -770,7 +788,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get otherRoute => 'Middle choice';
 
   @override
-  String get mandiLocationNote => 'Some market locations are approximate (town centre).';
+  String get mandiLocationNote =>
+      'Some market locations are approximate (town centre).';
 
   @override
   String get marketTitle => 'Market prices';
@@ -799,10 +818,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String get mandiTitle => 'Digital mandi';
 
   @override
-  String get mandiTeaser => 'Offer your produce and let buyers bid. Practice mode: no money moves.';
+  String get mandiTeaser =>
+      'Offer your produce and let buyers bid. Practice mode: no money moves.';
 
   @override
-  String get mandiPractice => 'Practice mode: no money is held or moved, and no sale here is binding.';
+  String get mandiPractice =>
+      'Practice mode: no money is held or moved, and no sale here is binding.';
 
   @override
   String get mandiOpen => 'Open lots';

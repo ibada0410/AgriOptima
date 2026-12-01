@@ -246,7 +246,7 @@ The page in `site/` deploys with [.github/workflows/pages.yml](.github/workflows
 | `.\tasks.ps1 test` / `make test` | pipeline, search vs NetworkX and brute force, MILP, every API operation | 161 ML + 83 server (on PostgreSQL) |
 | `.\tasks.ps1 test-app` / `make test-app` | `flutter analyze`, widget and repository tests | 34 |
 | `flutter test test/e2e_live_test.dart --dart-define=E2E_API_URL=http://127.0.0.1:8000` | full walk through the app against a running server | passed |
-| `flutter test integration_test/device_test.dart -d emulator-5554` | the real app on an Android emulator, GPS included | passed |
+| `flutter test integration_test/device_test.dart -d emulator-5554` | the real app on an Android emulator, GPS included | passed on the earlier design; on the new design it got through sign-up before the overloaded emulator timed out |
 
 ## Data
 
