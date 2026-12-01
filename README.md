@@ -82,16 +82,16 @@ flowchart TB
   subgraph ML["Training pipeline (ml/)"]
     prep[data_prep] --> krig[kriging]
     krig --> yld[yield_model]
-    graph[logistics.graph]
+    roads[logistics.graph]
     bench[benchmarks]
     alloc[allocation demo]
   end
   y & w --> prep
   s --> krig
-  o --> graph --> bench
+  o --> roads --> bench
   yld --> art[("ml/artifacts<br/>models · metrics · plots")]
   krig --> art
-  graph --> gml[("data/graph<br/>road network")]
+  roads --> gml[("data/graph<br/>road network")]
   subgraph API["FastAPI server (backend/)"]
     reg[ModelRegistry] --> svc["services<br/>soil · yield · plan · routing · market · auction"]
     svc --> v1["/api/v1 · 33 operations"]
